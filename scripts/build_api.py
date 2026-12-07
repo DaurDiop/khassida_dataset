@@ -66,13 +66,14 @@ def validate(khassidas, editions):
 
 
 def available_editions(k):
+    """Edizioni con almeno un testo non vuoto: una stringa vuota non conta."""
     eds = {TEXT_EDITION}
     for v in k["verses"]:
-        if v.get("transcription"):
+        if v.get("transcription", "").strip():
             eds.add(TRANSLIT_EDITION)
-        eds.update(VERSE_LANG_EDITION[l] for l in v.get("translations", {}))
+        eds.update(VERSE_LANG_EDITION[l] for l, t in v.get("translations", {}).items() if t.strip())
     for b in k.get("bayts", []):
-        eds.update(b["translations"])
+        eds.update(ed for ed, t in b["translations"].items() if t.strip())
     return eds
 
 
@@ -96,20 +97,20 @@ def single_edition(k, edition):
     ident = edition["identifier"]
     if ident in (TEXT_EDITION, TRANSLIT_EDITION):
         field = "text" if ident == TEXT_EDITION else "transcription"
-        out["verses"] = [{"number": v["number"], "text": v[field]} for v in k["verses"]]
+        out["verses"] = [{"number": v["number"], "text": v[field]} for v in k["verses"] if v.get(field, "").strip()]
     elif edition.get("unit") == "bayt":
         out["bayts"] = [
             {key: b[key] for key in ("number", "verseFrom", "verseTo", "appNumber") if key in b}
             | {"text": b["translations"][ident]}
             for b in k.get("bayts", [])
-            if ident in b["translations"]
+            if b["translations"].get(ident, "").strip()
         ]
     else:
         lang = edition["language"]
         out["verses"] = [
             {"number": v["number"], "text": v["translations"][lang]}
             for v in k["verses"]
-            if lang in v.get("translations", {})
+            if v.get("translations", {}).get(lang, "").strip()
         ]
     return out
 

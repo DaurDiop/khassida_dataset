@@ -37,21 +37,23 @@ Per fissare una versione stabile sostituisci `@main` con un tag o un commit (es.
 
 ## Edizioni
 
-| Identificatore | Lingua | Unità | Copertura |
-|---|---|---|---|
-| `khassida-uthmani` | ar | verso | tutte |
-| `transliteration` | — | verso | 193 khassida (non le 54 aggiunte dall'app) |
-| `fr.translation` | fr | verso | quasi tutte le 193 originali |
-| `en.translation` | en | verso | parziale |
-| `it.karamati` | it | bayt | tutte (154 opere dell'app Karamati Khatou Yadi) |
-| `en.karamati` | en | bayt | tutte (154 opere dell'app Karamati Khatou Yadi) |
-| `fr.karamati` | fr | bayt | tutte (154 opere dell'app Karamati Khatou Yadi) |
+| Identificatore | Lingua | Unità | Khassida | Copertura |
+|---|---|---|---|---|
+| `khassida-uthmani` | ar | verso | 247 | completa |
+| `it.karamati` | it | bayt | 247 | completa (154 opere dell'app Karamati Khatou Yadi) |
+| `en.karamati` | en | bayt | 247 | completa |
+| `fr.karamati` | fr | bayt | 247 | completa |
+| `transliteration` | — | verso | 193 | 13.755 segmenti su 17.143 (80%): manca nelle 54 khassida aggiunte dall'app e nei versi aggiunti a Alaa Inani, Bismil Ilaahil Lazi e Huqqal Bukaa 2 |
+| `fr.translation` | fr | verso | 49 | 3.648 segmenti (21%): 48 khassida complete, Huqqal Bukaa 2 parziale (82 su 102) |
+| `en.translation` | en | verso | 1 | solo Sindidi, 50 segmenti su 100 |
 
-Il campo `editions` in `/khassidas.json` indica quali edizioni sono disponibili per ciascuna khassida.
+Per una traduzione completa usa le edizioni `*.karamati` (per bayt).
+
+Il campo `editions` in `/khassidas.json` indica quali edizioni sono disponibili per ciascuna khassida: un'edizione è elencata solo se ha almeno un testo non vuoto. Negli endpoint a edizione singola (`/khassida/{number}/{edition}.json`) i versi o bayt senza testo vengono omessi, quindi i `number` possono avere dei salti; in `/khassida/{number}.json` i campi vuoti restano come stringa vuota.
 
 ## Struttura dei dati
 
-Ogni elemento di `verses` è un **segmento** di verso (emistichio). Le traduzioni dell'app [Karamati Khatou Yadi](https://github.com/DaurDiop/karamati-khatou-yadi) traducono invece il **verso intero** (*bayt*, di solito 2 segmenti, 4 in Tawbatun Nasuuh), quindi stanno in un array separato, `bayts`, che indica quali segmenti copre.
+Ogni elemento di `verses` è un **segmento** di verso (emistichio). Le traduzioni dell'app [Karamati Khatou Yadi](https://github.com/DaurDiop/karamati-khatou-yadi) traducono invece il **verso intero** (*bayt*: di solito 2 segmenti, 4 nelle quartine di Tawbatun Nasuuh, Ajabani Rabbus Sama e Fuzti, 5 nel Takhmiisi, 1 in un verso di Ashaabul Jannati), quindi stanno in un array separato, `bayts`, che indica quali segmenti copre.
 
 ```json
 {
