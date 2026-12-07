@@ -1,0 +1,474 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 202,
+    "name": "Asmaa Ahli Badrin",
+    "transliterationName": "Asmaa Ahli Badrin",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "بِسْمِ الْإِلَاهِ قَدْ بَدَأْتُ رَاجِيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "مِنْهُ تَعَالَى أَنْ أَكُونُ نَاجِيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "سُبْحَانَهُ رَبًا بِأَهْلِ بَدْرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "رَفَعَ دِينَ الْمُصْطَفِى ذِى الْقَدْرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "مُحَمَّدٍ صَلَّى عَلَيْهِ بِسَلَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "بِئَالِهِۦ وَصَحْبِهِ الْجَالِى الظَّلَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "أَسْأَلُهُ بِحَقِّ بِسْمِ اللَّهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "تَسْخِيرَهُ لِىَ ذَوِى الْمَلَاهِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "لَهُ تَوَجَّهْتُ مَعَ الرِّجَالِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "أُسْدِ الْعِدَى الْمُزَحْزِحِى الْأَوْجَالِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "لَهُ تَوَجَّهْتُ بِمَنْ قَدْ صَبَرُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "عَلَى الْعِدَى وَمِنْ سِوَاهُ أَدْبَرُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "هُوَ الَّذِى نَصَرَهُمْ وَأَيَّدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "وَجَاهَدُواْ الْعِدَى جِهَادًا جَيِّدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "أَكْرَمَهُمْ بِالْعَفْوِ وَالْغُفْرَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "إِذْ قَاتَلُواْ الْعِدَى ذَوِى الْخُسْرَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "لَهُ تَوَجَّهُواْ بِالْإِحْتِسَابِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "وَكُرِّمُواْ بِعَدَمِ الْحِسَابِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "رَضِىَ عَنْهُمُ الْمُكَرِّمُ الْغَفُورْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "إِذْ دَوَّخُواْ بِإِذْنِهِۦ ذَوِى النُّفُورْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "حَطَّ الْكَرِيمُ جُمْلَةَ الْخَطَيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "عَنْهُمْ وَسَاقَ لَهُمُ الْعَطَايَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "مَنْ أَمَّنِى مِنَ الْعِدَى بِغَدْرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "فَهْوَ مُبَارِزٌ لِّأَهْلِ بَدْرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "أَكْرَمَنِى اللَّهُ بِكَوْنِهِمْ مَّعِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "وَلَيْسَ لِى فِى غَيْرِهِۦ مِنْ مَطْمَعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "نَاجَيْتُهُ سُبْحَانَهُ وَأَرْتَجِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "مِنْهُ تَعَالَى فَتْعَ كُلِّ مُرْتَجِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "أَسْأَلُهُ وَهْوَ الرَّحِيمُ أَنْ يُّجِيبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "جُمْلَةَ مَامِنِّى بَدَا فَهْوَ الْمُجِيبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "لَهُ تَضَرُّعِى لَهُ الْتِجَآءِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "وَأَرْتَجِى الْيَوْمَ قَضَآ حَوْجَآءِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "رَجَوْتُ مِنْ رَبٍّ رَّحِيمٍ كَانَ لِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "وَقَادَنِى لَهُ وَسِرِّى صَانَ لِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "حَوْزِىَ فِى الدَّارَيْنِ مَآ أَشَآءُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "بِكَوْنِهِۦ يَخْلُقُ مَا يَشَآءُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "يَسُوقُ لِى الْمُنَى بِلَا حِسَابِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "كَمَا لَهُ كُلِّىَ ذَا احْتِسَابِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "مُصَلِّيًا عَلَى النَّبِى مُحَمَّدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "وَءَالِهِۦ وَصَحْبِهِۦ وَالْحُمَّدِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "بِسْمِ الْإِلَاهِ قَدْ بَدَأْتُ رَاجِيَا ۞ مِنْهُ تَعَالَى أَنْ أَكُونُ نَاجِيَا",
+        "translations": {
+          "it.karamati": "Nel Nome di Dio ho iniziato, sperando da Lui — Egli è l'Altissimo — di essere salvo.",
+          "en.karamati": "In the Name of God I have begun, hoping from Him — He is the Most High — to be saved.",
+          "fr.karamati": "Au Nom de Dieu j'ai commencé, espérant de Lui — Il est le Très-Haut — d'être sauvé."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "سُبْحَانَهُ رَبًا بِأَهْلِ بَدْرِ ۞ رَفَعَ دِينَ الْمُصْطَفِى ذِى الْقَدْرِ",
+        "translations": {
+          "it.karamati": "Gloria a Lui, Signore che, per mezzo della gente di Badr, ha elevato la religione dell'Eletto, dotato di alto rango,",
+          "en.karamati": "Glory be to Him, the Lord Who, through the people of Badr, raised the religion of the Chosen One, possessed of high rank,",
+          "fr.karamati": "Gloire à Lui, Seigneur qui, par les gens de Badr, a élevé la religion de l'Élu, doté d'un haut rang,"
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "مُحَمَّدٍ صَلَّى عَلَيْهِ بِسَلَامْ ۞ بِئَالِهِۦ وَصَحْبِهِ الْجَالِى الظَّلَامْ",
+        "translations": {
+          "it.karamati": "Muḥammad: Egli lo benedica con la pace, insieme alla sua Famiglia e ai suoi Compagni, colui che dissipa le tenebre.",
+          "en.karamati": "Muḥammad: may He bless him with peace, with his Family and his Companions, he who dispels the darkness.",
+          "fr.karamati": "Muḥammad : qu'Il le bénisse avec la paix, avec sa Famille et ses Compagnons, lui qui dissipe les ténèbres."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "أَسْأَلُهُ بِحَقِّ بِسْمِ اللَّهِ ۞ تَسْخِيرَهُ لِىَ ذَوِى الْمَلَاهِى",
+        "translations": {
+          "it.karamati": "Gli chiedo, per il diritto di «Nel Nome di Allah», di sottomettermi coloro che sono dediti ai divertimenti (vani).",
+          "en.karamati": "I ask Him, by the right of \"In the Name of Allah\", to subject to me those given to (vain) amusements.",
+          "fr.karamati": "Je Lui demande, par le droit de « Au Nom d'Allah », de me soumettre ceux qui s'adonnent aux divertissements (vains)."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "لَهُ تَوَجَّهْتُ مَعَ الرِّجَالِ ۞ أُسْدِ الْعِدَى الْمُزَحْزِحِى الْأَوْجَالِ",
+        "translations": {
+          "it.karamati": "A Lui mi sono volto insieme agli uomini (di Badr), leoni contro i nemici, che allontanano le paure.",
+          "en.karamati": "To Him I have turned with the men (of Badr), lions against the enemies, who drive away fears.",
+          "fr.karamati": "Vers Lui je me suis tourné avec les hommes (de Badr), lions contre les ennemis, qui écartent les peurs."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "لَهُ تَوَجَّهْتُ بِمَنْ قَدْ صَبَرُواْ ۞ عَلَى الْعِدَى وَمِنْ سِوَاهُ أَدْبَرُواْ",
+        "translations": {
+          "it.karamati": "A Lui mi sono volto per mezzo di coloro che sono stati pazienti contro i nemici e hanno voltato le spalle a ciò che non è Lui.",
+          "en.karamati": "To Him I have turned through those who were patient against the enemies and turned their backs on all but Him.",
+          "fr.karamati": "Vers Lui je me suis tourné par ceux qui ont été patients face aux ennemis et ont tourné le dos à ce qui n'est pas Lui."
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "هُوَ الَّذِى نَصَرَهُمْ وَأَيَّدَا ۞ وَجَاهَدُواْ الْعِدَى جِهَادًا جَيِّدَا",
+        "translations": {
+          "it.karamati": "Egli è Colui che li ha soccorsi e sostenuti, ed essi hanno combattuto i nemici con un eccellente combattimento.",
+          "en.karamati": "He is the One Who helped them and supported them, and they strove against the enemies with an excellent striving.",
+          "fr.karamati": "Il est Celui qui les a secourus et soutenus, et ils ont combattu les ennemis d'un excellent combat."
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "أَكْرَمَهُمْ بِالْعَفْوِ وَالْغُفْرَانِ ۞ إِذْ قَاتَلُواْ الْعِدَى ذَوِى الْخُسْرَانِ",
+        "translations": {
+          "it.karamati": "Li ha onorati con l'indulgenza e il perdono, quando combatterono i nemici, gente della perdizione.",
+          "en.karamati": "He honoured them with pardon and forgiveness, when they fought the enemies, the people of perdition.",
+          "fr.karamati": "Il les a honorés par l'indulgence et le pardon, lorsqu'ils combattirent les ennemis, gens de la perdition."
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "لَهُ تَوَجَّهُواْ بِالْإِحْتِسَابِ ۞ وَكُرِّمُواْ بِعَدَمِ الْحِسَابِ",
+        "translations": {
+          "it.karamati": "A Lui si sono volti, attendendo da Lui (solo) la ricompensa, e sono stati onorati con l'esenzione dal rendiconto.",
+          "en.karamati": "To Him they turned, seeking reward (from Him alone), and were honoured with exemption from the reckoning.",
+          "fr.karamati": "Vers Lui ils se sont tournés, n'attendant que de Lui la récompense, et ont été honorés par l'exemption de la reddition de comptes."
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "رَضِىَ عَنْهُمُ الْمُكَرِّمُ الْغَفُورْ ۞ إِذْ دَوَّخُواْ بِإِذْنِهِۦ ذَوِى النُّفُورْ",
+        "translations": {
+          "it.karamati": "Si è compiaciuto di loro Colui che onora, il Perdonatore (Al-Ghafūr), quando, col Suo permesso, sottomisero i ribelli.",
+          "en.karamati": "He Who honours, the All-Forgiving (Al-Ghafūr), has been well pleased with them, when, by His leave, they subdued the rebellious.",
+          "fr.karamati": "S'est satisfait d'eux Celui qui honore, le Pardonneur (Al-Ghafūr), lorsque, par Sa permission, ils soumirent les rebelles."
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "حَطَّ الْكَرِيمُ جُمْلَةَ الْخَطَيَا ۞ عَنْهُمْ وَسَاقَ لَهُمُ الْعَطَايَا",
+        "translations": {
+          "it.karamati": "Il Generoso ha deposto da loro tutte le colpe, e ha condotto loro i doni.",
+          "en.karamati": "The Generous One has removed from them all their faults, and brought them gifts.",
+          "fr.karamati": "Le Généreux a ôté d'eux toutes les fautes, et leur a conduit les dons."
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "مَنْ أَمَّنِى مِنَ الْعِدَى بِغَدْرِ ۞ فَهْوَ مُبَارِزٌ لِّأَهْلِ بَدْرِ",
+        "translations": {
+          "it.karamati": "Chi tra i nemici si dirige verso di me con il tradimento, sfida a duello la gente di Badr.",
+          "en.karamati": "Whoever of the enemies makes for me with treachery challenges the people of Badr to combat.",
+          "fr.karamati": "Quiconque parmi les ennemis se dirige vers moi avec la traîtrise défie en duel les gens de Badr."
+        }
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "أَكْرَمَنِى اللَّهُ بِكَوْنِهِمْ مَّعِى ۞ وَلَيْسَ لِى فِى غَيْرِهِۦ مِنْ مَطْمَعِ",
+        "translations": {
+          "it.karamati": "Allah mi ha onorato del fatto che essi siano con me, e non ho alcuna brama in altri che Lui.",
+          "en.karamati": "Allah has honoured me with their being with me, and I have no craving for any other than Him.",
+          "fr.karamati": "Allah m'a honoré du fait qu'ils soient avec moi, et je n'ai aucune convoitise en un autre que Lui."
+        }
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "نَاجَيْتُهُ سُبْحَانَهُ وَأَرْتَجِى ۞ مِنْهُ تَعَالَى فَتْعَ كُلِّ مُرْتَجِ",
+        "translations": {
+          "it.karamati": "Gli ho parlato in intimità — gloria a Lui — e spero da Lui, l'Altissimo, l'apertura di tutto ciò che è chiuso.",
+          "en.karamati": "I have conversed with Him intimately — glory be to Him — and I hope from Him, the Most High, for the opening of all that is shut.",
+          "fr.karamati": "Je Lui ai parlé intimement — gloire à Lui — et j'espère de Lui, le Très-Haut, l'ouverture de tout ce qui est fermé."
+        }
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "أَسْأَلُهُ وَهْوَ الرَّحِيمُ أَنْ يُّجِيبْ ۞ جُمْلَةَ مَامِنِّى بَدَا فَهْوَ الْمُجِيبْ",
+        "translations": {
+          "it.karamati": "Gli chiedo — ed Egli è il Misericordioso (Ar-Raḥīm) — di esaudire tutto ciò che da me è sorto (come richiesta): Egli è Colui che esaudisce (Al-Mujīb).",
+          "en.karamati": "I ask Him — and He is the Most Merciful (Ar-Raḥīm) — to answer all that has arisen from me (as request): He is the One Who answers (Al-Mujīb).",
+          "fr.karamati": "Je Lui demande — et Il est le Très-Miséricordieux (Ar-Raḥīm) — d'exaucer tout ce qui de moi a surgi (en demande) : Il est Celui qui exauce (Al-Mujīb)."
+        }
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "لَهُ تَضَرُّعِى لَهُ الْتِجَآءِى ۞ وَأَرْتَجِى الْيَوْمَ قَضَآ حَوْجَآءِى",
+        "translations": {
+          "it.karamati": "A Lui la mia supplica, a Lui il mio rifugio, e spero oggi il compimento dei miei bisogni.",
+          "en.karamati": "To Him my entreaty, to Him my refuge, and I hope today for the fulfilment of my needs.",
+          "fr.karamati": "À Lui ma supplication, à Lui mon refuge, et j'espère aujourd'hui l'accomplissement de mes besoins."
+        }
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "رَجَوْتُ مِنْ رَبٍّ رَّحِيمٍ كَانَ لِى ۞ وَقَادَنِى لَهُ وَسِرِّى صَانَ لِى",
+        "translations": {
+          "it.karamati": "Ho sperato da un Signore misericordioso che è stato per me, mi ha condotto a Sé e ha custodito per me il mio segreto.",
+          "en.karamati": "I have hoped from a merciful Lord Who has been for me, led me to Himself and guarded my secret for me.",
+          "fr.karamati": "J'ai espéré d'un Seigneur miséricordieux qui a été pour moi, m'a conduit à Lui et a gardé pour moi mon secret."
+        }
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "حَوْزِىَ فِى الدَّارَيْنِ مَآ أَشَآءُ ۞ بِكَوْنِهِۦ يَخْلُقُ مَا يَشَآءُ",
+        "translations": {
+          "it.karamati": "(Spero) di ottenere nelle due Dimore ciò che voglio, poiché Egli crea ciò che vuole (Corano 28:68).",
+          "en.karamati": "(I hope) to obtain in the two Abodes what I wish, for He creates what He wills (Qurʾān 28:68).",
+          "fr.karamati": "(J'espère) obtenir dans les deux Demeures ce que je veux, car Il crée ce qu'Il veut (Coran 28:68)."
+        }
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "يَسُوقُ لِى الْمُنَى بِلَا حِسَابِ ۞ كَمَا لَهُ كُلِّىَ ذَا احْتِسَابِ",
+        "translations": {
+          "it.karamati": "Egli mi conduce i desideri senza conto, così come a Lui appartiene tutto me stesso, nell'attesa della (Sua) ricompensa.",
+          "en.karamati": "He brings me my wishes without reckoning, just as all of me belongs to Him, in expectation of (His) reward.",
+          "fr.karamati": "Il me conduit les désirs sans compte, de même qu'à Lui appartient tout mon être, dans l'attente de (Sa) récompense."
+        }
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "مُصَلِّيًا عَلَى النَّبِى مُحَمَّدِ ۞ وَءَالِهِۦ وَصَحْبِهِۦ وَالْحُمَّدِ",
+        "translations": {
+          "it.karamati": "invocando benedizione sul Profeta Muḥammad, sulla sua Famiglia, sui suoi Compagni e su coloro che lodano.",
+          "en.karamati": "invoking blessing upon the Prophet Muḥammad, upon his Family, his Companions and those who praise.",
+          "fr.karamati": "en invoquant la bénédiction sur le Prophète Muḥammad, sur sa Famille, ses Compagnons et ceux qui louent."
+        }
+      }
+    ]
+  }
+}

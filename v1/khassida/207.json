@@ -1,0 +1,773 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 207,
+    "name": "Iqra Wa Rabbukal Akramu",
+    "transliterationName": "Iqra Wa Rabbukal Akramu",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "وجَآدَ بِالصَّفَآءِ وَالْأَمَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "قَوْلِىَ لَآ إِلَاهَ إِلَّا اللَّهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "مُحَمَّدٌ أَرْسَلَهُ الْإِلَاهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "رَحْمَةَ كُلٍّ بِكِتَابِهِ الْحَكِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "صَلَّى عَلَيْهِ بِسَلَامِهِ الْكَرِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "إِنَّ تِلَاوَةَ الْكِتَابِ الْمُنْجِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "مِنْ ضَرَرٍ وَمِنْ عَنَآءِ تُنْجِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "وَجْهُ الَّذِى يَتْلُو كِتَابَ رَبِّى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "يَبْيَضُّ يَوْمَ الْحَشْرِ بَعْدَ الْقُرْبِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "رَبَاحُ مَنْ يَّتْلُو كِتَابَ اللَّهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "يُخَلِّدُ الْبِشْرَ بِلَا تَنَاهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "بَانَ لِكُلِّ مَنْ لَّهُ مَعْقُولُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "أَنَّ وَسِيلَةِ هُوَ الرَّسُولُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "بَانَ لِكُلِّ مَنْ لَّهُ سَعَادَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "أَنَّ بْنَ عَبْدِ اللَّهِ ذُو السِّيَادَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "كَرَمُ مُنْزِلِ الْكِتَابِ أَبَدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "يَقُودُهُ لِمَنْ بِهِۦ تَعَبَّدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "إِلَى الَّذِى حَازَ الْكِتَابَ يَنْجَذِبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "نَفْعٌ بِهِۦ يَكُونُ خَيْرَ مُحْتَسِبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "لِمَنْ لَّهُ الْكِتَابُ مَالَا يَنْفَدُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "كَمَا لَهُ خَيْرُ مُنَاهُ تَحْفِدُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "إِلَى سِوَى الْقَارِءِ يَنْحُو الْكَدَرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "كَمَا لَهُ خَيْرَ الْعَطَا يَبْتَدِرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "كِتَابَ رَبِّى إِنَّكَ الْكِتَابُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "وَفِيكَ قَالَ ذَالِكَ الْكِتَابُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "رَبِحَ مَنْ يَّعْبُدُ بِالْقُرْءَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "مُنْزِلَهُ رِبْحًا بِلَا خُسْرَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "مَنْ قَرَءَ الْقُرْءَانَ مِنْ أَذًى أَمِنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "قَدْ قُلْتُ ذَا وَالْقَلْبُ مِنِّى مُطْمَئِينْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "أَنَّ تِلَاوَةَ الْكِتَابِ مُلْكُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "وَسِتْرُهُ مَآ إِنْ إِلَيْهِ هَتْكُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "لِقَارِءِ الْقُرْءَانِ حِفْظُ الْبَاقِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "وَعِصْمَةُ الْبَاقِى مَعَ الْإِطْلَاقِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "مُحَمَّدٌ عَلَيْهِ أَفْضَلُ سَلَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "مَعَ صَلَاةٍ جَآ بِأَفْضَلِ الْكَلَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "ذَكَآءُ عَقْلِ قَارِءِ الْقُرْءَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "يَجُرُّهُ لِلْبِشْرِ وَالْأَمَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "أَجْرُ الَّذِى يَتْلُو الْكِتَابَ يَنْمُو",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "وَصِيتُهُ دُنْيَا وَأُخْرَى يَنْمُو",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "لِغَيْرِ قَارِءِ الْكِتَابِ الضَّرَرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "وَلِلَّذِى يَتْلُو تَدُومُ الْبُشَرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "كُلُّ مُرِيدٍ بِى يَلُوذُ فَلْيُدِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "تِلَاوَةً لِخَيْرِ ذِكْرٍ قُدْ رُسِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "أَجْرُ الْإِلَاهِ وَالْجَزَآءُ وَالثَّوَابْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "يَنْحُو لِمَنْ يَّقْرَأُ أَفْضَلَ الْكِتَابْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "لِكُلِّ مَنْ يَّتْلُو الْكِتَابَ فِى زَمَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "الْأَمْرُ مِنْ ضُرِّ الْأَعَادِى وَالْفِتَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "كُتُبُ بَاقٍ أَنْزَلَ الْقُرْءَانَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "دَاخِلَةٌ فِيهِ هُدَاهُ بَانَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "تِلَاوَةُ الْقُرْءَانِ وَجَّهَتْ إِلَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "غَيْرِ الَّذِى يَتْلُو الْعِدَى وَالْوَجَلَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "أَمَانُ مَنْ يَّتْلُو الْكِتَابَ دَآئِمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "وَلَا يَلُومُهُ دَوَامًا لَّآئِمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "بِنَآءُ قَارِءِ الْكِتَابِ يَعْتَلِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "بِلَا انْسِفَالٍ عِنْدَ بَاقٍ مُّنْزِلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "لَا شَكَّ أَنَّ الْمُصْطَفَى قَدْ فَاقَ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "فِى خَلْقِهِۦ وَخُلْقِهِ اتِّفَاقَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "إِنَّ ابْنَ عَبْدِ اللَّهِ فَاقَ كُلَّ مَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "أَبْدَاهُ أَوْ يُبْدِيهِ خَالِقُ الزَّمَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "رَفَعَهُ فَوْقَ الْبَرَايَا الرَّافِعُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "مِنْهُ بِهِۦ تَاتِيهِمُ الْمَنَافِعُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "يَارَبِّ صَلِّ بِسَلَامٍ تَقْبَلُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "مِنِّى بِهِۦ عَلَيْهِ نِعْمَ الْأَفْضَلُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 65,
+        "text": "بِالْئَالِ وَالصَّحْبِ ذَوِى الْأَمَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 66,
+        "text": "يَامَنْ كَفَانِى الضُّرَّ كَالشَّيْطَانِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ ۞ وجَآدَ بِالصَّفَآءِ وَالْأَمَانِ",
+        "translations": {
+          "it.karamati": "Mi rifugio in Allah da Satana; ed Egli ha elargito la purezza e la sicurezza.",
+          "en.karamati": "I seek refuge in Allah from Satan; and He has bestowed purity and safety.",
+          "fr.karamati": "Je cherche refuge auprès d'Allah contre Satan ; et Il a prodigué la pureté et la sécurité."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "قَوْلِىَ لَآ إِلَاهَ إِلَّا اللَّهُ ۞ مُحَمَّدٌ أَرْسَلَهُ الْإِلَاهُ",
+        "translations": {
+          "it.karamati": "La mia parola è: «Non vi è dio se non Allah; Muḥammad, lo ha inviato Dio»,",
+          "en.karamati": "My word is: \"There is no god but Allah; Muḥammad, God has sent him\",",
+          "fr.karamati": "Ma parole est : « Il n'y a de dieu qu'Allah ; Muḥammad, Dieu l'a envoyé »,"
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "رَحْمَةَ كُلٍّ بِكِتَابِهِ الْحَكِيمْ ۞ صَلَّى عَلَيْهِ بِسَلَامِهِ الْكَرِيمْ",
+        "translations": {
+          "it.karamati": "misericordia per tutti, con il Suo Libro saggio: lo benedica, con la Sua pace, il Generoso (Al-Karīm).",
+          "en.karamati": "a mercy for all, with His wise Book: may the Generous (Al-Karīm) bless him, with His peace.",
+          "fr.karamati": "miséricorde pour tous, avec Son Livre sage : que le bénisse, avec Sa paix, le Généreux (Al-Karīm)."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "إِنَّ تِلَاوَةَ الْكِتَابِ الْمُنْجِى ۞ مِنْ ضَرَرٍ وَمِنْ عَنَآءِ تُنْجِى",
+        "translations": {
+          "it.karamati": "In verità la recitazione del Libro salvifico salva dal danno e dalla pena.",
+          "en.karamati": "Truly, the recitation of the saving Book saves from harm and from toil.",
+          "fr.karamati": "En vérité, la récitation du Livre salvateur sauve du mal et de la peine."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "وَجْهُ الَّذِى يَتْلُو كِتَابَ رَبِّى ۞ يَبْيَضُّ يَوْمَ الْحَشْرِ بَعْدَ الْقُرْبِ",
+        "translations": {
+          "it.karamati": "Il volto di chi recita il Libro del mio Signore si illumina di bianco nel Giorno del Raduno, dopo la vicinanza (a Lui).",
+          "en.karamati": "The face of whoever recites the Book of my Lord turns white on the Day of the Gathering, after nearness (to Him).",
+          "fr.karamati": "Le visage de celui qui récite le Livre de mon Seigneur devient blanc au Jour du Rassemblement, après la proximité (avec Lui)."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "رَبَاحُ مَنْ يَّتْلُو كِتَابَ اللَّهِ ۞ يُخَلِّدُ الْبِشْرَ بِلَا تَنَاهِ",
+        "translations": {
+          "it.karamati": "Il guadagno di chi recita il Libro di Allah rende eterna la letizia, senza fine.",
+          "en.karamati": "The gain of whoever recites the Book of Allah makes joy everlasting, without end.",
+          "fr.karamati": "Le gain de celui qui récite le Livre d'Allah rend éternelle la joie, sans fin."
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "بَانَ لِكُلِّ مَنْ لَّهُ مَعْقُولُ ۞ أَنَّ وَسِيلَةِ هُوَ الرَّسُولُ",
+        "translations": {
+          "it.karamati": "È chiaro a chiunque abbia intelletto che il mio mezzo (d'accesso a Dio) è l'Inviato.",
+          "en.karamati": "It is clear to anyone who has understanding that my means (of access to God) is the Messenger.",
+          "fr.karamati": "Il est clair pour quiconque a de l'intelligence que mon moyen (d'accès à Dieu) est l'Envoyé."
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "بَانَ لِكُلِّ مَنْ لَّهُ سَعَادَهْ ۞ أَنَّ بْنَ عَبْدِ اللَّهِ ذُو السِّيَادَهْ",
+        "translations": {
+          "it.karamati": "È chiaro a chiunque abbia felicità che il figlio di ʿAbd Allāh è il detentore della signoria.",
+          "en.karamati": "It is clear to anyone who has felicity that the son of ʿAbd Allāh is the possessor of lordship.",
+          "fr.karamati": "Il est clair pour quiconque a le bonheur que le fils de ʿAbd Allāh est le détenteur de la souveraineté."
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "كَرَمُ مُنْزِلِ الْكِتَابِ أَبَدَا ۞ يَقُودُهُ لِمَنْ بِهِۦ تَعَبَّدَا",
+        "translations": {
+          "it.karamati": "La generosità di Colui che ha fatto discendere il Libro la conduce per sempre a chi per mezzo di esso Lo adora.",
+          "en.karamati": "The generosity of Him Who sent down the Book brings it forever to whoever worships Him through it.",
+          "fr.karamati": "La générosité de Celui qui a fait descendre le Livre la conduit à jamais à celui qui par lui L'adore."
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "إِلَى الَّذِى حَازَ الْكِتَابَ يَنْجَذِبْ ۞ نَفْعٌ بِهِۦ يَكُونُ خَيْرَ مُحْتَسِبْ",
+        "translations": {
+          "it.karamati": "Verso chi possiede il Libro è attratto un beneficio per il quale egli diventa il migliore di chi attende (da Allah) la ricompensa.",
+          "en.karamati": "Towards whoever possesses the Book is drawn a benefit by which he becomes the best of those who seek (Allah's) reward.",
+          "fr.karamati": "Vers celui qui possède le Livre est attiré un bienfait par lequel il devient le meilleur de ceux qui attendent (d'Allah) la récompense."
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "لِمَنْ لَّهُ الْكِتَابُ مَالَا يَنْفَدُ ۞ كَمَا لَهُ خَيْرُ مُنَاهُ تَحْفِدُ",
+        "translations": {
+          "it.karamati": "Per chi possiede il Libro (vi è) ciò che non si esaurisce, così come verso di lui si affretta il meglio dei suoi desideri.",
+          "en.karamati": "For whoever possesses the Book (there is) what is never exhausted, just as the best of his wishes hastens towards him.",
+          "fr.karamati": "Pour celui qui possède le Livre (il y a) ce qui ne s'épuise pas, de même que vers lui s'empresse le meilleur de ses désirs."
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "إِلَى سِوَى الْقَارِءِ يَنْحُو الْكَدَرُ ۞ كَمَا لَهُ خَيْرَ الْعَطَا يَبْتَدِرُ",
+        "translations": {
+          "it.karamati": "Verso altri che il recitante si dirige il torbido, così come per lui si affretta il migliore dei doni.",
+          "en.karamati": "Towards others than the reciter turbidity heads, just as for him the best of gifts hastens.",
+          "fr.karamati": "Vers d'autres que le récitant se dirige le trouble, de même que pour lui s'empresse le meilleur des dons."
+        }
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "كِتَابَ رَبِّى إِنَّكَ الْكِتَابُ ۞ وَفِيكَ قَالَ ذَالِكَ الْكِتَابُ",
+        "translations": {
+          "it.karamati": "O Libro del mio Signore, in verità tu sei il Libro, e di te Egli ha detto: «Questo è il Libro» (Corano 2:2).",
+          "en.karamati": "O Book of my Lord, truly you are the Book, and of you He said: \"That is the Book\" (Qurʾān 2:2).",
+          "fr.karamati": "Ô Livre de mon Seigneur, en vérité tu es le Livre, et de toi Il a dit : « Voici le Livre » (Coran 2:2)."
+        }
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "رَبِحَ مَنْ يَّعْبُدُ بِالْقُرْءَانِ ۞ مُنْزِلَهُ رِبْحًا بِلَا خُسْرَانِ",
+        "translations": {
+          "it.karamati": "Ha guadagnato chi adora con il Corano Colui che lo ha fatto discendere: un guadagno senza perdita.",
+          "en.karamati": "Whoever worships with the Qurʾān the One Who sent it down has profited: a profit without loss.",
+          "fr.karamati": "A gagné celui qui adore par le Coran Celui qui l'a fait descendre : un gain sans perte."
+        }
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "مَنْ قَرَءَ الْقُرْءَانَ مِنْ أَذًى أَمِنْ ۞ قَدْ قُلْتُ ذَا وَالْقَلْبُ مِنِّى مُطْمَئِينْ",
+        "translations": {
+          "it.karamati": "Chi recita il Corano è al sicuro dal nocumento: ho detto ciò, con il cuore tranquillo,",
+          "en.karamati": "Whoever recites the Qurʾān is safe from harm: I have said this with my heart at rest,",
+          "fr.karamati": "Quiconque récite le Coran est en sûreté contre le mal : j'ai dit cela, le cœur apaisé,"
+        }
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "أَنَّ تِلَاوَةَ الْكِتَابِ مُلْكُ ۞ وَسِتْرُهُ مَآ إِنْ إِلَيْهِ هَتْكُ",
+        "translations": {
+          "it.karamati": "(e cioè) che la recitazione del Libro è un regno, e il suo velo protettivo non può mai essere squarciato.",
+          "en.karamati": "(namely) that the recitation of the Book is a kingdom, and its protecting veil can never be torn.",
+          "fr.karamati": "(à savoir) que la récitation du Livre est un royaume, et que son voile protecteur ne peut jamais être déchiré."
+        }
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "لِقَارِءِ الْقُرْءَانِ حِفْظُ الْبَاقِى ۞ وَعِصْمَةُ الْبَاقِى مَعَ الْإِطْلَاقِ",
+        "translations": {
+          "it.karamati": "Per chi recita il Corano (vi è) la custodia del Permanente e la preservazione del Permanente, in modo assoluto.",
+          "en.karamati": "For the reciter of the Qurʾān (there is) the guarding of the Everlasting and the protection of the Everlasting, absolutely.",
+          "fr.karamati": "Pour celui qui récite le Coran (il y a) la garde du Permanent et la préservation du Permanent, de façon absolue."
+        }
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "مُحَمَّدٌ عَلَيْهِ أَفْضَلُ سَلَامْ ۞ مَعَ صَلَاةٍ جَآ بِأَفْضَلِ الْكَلَامْ",
+        "translations": {
+          "it.karamati": "Muḥammad — su di lui il più eccellente saluto di pace con una benedizione — è venuto con la più eccellente delle parole.",
+          "en.karamati": "Muḥammad — upon him the most excellent greeting of peace with a blessing — came with the most excellent of words.",
+          "fr.karamati": "Muḥammad — sur lui le plus excellent salut de paix avec une bénédiction — est venu avec la plus excellente des paroles."
+        }
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "ذَكَآءُ عَقْلِ قَارِءِ الْقُرْءَانِ ۞ يَجُرُّهُ لِلْبِشْرِ وَالْأَمَانِ",
+        "translations": {
+          "it.karamati": "L'acutezza dell'intelletto di chi recita il Corano lo trascina alla letizia e alla sicurezza.",
+          "en.karamati": "The sharpness of mind of the reciter of the Qurʾān draws him to joy and safety.",
+          "fr.karamati": "La vivacité de l'intelligence de celui qui récite le Coran l'entraîne vers la joie et la sécurité."
+        }
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "أَجْرُ الَّذِى يَتْلُو الْكِتَابَ يَنْمُو ۞ وَصِيتُهُ دُنْيَا وَأُخْرَى يَنْمُو",
+        "translations": {
+          "it.karamati": "La ricompensa di chi recita il Libro cresce, e la sua fama cresce in questo mondo e nell'Altro.",
+          "en.karamati": "The reward of whoever recites the Book grows, and his renown grows in this world and the Next.",
+          "fr.karamati": "La récompense de celui qui récite le Livre croît, et sa renommée croît ici-bas et dans l'Autre (monde)."
+        }
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "لِغَيْرِ قَارِءِ الْكِتَابِ الضَّرَرُ ۞ وَلِلَّذِى يَتْلُو تَدُومُ الْبُشَرُ",
+        "translations": {
+          "it.karamati": "Ad altri che il recitante del Libro (va) il danno, e per chi recita durano le buone novelle.",
+          "en.karamati": "To others than the reciter of the Book (goes) harm, and for whoever recites glad tidings endure.",
+          "fr.karamati": "À d'autres que le récitant du Livre (va) le mal, et pour celui qui récite durent les bonnes nouvelles."
+        }
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "كُلُّ مُرِيدٍ بِى يَلُوذُ فَلْيُدِمْ ۞ تِلَاوَةً لِخَيْرِ ذِكْرٍ قُدْ رُسِمْ",
+        "translations": {
+          "it.karamati": "Ogni discepolo che cerca rifugio in me perseveri nella recitazione del migliore Ricordo che sia stato messo per iscritto.",
+          "en.karamati": "Let every disciple who seeks refuge with me persevere in the recitation of the best Remembrance ever set down in writing.",
+          "fr.karamati": "Que tout disciple qui cherche refuge auprès de moi persévère dans la récitation du meilleur Rappel qui ait été mis par écrit."
+        }
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "أَجْرُ الْإِلَاهِ وَالْجَزَآءُ وَالثَّوَابْ ۞ يَنْحُو لِمَنْ يَّقْرَأُ أَفْضَلَ الْكِتَابْ",
+        "translations": {
+          "it.karamati": "La ricompensa di Dio, il compenso e il premio si dirigono verso chi recita il più eccellente dei Libri.",
+          "en.karamati": "The reward of God, the recompense and the prize head towards whoever recites the most excellent of Books.",
+          "fr.karamati": "La récompense de Dieu, la rétribution et la récompense se dirigent vers celui qui récite le plus excellent des Livres."
+        }
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "لِكُلِّ مَنْ يَّتْلُو الْكِتَابَ فِى زَمَنْ ۞ الْأَمْرُ مِنْ ضُرِّ الْأَعَادِى وَالْفِتَنْ",
+        "translations": {
+          "it.karamati": "Per chiunque reciti il Libro, in ogni tempo, (vi è) la sicurezza dal danno dei nemici e dalle prove.",
+          "en.karamati": "For anyone who recites the Book, at any time, (there is) safety from the harm of enemies and from trials.",
+          "fr.karamati": "Pour quiconque récite le Livre, en tout temps, (il y a) la sécurité contre le mal des ennemis et les épreuves."
+        }
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "كُتُبُ بَاقٍ أَنْزَلَ الْقُرْءَانَا ۞ دَاخِلَةٌ فِيهِ هُدَاهُ بَانَا",
+        "translations": {
+          "it.karamati": "I Libri del Permanente, che ha fatto discendere il Corano, sono contenuti in esso: la sua guida è manifesta.",
+          "en.karamati": "The Books of the Everlasting, Who sent down the Qurʾān, are contained in it: its guidance is manifest.",
+          "fr.karamati": "Les Livres du Permanent, qui a fait descendre le Coran, sont contenus en lui : sa guidance est manifeste."
+        }
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "تِلَاوَةُ الْقُرْءَانِ وَجَّهَتْ إِلَى ۞ غَيْرِ الَّذِى يَتْلُو الْعِدَى وَالْوَجَلَا",
+        "translations": {
+          "it.karamati": "La recitazione del Corano ha volto verso altri che il recitante i nemici e la paura.",
+          "en.karamati": "The recitation of the Qurʾān has turned enemies and fear towards others than the reciter.",
+          "fr.karamati": "La récitation du Coran a détourné vers d'autres que le récitant les ennemis et la peur."
+        }
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "أَمَانُ مَنْ يَّتْلُو الْكِتَابَ دَآئِمُ ۞ وَلَا يَلُومُهُ دَوَامًا لَّآئِمُ",
+        "translations": {
+          "it.karamati": "La sicurezza di chi recita il Libro è perenne, e nessun biasimatore lo biasimerà mai.",
+          "en.karamati": "The safety of whoever recites the Book is lasting, and no blamer will ever blame him.",
+          "fr.karamati": "La sécurité de celui qui récite le Livre est perpétuelle, et nul censeur ne le blâmera jamais."
+        }
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "بِنَآءُ قَارِءِ الْكِتَابِ يَعْتَلِى ۞ بِلَا انْسِفَالٍ عِنْدَ بَاقٍ مُّنْزِلِ",
+        "translations": {
+          "it.karamati": "L'edificio di chi recita il Libro si eleva, senza abbassarsi, presso il Permanente che (lo) ha fatto discendere.",
+          "en.karamati": "The building of the reciter of the Book rises, never sinking, with the Everlasting Who sent (it) down.",
+          "fr.karamati": "L'édifice de celui qui récite le Livre s'élève, sans s'abaisser, auprès du Permanent qui (l')a fait descendre."
+        }
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "لَا شَكَّ أَنَّ الْمُصْطَفَى قَدْ فَاقَ ۞ فِى خَلْقِهِۦ وَخُلْقِهِ اتِّفَاقَا",
+        "translations": {
+          "it.karamati": "Non vi è dubbio che l'Eletto abbia superato (tutti), nell'aspetto e nel carattere, per unanime consenso.",
+          "en.karamati": "There is no doubt that the Chosen One has surpassed (all), in form and in character, by common consent.",
+          "fr.karamati": "Il n'y a pas de doute que l'Élu a surpassé (tous), par l'aspect et le caractère, d'un commun accord."
+        }
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "إِنَّ ابْنَ عَبْدِ اللَّهِ فَاقَ كُلَّ مَنْ ۞ أَبْدَاهُ أَوْ يُبْدِيهِ خَالِقُ الزَّمَنْ",
+        "translations": {
+          "it.karamati": "In verità il figlio di ʿAbd Allāh ha superato chiunque il Creatore del tempo abbia fatto apparire o farà apparire.",
+          "en.karamati": "Truly, the son of ʿAbd Allāh has surpassed everyone the Creator of time has brought forth or will bring forth.",
+          "fr.karamati": "En vérité, le fils de ʿAbd Allāh a surpassé quiconque le Créateur du temps a fait paraître ou fera paraître."
+        }
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "رَفَعَهُ فَوْقَ الْبَرَايَا الرَّافِعُ ۞ مِنْهُ بِهِۦ تَاتِيهِمُ الْمَنَافِعُ",
+        "translations": {
+          "it.karamati": "L'Elevatore (Ar-Rāfiʿ) lo ha innalzato al di sopra delle creature: da Lui, per mezzo di lui, giungono loro i benefici.",
+          "en.karamati": "The Exalter (Ar-Rāfiʿ) has raised him above creatures: from Him, through him, benefits come to them.",
+          "fr.karamati": "L'Élévateur (Ar-Rāfiʿ) l'a élevé au-dessus des créatures : de Lui, par lui, leur parviennent les bienfaits."
+        }
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "يَارَبِّ صَلِّ بِسَلَامٍ تَقْبَلُ ۞ مِنِّى بِهِۦ عَلَيْهِ نِعْمَ الْأَفْضَلُ",
+        "translations": {
+          "it.karamati": "O Signore, benedici con una pace che Tu accolga da me per mezzo di essa, su di lui: quale eccellente, il più eccellente!",
+          "en.karamati": "O Lord, bless him, with a peace that You accept from me through it: how excellent, the most excellent!",
+          "fr.karamati": "Ô Seigneur, bénis, avec une paix que Tu agrées de moi par elle, sur lui : quel excellent, le plus excellent !"
+        }
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "بِالْئَالِ وَالصَّحْبِ ذَوِى الْأَمَانِ ۞ يَامَنْ كَفَانِى الضُّرَّ كَالشَّيْطَانِ",
+        "translations": {
+          "it.karamati": "con la Famiglia e i Compagni, dotati di sicurezza, o Tu che mi hai preservato dal danno come da Satana.",
+          "en.karamati": "with the Family and the Companions, people of safety, O You Who have spared me harm as (You spared me) Satan.",
+          "fr.karamati": "avec la Famille et les Compagnons, doués de sécurité, ô Toi qui m'as préservé du mal comme de Satan."
+        }
+      }
+    ]
+  }
+}

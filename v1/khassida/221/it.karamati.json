@@ -1,0 +1,363 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 221,
+    "name": "Mimiya 4",
+    "transliterationName": "Mimiya 4",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "appNumber": 151,
+        "text": "Se fosse stato sano di mente, avrebbe fatto pace con lui (Muḥammad) prima che divampasse la fiamma d'una guerra che mostrò costernazione."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "appNumber": 152,
+        "text": "Ma la metà del suo nome («ignoranza» in Abū Jahl) lo trascinò alla rovina, poiché la sorte di chi porta un nome trae origine dal suo nome."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "appNumber": 153,
+        "text": "Se non fosse stato per la sua sventura, non avrebbe sfidato a duello Colui (Muḥammad) senza il quale il Creatore (Allah) non avrebbe tratto all'esistenza creatura alcuna."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "appNumber": 154,
+        "text": "Lo benedica Colui (Allah) che gli concesse un miracolo in un lancio (di sassolini, cf. Corano 8:17) dinanzi al quale l'esercito tremò e si volse in fuga."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "appNumber": 155,
+        "text": "Le prove manifeste del Vero (Allah) non rimangono celate a nessuno, se non a chi ha il cuore colpito da cecità."
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "appNumber": 156,
+        "text": "La cecità del cuore è un male per il quale non vi è rimedio, se non l'ingresso nella Fiamma ardente (Laẓā, cf. Corano 70:15), dimora di chi commette ingiustizia."
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "appNumber": 157,
+        "text": "Il Selezionato (Al-Muntaqā, Muḥammad) possiede miracoli che nessuno osa contrastare, se non uno sciagurato reietto che non vedrà appagamento."
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "appNumber": 158,
+        "text": "Muḥammad è il signore dei signori tutti quanti: per mezzo suo avvenne la creazione dell'umanità da parte di un Creatore immenso (Allah)."
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "appNumber": 159,
+        "text": "Se non fosse stato per il Profeta, figlio di ʿAbdullāh (Muḥammad), non sarebbero mai affluiti i doni di Allah verso gli eletti e i dotti."
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "appNumber": 160,
+        "text": "Il Libro del Migliore delle creature (il Corano) è la sorgente di tutte le scienze insieme; esso è il Libro tale che chiunque lo respinge è privato (della grazia)."
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "appNumber": 161,
+        "text": "Chiunque non prenda a modello il Messaggero di Allah (Muḥammad) nella propria religione è un illuso che vedrà i castighi."
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "appNumber": 162,
+        "text": "Lo benedica Colui (Allah) che lo ha inviato con la Verità quale Suo servo e Messaggero, luce per chiunque si sia salvato."
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "appNumber": 163,
+        "text": "Su di lui (Muḥammad) sia il saluto di pace di Colui (Allah) che ha perpetuato le sue meraviglie in segreto e in palese, per onorare Colui che è nobile."
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "appNumber": 164,
+        "text": "Le prove manifeste di Allah non rimangono celate a nessuno, se non a colui la cui sventura è stata già inscritta."
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "appNumber": 165,
+        "text": "Quanto è eccellente il Libro (il Corano) che ha reso impotenti gli eloquenti, e dinanzi a qualcosa di simile si è stancato chiunque faccia scorrere il calamo!"
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "appNumber": 166,
+        "text": "Quanto è nobile questo Libro che ha guarito i mali, e ha salvato i Compagni tutti quanti dalla rovina e dalla cecità!"
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "appNumber": 167,
+        "text": "Esso è il Libro su cui non vi è dubbio alcuno (Corano 2:2), guida per chiunque tema un danno che arreca afflizione."
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "appNumber": 168,
+        "text": "Esso è la retta guida e il Sentiero diritto per noi (cf. Corano 1:6): beatitudine (Ṭūbā) a chiunque vi si tenga saldo!"
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "appNumber": 169,
+        "text": "Esso è il desiderio, l'altezza e la luce per i nobili; perciò chi non brama il bene tramite esso è malato."
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "appNumber": 170,
+        "text": "Esso è la via in cui non vi è tortuosità alcuna (cf. Corano 18:1) per chi cammina verso Colui (Allah) che ha tratto all'esistenza le grazie."
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "appNumber": 171,
+        "text": "Comando e divieto, promessa così come minaccia insieme vi sono stati stabiliti quale guida sicura per chi comprende."
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "appNumber": 172,
+        "text": "Chiunque perseveri nel servirlo cercando il Volto di Allah, costui invero non incontrerà né il Fuoco né il dolore."
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "appNumber": 173,
+        "text": "Esso infatti è l'impugnatura saldissima (Corano 2:256): chi l'afferra è rettamente guidato e da ogni genere di perdita è preservato."
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "appNumber": 174,
+        "text": "E chiunque gli resti assiduo recitando in ogni tempo le sue lettere con meditazione, costui raccoglie un ricco bottino."
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "appNumber": 175,
+        "text": "Ma chi se ne allontana nel tempo, ritraendosi in disparte, costui invero è tenuto lontano da ciò che reca nobiltà."
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "appNumber": 176,
+        "text": "In verità io lodo un Signore (Allah) che me ne ha fatto dono generoso e mi ha allontanato da tutto ciò che reca afflizione."
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "appNumber": 177,
+        "text": "Non mi ha distolto dal Libro di Allah, nostro Creatore, né povertà né danno, che pur hanno distolto chi è stato reso sospetto."
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "appNumber": 178,
+        "text": "Non mi hanno distolto da esso cose che si annoverano fino a sette vizi, i quali hanno distolto ogni uomo privato (della grazia)."
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "appNumber": 179,
+        "text": "Il peccato, la superbia, l'ostinazione nello svago, l'amore del basso mondo e l'affidarsi alle creature per avidità,"
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "appNumber": 180,
+        "text": "La debolezza della certezza, che distoglie il creato dall'abbandono fiducioso (in Allah), e l'innovazione biasimevole: l'abbandono di tutte queste cose è doveroso."
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "appNumber": 181,
+        "text": "Ho conversato intimamente con il mio Signore tramite esso (il Corano) in mare, rendendo servizi per mezzo suo al Migliore creato (Muḥammad), la cui guida è eccelsa."
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "appNumber": 182,
+        "text": "Ho conversato intimamente con il mio Signore tramite esso sulla terraferma, compiaciuto di un Inviato (Muḥammad) che lo ha recato quale Monito che dissipa le tenebre."
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "appNumber": 183,
+        "text": "Allah mi ha fatto dono del Corano con dono di compiacimento, e io non abbandonerò mai un Monito che mi ha attirato nobiltà."
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "appNumber": 184,
+        "text": "Recito un Libro di cui mi ha fatto dono il mio Re (Allah) tramite lui (Muḥammad) per Lui, e che ha guidato gli eletti e i dotti."
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "appNumber": 185,
+        "text": "Lo benedica Colui (Allah) mediante il Quale manifesto le sue virtù e che spezza in eterno chiunque miri a recarmi danno."
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "appNumber": 186,
+        "text": "Sulla Famiglia, sui Compagni e su quanti bramano la sua Legge, così come per mezzo suo Allah ha messo in rotta chi non mi ama."
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "appNumber": 187,
+        "text": "Su di lui (Muḥammad) mandi pace una Guida (Al-Hādī) che per mezzo suo ha condotto a me soccorso spirituale, e ha respinto verso altri che me il terrore e la tenebra."
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "appNumber": 188,
+        "text": "Lo benedica Colui (Allah) al Quale appartiene in eterno la mia lode per la grazia custodita, in una letizia che rende eccellenti i servizi."
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "appNumber": 189,
+        "text": "Sulla Famiglia, sui Compagni e sulle guide tutte quante, finché il Migliore di quanti hanno sorriso (Muḥammad) condurrà a me la migliore delle belle ricompense."
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "appNumber": 190,
+        "text": "Lo benedica, con saluto di pace senza numero, un Permanente (Al-Bāqī), Antico (Al-Qadīm), che ha preservato dalla follia tutto ciò che ho conseguito."
+      },
+      {
+        "number": 41,
+        "verseFrom": 81,
+        "verseTo": 82,
+        "appNumber": 191,
+        "text": "Sulla Famiglia e sui Compagni, coloro la cui eccellenza è apparsa manifesta, finché Allah condurrà a me grazie nella Sua Rivelazione."
+      },
+      {
+        "number": 42,
+        "verseFrom": 83,
+        "verseTo": 84,
+        "appNumber": 192,
+        "text": "Lo benedica Colui (Allah) che ha condotto a me il suo servizio, d'una guida che desta l'uomo accorto e chi è tardo d'ingegno."
+      },
+      {
+        "number": 43,
+        "verseFrom": 85,
+        "verseTo": 86,
+        "appNumber": 193,
+        "text": "Sulla Famiglia, sui Compagni e sugli amati tutti quanti, così come per mezzo suo ha condotto a me ciò che è lecito e cancella la viltà."
+      },
+      {
+        "number": 44,
+        "verseFrom": 87,
+        "verseTo": 88,
+        "appNumber": 194,
+        "text": "Lo benedica, con il saluto di pace, Colui (Allah) che mi ha posto al suo servizio tramite lui, insieme al seguito che Egli ha scelto per me."
+      },
+      {
+        "number": 45,
+        "verseFrom": 89,
+        "verseTo": 90,
+        "appNumber": 195,
+        "text": "Sulla Famiglia, sui Compagni e sui loro seguaci tutti quanti, così come Egli (Allah) mi ha preservato da ciò che è riprovevole e da quanto è proibito."
+      },
+      {
+        "number": 46,
+        "verseFrom": 91,
+        "verseTo": 92,
+        "appNumber": 196,
+        "text": "Lo benedica, con il saluto di pace, Colui (Allah) che mi onora con ciò che respinge verso altri che me il ripudiato e il vile."
+      },
+      {
+        "number": 47,
+        "verseFrom": 93,
+        "verseTo": 94,
+        "appNumber": 197,
+        "text": "Sulla Famiglia e sui Compagni, genti del bene e del puro monoteismo, così come Egli (Allah) mi ha preservato da ciò che non piace a chi è nobile."
+      },
+      {
+        "number": 48,
+        "verseFrom": 95,
+        "verseTo": 96,
+        "appNumber": 198,
+        "text": "Lo benedica, con il saluto di pace, Colui (Allah) che mi conduce con il ricordo (dhikr) e la gratitudine verso i Giardini (del Paradiso), con decreto sovrano."
+      },
+      {
+        "number": 49,
+        "verseFrom": 97,
+        "verseTo": 98,
+        "appNumber": 199,
+        "text": "Sulla Famiglia e sui Compagni, finché un uomo otterrà il proprio intento senza misura né inganno, e finché giungerà a buon compimento."
+      },
+      {
+        "number": 50,
+        "verseFrom": 99,
+        "verseTo": 100,
+        "appNumber": 200,
+        "text": "Mi sono rimesso ad Allah, Signore dei mondi, mediante Muḥammad, colui con il quale la missione profetica è stata suggellata."
+      }
+    ]
+  }
+}

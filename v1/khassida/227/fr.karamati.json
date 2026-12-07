@@ -1,0 +1,31 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 227,
+    "name": "Nafahani",
+    "transliterationName": "Nafahani",
+    "meter": null,
+    "edition": "fr.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "M'a été profitable Celui qui n'est ni fils ni père (cf. Coran 112:3), et ainsi mon âme s'est apaisée."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Sur celui qui est né le meilleur des fils et le meilleur des pères, dans le meilleur des pays (La Mecque),"
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "avec sa Famille, ses Compagnons et ceux qui louent, (soit) la bénédiction du Seigneur du Trône immense, l'Absolu (Aṣ-Ṣamad)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 217,
+    "name": "Matlabul Maqarri",
+    "transliterationName": "Matlabul Maqarri",
+    "meter": null,
+    "edition": "fr.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "A dit le petit serviteur d'Allah, Aḥmad le blâmable, celui qui puise sa force dans la puissance du Très-Miséricordieux (Ar-Raḥīm) :"
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Louange à Allah qui, par Sa grâce, a voilé mes défauts aux yeux des créatures,"
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "au point qu'elles pensent que je suis un homme de religion et qu'elles magnifient mon rang en tout temps,"
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "bien que je sois plus vil que tout homme ignoble : gloire à Lui, Seigneur Généreux (Karīm) et Sage (Ḥakīm) !"
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "Puis les deux saluts (la bénédiction et la paix) sans fin sur le Généreux, maître de la pudeur (Muḥammad),"
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "Muḥammad, doué d'un caractère sublime (Coran 68:4), ainsi que sur (sa) Famille et les Compagnons, hommes de pleine soumission."
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "Or mon dessein aujourd'hui est la louange d'Allah et la gratitude envers Lui, l'Exalté, sans limite."
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "Il est Dieu (Al-Ilāh), le Créateur (Al-Khāliq), le Tout-Miséricordieux (Ar-Raḥmān) ; et Il est le Très-Miséricordieux (Ar-Raḥīm), le Roi (Al-Malik), le Juge suprême (Ad-Dayyān)."
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "Il est la Paix (As-Salām), le Garant de la foi (Al-Muʾmin), le Très-Saint (Al-Quddūs) ; Il est le Vigilant (Al-Muhaymin), à Lui appartiennent les âmes."
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "Il est le Puissant (Al-ʿAzīz) et Il est le Contraignant (Al-Jabbār), et le Superbe (Al-Mutakabbir) ; Il est le Pardonneur (Al-Ghaffār)."
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "Et l'Initiateur (Al-Mubdiʾ), le Façonneur (Al-Muṣawwir), l'Omniscient (Al-ʿAlīm), le Producteur (Al-Bāriʾ), le Dominateur (Al-Qahhār) et le Sage (Al-Ḥakīm)."
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "Il est Celui qui honore (Al-Muʿizz), Celui qui humilie (Al-Mudhill) et l'Audient (As-Samīʿ) ; Il est le Subtil (Al-Laṭīf), le Juge (Al-Ḥakam), le Juste (Al-ʿAdl), le Créateur merveilleux (Al-Badīʿ)."
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "Et Celui qui élève (Ar-Rāfiʿ), le Très-Aimant (Al-Wadūd), et Il est Celui qui abaisse (Al-Khāfiḍ) ; et Celui qui étend (Al-Bāsiṭ), le Glorieux (Al-Majīd), et Il est Celui qui resserre (Al-Qābiḍ)."
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "Et Il est l'Observateur (Ar-Raqīb), Celui qui exauce (Al-Mujīb), le Vaste (Al-Wāsiʿ), et Celui qui ressuscite (Al-Bāʿith), le Subsistant (Al-Qayyūm), et Il est le Bienfaiteur (An-Nāfiʿ)."
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "Et Il est le Fort (Al-Qawī), l'Inébranlable (Al-Matīn) et le Majestueux (Al-Jalīl) ; et Il est le Protecteur (Al-Walī), l'Indulgent qui efface les fautes (Al-ʿAfuww) et le Garant (Al-Wakīl)."
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "Et l'Unique (Al-Wāḥid), le Donateur de vie (Al-Muḥyī), le Donateur de mort (Al-Mumīt), le Vivant (Al-Ḥayy), et le Très-Élevé (Al-Mutaʿālī), le Bienfaisant (Al-Barr) et le Riche (Al-Ghanī)."
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "Et l'Un (Al-Aḥad), le Singulier (Al-Fard), Il est Celui qui fait avancer (Al-Muqaddim) ; Il est Celui qui fait reculer (Al-Muʾakhkhir), Il est le Vengeur (Al-Muntaqim)."
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "Et l'Apparent (Aẓ-Ẓāhir), le Pourvoyeur (Ar-Razzāq) et le Donateur (Al-Wahhāb) ; et le Caché (Al-Bāṭin), Celui qui ouvre (Al-Fattāḥ) et Celui qui accueille le repentir (At-Tawwāb)."
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "Et Il est le Détenteur de la Majesté et de la Générosité (Dhū l-Jalāl wa l-Ikrām), et le Maître du Royaume (Mālik al-Mulk) à jamais."
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "Et Il est le Très-Compatissant (Ar-Raʾūf), l'Absolu (Aṣ-Ṣamad), Celui qui enrichit (Al-Mughnī), le Digne de louange (Al-Ḥamīd) ; et le Puissant (Al-Qādir), le Tout-Puissant (Al-Muqtadir), le Gouverneur (Al-Wālī), le Droit Guide (Ar-Rashīd)."
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "Et Il est le Grand (Al-Kabīr), le Gardien (Al-Ḥafīẓ) et le Très-Pardonnant (Al-Ghafūr) ; et Il est le Nourricier (Al-Muqīt), Celui qui tient le compte (Al-Ḥasīb) et le Reconnaissant (Ash-Shakūr)."
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "Et l'Héritier (Al-Wārith), le Clairvoyant (Al-Baṣīr), et Il est Celui qui empêche (Al-Māniʿ) ; et Celui qui nuit (Aḍ-Ḍārr), l'Immense (Al-ʿAẓīm), et Il est Celui qui rassemble (Al-Jāmiʿ)."
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "Et Il est le Secoureur (Al-Mughīth), la Vérité (Al-Ḥaqq), le Dispensateur (Al-Muʿṭī) et Lumière (Nūr) ; gloire à Lui, l'Exalté : Il est le Guide (Al-Hādī), le Très-Patient (Aṣ-Ṣabūr)."
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "Et c'est de Lui (Allah) que l'on espère le bien dans les deux demeures : il n'y a donc point de dieu dans l'existence en dehors de Lui."
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "Ô mon Maître, je suis le pauvre, l'éphémère ; et en vérité je suis le serviteur méprisable, le coupable."
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "Je suis le vil, le misérable, l'indigent ; je suis le faible, l'ignorant, le débiteur."
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "Je suis le paresseux, l'impuissant, le lassé ; je suis l'obtus, le pécheur, le blâmable."
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "Je suis le glouton et je suis l'oisif ; et en vérité je suis le dormeur et le bavard."
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "Et en vérité je suis le cupide enclin aux distractions ; et en vérité je suis l'indigent accablé de besoins."
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "Je suis celui qui n'a cessé de demeurer dans la désobéissance et la négligence en tout temps."
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "Je suis celui dont l'effort a été corrompu par l'ostentation, la vanité et la recherche de renommée tout au long de ma vie."
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "Je suis celui que le sommeil a empêché de voir jamais reconnu pour moi un rang spirituel."
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "Je suis celui que le péché blâmable a tenu éloigné des degrés auxquels j'aspirais."
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "Je suis celui que la passion a aujourd'hui empêché d'obtenir ce que chacun de mes pairs a atteint."
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "Je suis celui que les commérages ont empêché d'obtenir ce qu'ont atteint les gens de la perfection."
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "Je suis celui qui mange la chair d'autrui (par la médisance) et qui n'a pas multiplié le bien."
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "Je suis l'injuste qui abonde dans le superflu, et la passion a mené mon esprit à la perdition."
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "text": "Je suis celui qui a négligé ce que mon Seigneur a ordonné, lorsque la somnolence a vaincu mes yeux."
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "text": "Je suis celui qui dort durant les nuits sans prières surérogatoires pour la Face du Gouverneur (Al-Wālī)."
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "text": "Je suis celui qui mange durant le jour sans dévotion volontaire pour la Face du Créateur (Al-Bāriʾ)."
+      },
+      {
+        "number": 41,
+        "verseFrom": 81,
+        "verseTo": 82,
+        "text": "Je suis celui qui n'a pas préservé ses membres de ce que le Vrai (Al-Ḥaqq) a interdit, devenant ainsi enclin au péché."
+      },
+      {
+        "number": 42,
+        "verseFrom": 83,
+        "verseTo": 84,
+        "text": "Je suis celui qui n'a pas évité le blâme, négligeant mes devoirs : « hélas ! quel regret pour ce que (j'ai négligé) ! » (Coran 39:56)."
+      },
+      {
+        "number": 43,
+        "verseFrom": 85,
+        "verseTo": 86,
+        "text": "Pourquoi ne me repentirais-je pas maintenant avec une ferme retenue, implorant le pardon du Très-Pardonnant (Al-Ghaffār) ?"
+      },
+      {
+        "number": 44,
+        "verseFrom": 87,
+        "verseTo": 88,
+        "text": "J'implore le pardon d'Allah l'Immense (Al-ʿAẓīm) et je me repens vers Lui, car Il est, l'Exalté, Celui qui pardonne les péchés."
+      },
+      {
+        "number": 45,
+        "verseFrom": 89,
+        "verseTo": 90,
+        "text": "Ô Subtil (Al-Laṭīf), ô Parfaitement Informé (Al-Khabīr), ô Omniscient (Al-ʿAlīm), pardonne à Ton serviteur qui avoue (ses fautes), ô Longanime (Al-Ḥalīm) !"
+      },
+      {
+        "number": 46,
+        "verseFrom": 91,
+        "verseTo": 92,
+        "text": "Et accueille son repentir : il n'a nul autre que Toi en qui espérer, ni ici-bas ni dans l'au-delà."
+      },
+      {
+        "number": 47,
+        "verseFrom": 93,
+        "verseTo": 94,
+        "text": "Et ne punis pas Ton serviteur vil pour sa bassesse, car Tu n'as jamais cessé d'être Généreux (Karīm)."
+      },
+      {
+        "number": 48,
+        "verseFrom": 95,
+        "verseTo": 96,
+        "text": "Il T'invoque afin que Tu perpétues les grâces que Tu as répandues et les bienfaits dont Tu l'as comblé."
+      },
+      {
+        "number": 49,
+        "verseFrom": 97,
+        "verseTo": 98,
+        "text": "Ne déchire pas le voile dont Tu as couvert ses défauts, de peur qu'il n'encoure l'exécration."
+      },
+      {
+        "number": 50,
+        "verseFrom": 99,
+        "verseTo": 100,
+        "text": "Et voile ses défauts demain (au Jour du Jugement), ô mon Seigneur, comme Tu l'as voilé ici-bas par grâce et générosité."
+      },
+      {
+        "number": 51,
+        "verseFrom": 101,
+        "verseTo": 102,
+        "text": "Et fais de lui l'un de Tes serviteurs dont la condition est droite et qui ont édifié la religion."
+      },
+      {
+        "number": 52,
+        "verseFrom": 103,
+        "verseTo": 104,
+        "text": "Et place-le parmi ceux qui sont mis à l'abri du châtiment et qui « n'éprouveront nulle crainte et ne seront point affligés » (Coran 10:62)."
+      },
+      {
+        "number": 53,
+        "verseFrom": 105,
+        "verseTo": 106,
+        "text": "Et sauve-le, puis guide-le et guide par son entremise, et accorde la sauvegarde à lui ainsi qu'à quiconque lui est attaché,"
+      },
+      {
+        "number": 54,
+        "verseFrom": 107,
+        "verseTo": 108,
+        "text": "ainsi qu'à tout croyant et toute croyante, et à tout homme et toute femme emplis de certitude."
+      },
+      {
+        "number": 55,
+        "verseFrom": 109,
+        "verseTo": 110,
+        "text": "Si Tu n'étais pas plus généreux que tout généreux, ou si Tu n'étais pas plus miséricordieux que tout miséricordieux,"
+      },
+      {
+        "number": 56,
+        "verseFrom": 111,
+        "verseTo": 112,
+        "text": "Tu n'aurais pas voilé aux créatures ma nature honteuse et mon défaut manifeste."
+      },
+      {
+        "number": 57,
+        "verseFrom": 113,
+        "verseTo": 114,
+        "text": "Mais Tu es le Généreux (Al-Karīm) et le Longanime (Al-Ḥalīm), Celui qui voile (As-Sātir), le Pardonneur (Al-Ghāfir) et le Très-Miséricordieux (Ar-Raḥīm)."
+      },
+      {
+        "number": 58,
+        "verseFrom": 115,
+        "verseTo": 116,
+        "text": "À Toi, mon Dieu, appartiennent ensemble la louange et la gratitude, sans fin, pour tout ce qui est advenu."
+      },
+      {
+        "number": 59,
+        "verseFrom": 117,
+        "verseTo": 118,
+        "text": "Et bénis assurément, ô notre Seigneur, et accorde la paix à celui qui a surpassé quiconque s'est élevé,"
+      },
+      {
+        "number": 60,
+        "verseFrom": 119,
+        "verseTo": 120,
+        "text": "Muḥammad, celui qui préserve du blâme, celui dont l'amour est mon viatique jusqu'au Jour de la Résurrection,"
+      },
+      {
+        "number": 61,
+        "verseFrom": 121,
+        "verseTo": 122,
+        "text": "ainsi que sur sa Famille et ses Compagnons, tant que nous obtiendrons une bonne fin par les plus beaux Noms (Al-Asmāʾ al-Ḥusnā)."
+      }
+    ]
+  }
+}

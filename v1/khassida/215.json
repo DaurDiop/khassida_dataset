@@ -1,0 +1,290 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 215,
+    "name": "Mahaa Huyuubii",
+    "transliterationName": "Mahaa Huyuubii",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "مَحَا عُيُوبِى وَمَحَا عِفَاسِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "مَنْ قَادَ لِى الشُّكُورَ فِى أَنْفَاسِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "حَمِدْتُّ رَبًّا قَدْ مَحَا أَدْنَاسِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "مُأَيِّسًا مِّنِّى مَلَا الْخَنَّاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "مَدَّ لِخَطِّى مُخْجِلَ الْغِيَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "مَنْ بِىَ بَاهَى جُمْلَةَ الْأَكْيَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "مَدَّ إِلَىَّ مَنْ لَّهُ جِنَاسِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "بُشَارَةً تَبْقَى بِلَآ أَدْنَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "دِينِىَ تَوْحِيدُ إِلَاهِ النَّاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "بِسُنَّةِ الْمَاحِى مُنَ الْأُنَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "مُحَمَّدٌ رَّئِيسُ كُلِّ رَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "عَلَيْهِ تَسْلِيمَا الْعَلِى نِبْرَاسِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "حِمَى رَسُولِ اللَّهِ عَنْ حُرَّاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "يُغْنِى وَعَنْ حِصْنٍ وَعَنْ تِرَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "مَحَا انْتِحَآ الشَّيْطَانِ وَالْمَعَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "نَحْوِى عَلٍ عَنْ نَّوْمٍ أَوْ نُعَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "مَدَّ لِىَ الطُّهْرَ بِلَآ إِنْجَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "مَنْ قَادَ لِى الْأَمْنَ بِلَآ إِيجَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "دَعَا شُكُورَ اللَّهِ دُونَ بَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "كَوْنُ الْإِلَاهِ لِى بِلَا الْتِبَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "لِلَّهِ كُلِىَ بِلَا وَسْوَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "وَحُزْتُ مُخْجِلَ أَبِى نُوَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "هَدَانِىَ اللَّهُ بِلَا عِفَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "وَقَادَ لِى الرِّضْوَانَ فِى أَنْفَاسِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "مَحَا عُيُوبِى وَمَحَا عِفَاسِى ۞ مَنْ قَادَ لِى الشُّكُورَ فِى أَنْفَاسِى",
+        "translations": {
+          "it.karamati": "Ha cancellato i miei difetti e ha cancellato la mia miseria Colui che mi ha condotto alla gratitudine in ogni mio respiro.",
+          "en.karamati": "He has effaced my faults and effaced my wretchedness Who has led me to gratitude in every breath of mine.",
+          "fr.karamati": "A effacé mes défauts et a effacé ma misère Celui qui m'a conduit à la gratitude dans chacun de mes souffles."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "حَمِدْتُّ رَبًّا قَدْ مَحَا أَدْنَاسِى ۞ مُأَيِّسًا مِّنِّى مَلَا الْخَنَّاسِ",
+        "translations": {
+          "it.karamati": "Ho lodato un Signore che ha cancellato le mie sozzure, facendo disperare di me la schiera del Sussurratore (Corano 114:4).",
+          "en.karamati": "I have praised a Lord Who has effaced my defilements, making the host of the Slinking Whisperer despair of me (Qurʾān 114:4).",
+          "fr.karamati": "J'ai loué un Seigneur qui a effacé mes souillures, faisant désespérer de moi la troupe du Tentateur furtif (Coran 114:4)."
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "مَدَّ لِخَطِّى مُخْجِلَ الْغِيَاسِ ۞ مَنْ بِىَ بَاهَى جُمْلَةَ الْأَكْيَاسِ",
+        "translations": {
+          "it.karamati": "Ha prolungato per la mia scrittura un soccorso che fa arrossire ogni (altro) soccorso Colui che di me si è vantato davanti a tutti i sagaci.",
+          "en.karamati": "He has extended to my writing a succour that puts every (other) succour to shame, Who has boasted of me before all the discerning.",
+          "fr.karamati": "A prolongé pour mon écriture un secours qui fait rougir tout (autre) secours Celui qui s'est glorifié de moi devant tous les sagaces."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "مَدَّ إِلَىَّ مَنْ لَّهُ جِنَاسِى ۞ بُشَارَةً تَبْقَى بِلَآ أَدْنَاسِ",
+        "translations": {
+          "it.karamati": "Mi ha porto colui al quale (sono dedicate) le mie paronomasie una buona novella che resta, senza sozzure.",
+          "en.karamati": "He to whom my paronomasias (are dedicated) has extended to me glad tidings that remain, without defilement.",
+          "fr.karamati": "M'a tendu celui à qui (sont dédiées) mes paronomases une bonne nouvelle qui demeure, sans souillures."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "دِينِىَ تَوْحِيدُ إِلَاهِ النَّاسِ ۞ بِسُنَّةِ الْمَاحِى مُنَ الْأُنَاسِ",
+        "translations": {
+          "it.karamati": "La mia religione è l'Unicità del Dio degli uomini (Corano 114:3), secondo la Sunna del Cancellatore, speranza degli uomini.",
+          "en.karamati": "My religion is the Oneness of the God of mankind (Qurʾān 114:3), according to the Sunna of the Effacer, the hope of mankind.",
+          "fr.karamati": "Ma religion est l'Unicité du Dieu des hommes (Coran 114:3), selon la Sunna de l'Effaceur, espérance des hommes."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "مُحَمَّدٌ رَّئِيسُ كُلِّ رَاسِ ۞ عَلَيْهِ تَسْلِيمَا الْعَلِى نِبْرَاسِۦ",
+        "translations": {
+          "it.karamati": "Muḥammad, capo di ogni capo: su di lui i due saluti di pace dell'Altissimo (Al-ʿAlī); (egli è) la mia lampada.",
+          "en.karamati": "Muḥammad, head of every head: upon him the two greetings of peace of the Most High (Al-ʿAlī); (he is) my lamp.",
+          "fr.karamati": "Muḥammad, chef de tout chef : sur lui les deux saluts de paix du Très-Haut (Al-ʿAlī) ; (il est) ma lampe."
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "حِمَى رَسُولِ اللَّهِ عَنْ حُرَّاسِ ۞ يُغْنِى وَعَنْ حِصْنٍ وَعَنْ تِرَاسِ",
+        "translations": {
+          "it.karamati": "La protezione dell'Inviato di Allah rende superflue le sentinelle, le fortezze e gli scudi.",
+          "en.karamati": "The protection of the Messenger of Allah makes sentries, fortresses and shields needless.",
+          "fr.karamati": "La protection de l'Envoyé d'Allah dispense des sentinelles, des forteresses et des boucliers."
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "مَحَا انْتِحَآ الشَّيْطَانِ وَالْمَعَاسِ ۞ نَحْوِى عَلٍ عَنْ نَّوْمٍ أَوْ نُعَاسِ",
+        "translations": {
+          "it.karamati": "Ha cancellato l'incedere di Satana e delle disobbedienze verso di me un Altissimo, esente da sonno e da sopore (cf. Corano 2:255).",
+          "en.karamati": "A Most High One, free from sleep and slumber (cf. Qurʾān 2:255), has effaced the advance of Satan and of disobediences towards me.",
+          "fr.karamati": "A effacé l'avancée de Satan et des désobéissances vers moi un Très-Haut, exempt de sommeil et d'assoupissement (cf. Coran 2:255)."
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "مَدَّ لِىَ الطُّهْرَ بِلَآ إِنْجَاسِ ۞ مَنْ قَادَ لِى الْأَمْنَ بِلَآ إِيجَاسِ",
+        "translations": {
+          "it.karamati": "Mi ha porto la purezza senza impurità Colui che mi ha condotto la sicurezza senza timore (celato).",
+          "en.karamati": "He has extended to me purity without impurity Who has brought me safety without (hidden) fear.",
+          "fr.karamati": "M'a tendu la pureté sans impureté Celui qui m'a conduit la sécurité sans crainte (cachée)."
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "دَعَا شُكُورَ اللَّهِ دُونَ بَاسِ ۞ كَوْنُ الْإِلَاهِ لِى بِلَا الْتِبَاسِ",
+        "translations": {
+          "it.karamati": "Ha chiamato alla gratitudine verso Allah, senza danno, l'essere Dio per me, senza ambiguità.",
+          "en.karamati": "God's being for me, beyond ambiguity, has called (me) to gratitude towards Allah, without harm.",
+          "fr.karamati": "A appelé à la gratitude envers Allah, sans mal, le fait que Dieu soit pour moi, sans ambiguïté."
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "لِلَّهِ كُلِىَ بِلَا وَسْوَاسِ ۞ وَحُزْتُ مُخْجِلَ أَبِى نُوَاسِ",
+        "translations": {
+          "it.karamati": "Ad Allah (appartiene) tutto me stesso, senza sussurro (diabolico), e ho ottenuto ciò che fa arrossire Abū Nuwās.",
+          "en.karamati": "To Allah (belongs) all of me, without (devilish) whispering, and I have attained what puts Abū Nuwās to shame.",
+          "fr.karamati": "À Allah (appartient) tout mon être, sans murmure (diabolique), et j'ai obtenu ce qui fait rougir Abū Nuwās."
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "هَدَانِىَ اللَّهُ بِلَا عِفَاسِ ۞ وَقَادَ لِى الرِّضْوَانَ فِى أَنْفَاسِ",
+        "translations": {
+          "it.karamati": "Allah mi ha guidato senza miseria e mi ha condotto il compiacimento in ogni respiro.",
+          "en.karamati": "Allah has guided me without wretchedness and brought me His good pleasure in every breath.",
+          "fr.karamati": "Allah m'a guidé sans misère et m'a conduit l'agrément à chaque souffle."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 199,
+    "name": "Allaahu Hayyun Samadun",
+    "transliterationName": "Allaahu Hayyun Samadun",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "اللَّهُ حَىٌّ صَمَدٌ وَبَاقِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "سُبْحَانَهُ ذُو كَنَفٍ وَوَاقِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "وَنَحْنُ فِى كَنَفِهِ الْمَنِيعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "مِنْ كُلِّ شَرٍّ وَأَذًى شَنِيعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "مُسْتَمْسِكِينَ بِالْغِيَاثِ أَحْمَدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "خَيْرِ الْأَنَامِ مُنْتَهًى وَمُبْتَدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "مَنْ قَالَهَا فِى زَمَنِ الْوَبَآءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "أَمَنَّهُ اللَّهُ مِنَ الْبَلَآءِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "اللَّهُ حَىٌّ صَمَدٌ وَبَاقِ ۞ سُبْحَانَهُ ذُو كَنَفٍ وَوَاقِ",
+        "translations": {
+          "it.karamati": "Allah è il Vivente (Al-Ḥayy), l'Assoluto (Aṣ-Ṣamad) e il Permanente (Al-Bāqī); gloria a Lui, Signore della protezione e Preservatore.",
+          "en.karamati": "Allah is the Ever-Living (Al-Ḥayy), the Self-Sufficient (Aṣ-Ṣamad) and the Everlasting (Al-Bāqī); glory be to Him, Lord of protection and Preserver.",
+          "fr.karamati": "Allah est le Vivant (Al-Ḥayy), l'Absolu (Aṣ-Ṣamad) et le Permanent (Al-Bāqī) ; gloire à Lui, Maître de la protection et Préservateur."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "وَنَحْنُ فِى كَنَفِهِ الْمَنِيعِ ۞ مِنْ كُلِّ شَرٍّ وَأَذًى شَنِيعِ",
+        "translations": {
+          "it.karamati": "E noi siamo sotto la Sua protezione inespugnabile, (al riparo) da ogni male e da ogni nocumento orrendo,",
+          "en.karamati": "And we are within His impregnable protection, (sheltered) from every evil and every hideous harm,",
+          "fr.karamati": "Et nous sommes sous Sa protection inexpugnable, (à l'abri) de tout mal et de tout tort affreux,"
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "مُسْتَمْسِكِينَ بِالْغِيَاثِ أَحْمَدَا ۞ خَيْرِ الْأَنَامِ مُنْتَهًى وَمُبْتَدَا",
+        "translations": {
+          "it.karamati": "aggrappati al Soccorso, Aḥmad, il migliore degli uomini, alla fine e al principio.",
+          "en.karamati": "holding fast to the Succour, Aḥmad, the best of mankind, at the end and at the beginning.",
+          "fr.karamati": "cramponnés au Secours, Aḥmad, le meilleur des hommes, à la fin et au commencement."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "مَنْ قَالَهَا فِى زَمَنِ الْوَبَآءِ ۞ أَمَنَّهُ اللَّهُ مِنَ الْبَلَآءِ",
+        "translations": {
+          "it.karamati": "Chi li recita in tempo di epidemia, Allah lo rende sicuro dalla calamità.",
+          "en.karamati": "Whoever recites them in time of epidemic, Allah makes him safe from calamity.",
+          "fr.karamati": "Quiconque les récite au temps de l'épidémie, Allah le met en sûreté contre la calamité."
+        }
+      }
+    ]
+  }
+}

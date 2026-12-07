@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 209,
+    "name": "Jamsashin",
+    "transliterationName": "Jamsashin",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Hai riunito per me ciò che non è stato né sarà per alcun (essere) contingente, o Tu a cui appartiene il «Sii, ed è»."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Mi hai dato in possesso — Tu, il Sovrano e il Re — ciò che non è stato (dato) né a un angelo né a un re."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Mi hai abbeverato fino al cuore con le acque del Tuo Invisibile, o Tu che mi hai condotto la migliore delle vite."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Mi hai reso grazie presso tutte le Tue schiere, o migliore dei vicini, presso il Quale io sono dimorato."
+      }
+    ]
+  }
+}

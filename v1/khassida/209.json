@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 209,
+    "name": "Jamsashin",
+    "transliterationName": "Jamsashin",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "جَمَعْتَ لِى مَالَمْ يَكُونْ وَلَا يَكُونْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "لِمُمْكِنٍ يَامَنْ لَهُ كُنْ فَيَكُونْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "مَلَّكْتَنِى أَنْتَ الْمَلِيكُ وَالْمَلِكْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "مَالَمْ يَكُنْ لِّمَلِكٍ أَوْ لِمَلِكْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "سَقَيْتَنِى إِلَى الْجِنَّانِ بِيَاهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "غَيْبِكَ يَامَنْ قَادَ لِى خَيْرَ حَيَاهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "شَكَرْتَنِى عِنْدَ جَمِيعِ جُنْدِكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "يَاخَيْرَ جَارٍ قَدْ مَكَثْتُ عِنْدَكَا",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "جَمَعْتَ لِى مَالَمْ يَكُونْ وَلَا يَكُونْ ۞ لِمُمْكِنٍ يَامَنْ لَهُ كُنْ فَيَكُونْ",
+        "translations": {
+          "it.karamati": "Hai riunito per me ciò che non è stato né sarà per alcun (essere) contingente, o Tu a cui appartiene il «Sii, ed è».",
+          "en.karamati": "You have gathered for me what has not been nor will be for any contingent (being), O You to Whom belongs the \"Be, and it is\".",
+          "fr.karamati": "Tu as réuni pour moi ce qui n'a été ni ne sera pour aucun (être) contingent, ô Toi à qui appartient le « Sois, et c'est »."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "مَلَّكْتَنِى أَنْتَ الْمَلِيكُ وَالْمَلِكْ ۞ مَالَمْ يَكُنْ لِّمَلِكٍ أَوْ لِمَلِكْ",
+        "translations": {
+          "it.karamati": "Mi hai dato in possesso — Tu, il Sovrano e il Re — ciò che non è stato (dato) né a un angelo né a un re.",
+          "en.karamati": "You have given me to possess — You, the Sovereign and the King — what has not been (given) to an angel nor to a king.",
+          "fr.karamati": "Tu m'as donné en possession — Toi, le Souverain et le Roi — ce qui n'a été (donné) ni à un ange ni à un roi."
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "سَقَيْتَنِى إِلَى الْجِنَّانِ بِيَاهْ ۞ غَيْبِكَ يَامَنْ قَادَ لِى خَيْرَ حَيَاهْ",
+        "translations": {
+          "it.karamati": "Mi hai abbeverato fino al cuore con le acque del Tuo Invisibile, o Tu che mi hai condotto la migliore delle vite.",
+          "en.karamati": "You have given me to drink, to the heart, of the waters of Your Unseen, O You Who have brought me the best of lives.",
+          "fr.karamati": "Tu m'as abreuvé jusqu'au cœur des eaux de Ton Invisible, ô Toi qui m'as conduit la meilleure des vies."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "شَكَرْتَنِى عِنْدَ جَمِيعِ جُنْدِكَا ۞ يَاخَيْرَ جَارٍ قَدْ مَكَثْتُ عِنْدَكَا",
+        "translations": {
+          "it.karamati": "Mi hai reso grazie presso tutte le Tue schiere, o migliore dei vicini, presso il Quale io sono dimorato.",
+          "en.karamati": "You have thanked me before all Your hosts, O best of neighbours, with Whom I have dwelt.",
+          "fr.karamati": "Tu m'as rendu grâce auprès de toutes Tes armées, ô le meilleur des voisins, auprès de qui j'ai demeuré."
+        }
+      }
+    ]
+  }
+}

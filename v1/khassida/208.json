@@ -1,0 +1,1463 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 208,
+    "name": "Jalibatul Burur",
+    "transliterationName": "Jalibatul Burur",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "قَالَ لِوَجْهِ اللَّهِ عَبْدُهُ الْخَدِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "كَانَ لَهُ بِالْكَرَمِ الْبَاقِي الْقَدِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "بِسْمِ الْإِلَهِ حَبَّذَا الرَّحْمَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "نِعْمَ الرَّحِيمُ جَاءَنِي الْأَمَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "أَعَاذَنِي الْبَاقِي مِنَ الشَّيْطَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "فِي كُلِّ مَجْلِسٍ وَفِي أَوْطَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "إِلَى سِوَايَ الضُّرُّ وَاللَّعِينُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "وَكَانَ لِي بِالْكَرَمِ الْمُعِينُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "إِلَى سِوَايَ الْكَدُّ كَالْأَعْدَاءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "وَكَانَ لِي الْبَاقِي بِغَيْرِ الدَّاءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "الْحَمْدُ وَالشُّكْرُ بِلَا انْصِرَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "لِلَّهِ ذِي الْجَلَالِ وَالْإِكْرَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "وَأَفْضَلُ الصَّلَاةِ وَالسَّلَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "عَلَى الَّذِي لَهُ بِهِ كَلَامِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "وَأَنْفَعُ الصَّلَاةِ وَالتَّسْلِيمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "عَلَى الَّذِي خِدْمَتُهُ عُلُومِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "وَأَبْرَكُ الصَّلَاةِ مَعْ خَيْرِ السَّلَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "عَلَى النَّبِيِّ الْمُنْتَقَى الْمَاحِي الْمَلَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "سَيِّدِنَا حَبِيبِنَا الْخَلِيلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "شَفِيعِنَا الْمُكَثِّرِ الْقَلِيلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "مُحَمَّدٍ لَيْثِ الْعِدَى ذِي الْعِلْمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "مَنِ امَّحَى ظُلْمِي بِهِ ذَا عِلْمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "عَلَيْهِ فِي آلٍ وَصَحْبٍ كَرُمُوا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "صَلَاةُ مَنْ مِنْهُ أَتَانِي الْكَرَمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "عَلَيْهِ فِي آلٍ وَصَحْبٍ عَظُمُوا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "سَلَامُ مَنْ مِنْهُ أَتَانِي الْأَعْظَمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "عَلَيْهِ فِي آلٍ وَصَحْبِهِ الرِّجَالْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "صَلَاةُ بَاقٍ قَدْ كَفَانِيَ الْمَجَالْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "وَبَعْدُ فَالْعَوْنُ عَلَى قَصِيدَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "مِنَ الَّذِي مَحَا سِوَى الْمُفِيدَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "تَهْدِي الْمَنَازِلَ مَعَ الْمَوَاطِنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "تَنْفَعُ كُلَّ رَاحِلٍ وَقَاطِنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "أُرْجُوزَةً قَدْ تُخْجِلُ الْيَاقُوتَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "وَالدُّرَّ عِلْمًا لِلْبَرَايَا قُوتَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "مَانِعَةً مِنَ الْأَعَادِي وَالْوَدَبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "حَاوِيَةً خَيْرَ خِصَالٍ وَأَدَبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "سَمَّيْتُهَا جَالِبَةَ الْبُرُورِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "وَإِنَّهَا دَافِعَةُ الْغُرُورِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "يَا طَالِبَ الْوُصُولِ لِلَّهِ الْكَرِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "هَاكَ قَصِيدَةً عُلَاهَا لَا تَرِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "نَظَمَهَا الْعَبْدُ الْخَدِيمُ أَحْمَدُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "لِوَجْهِ مَنْ هُوَ الْإِلَهُ الصَّمَدُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "نَظَمَهَا تَرْبِيَةً وَتَرْقِيَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "لِمَنْ تَعَلَّقُوا بِهِ لِلتَّصْفِيَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "هَاكَ وَصِيَّتِيَ يَا مُرِيدُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "تَحْوِ بِهَا جُمْلَةَ مَا تُرِيدُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "فَقَدِّمِ الْعِلْمَ عَلَى كُلِّ عَمَلْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "إِذَا أَرَدْتَ أَنْ تَفُوزَ بِالْأَمَلْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "وَلَا تَكُنْ فِي كُلِّ يَوْمٍ تَارِكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "تَعَلُّمًا وَاعْمَلْ بِهِ مُدَارِكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "فَالْعِلْمُ يُحْيِي قَلْبَ مَنْ تَعَلَّمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "يُنَوِّرُ النَّفْسَ يَقِيهَا الظُّلَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "وَاعْلَمْ بِأَنَّمَا تَفَاوُتُ الْبَرَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "بِالْعِلْمِ وَالدِّينِ يَكُونُ فَاصْبِرَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "وَبِهِمَا يَفْضُلُ مَنْ قَدْ فَضَلَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "لَا بِتَفَاخُرٍ بِقَوْمٍ فُضَلَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "قَدْ قَالَ رَبُّكَ فَلَا أَنْسَابَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "بَيْنَهُمُ اطْلُبِ الْهُدَى احْتِسَابَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "وَإِنْ تَعَلَّمْتَ فَبِاللَّهِ اسْتَعِنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "وَلَازِمِ الْإِخْلَاصَ مِنْ حَيْثُ تَعِنّْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "وَلَازِمِ الدَّرْسَ لَهُ مَعَ الْوَرَعْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "يُولِجُ مَنْ بِالْفَقْرِ بَابَهُ قَرَعْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "وَالدَّرْسَ وَالْعَمَلَ لَازِمْ كُلَّ حِينْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "وَلَا تَزَلْ مُقْتَدِيًا بِالصَّالِحِينْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 65,
+        "text": "وَخَالِفِ النَّفْسَ الَّتِي تَبْغِي الشِّبَعْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 66,
+        "text": "وَكَثْرَةَ النَّوْمِ وَتَعْصِي الْمُتَّبَعْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 67,
+        "text": "وَفَارِقِ الَّذِي يَعُوقُ أَبَدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 68,
+        "text": "عَنْ خَيْرِ مَعْبُودٍ بِحَقٍّ عُبِدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 69,
+        "text": "خَمْسُ خِصَالٍ تُوجِبُ الْوُصُولَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 70,
+        "text": "لِمَنْ بَرَا الْفُرُوعَ وَالْأُصُولَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 71,
+        "text": "أَوَّلُهَا الصَّلَاةُ فِي الْجَمَاعَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 72,
+        "text": "فَإِنَّهَا تَجُرُّ خَيْرَ طَاعَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 73,
+        "text": "وَالثَّانِ تَرْكُ ذِي عِنَادٍ وَفَسَادْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 74,
+        "text": "فَبِعْ وَلَا تُقِلْ وَلَا تَخْشَ الْكَسَادْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 75,
+        "text": "وَالثَّالِثُ الدُّعَاءُ عِنْدَ قَصْدِكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 76,
+        "text": "لِحَاجَةٍ إِزْرَعْ تَفُزْ بِحَصْدِكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 77,
+        "text": "وَالرَّابِعُ اعْتِبَارُ حَقِّ ذِي الْوَرَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 78,
+        "text": "فِيهِمْ لِوَجْهِ خَالِقٍ قَدْ صَوَّرَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 79,
+        "text": "وَالْخَامِسُ الْإِقْسَاطُ لَا تُفَرِّطَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 80,
+        "text": "وَلَا تَكُنْ فِي أَيِّ شَيْءٍ مُفْرِطَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 81,
+        "text": "يَا طَالِبَ الْوُصُولِ لِلْمَلِيكِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 82,
+        "text": "أَرْبَعَةً خَالِفْ لَدَى السُّلُوكِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 83,
+        "text": "هُمُ الْعِدَى لِكُلِّ مَنْ أَرَادَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 84,
+        "text": "طَاعَةَ مَنْ يُولِي الْفَتَى الْمُرَادَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 85,
+        "text": "إِبْلِيسُ وَالنَّفْسُ كَذَلِكَ الْهَوَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 86,
+        "text": "وَمِثْلُ ذِي الدُّنْيَا مُطِيعُهَا هَوَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 87,
+        "text": "فَلْتَسْجُنِ الْكُلَّ وَكَسِّرِ السِّلَاحْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 88,
+        "text": "وَاطْلُبْ وُصُولًا لِلَّذِي يُعْطِي الْفَلَاحْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 89,
+        "text": "فَلْتَسْجُنِ الشَّيْطَانَ بِالْجُوعِ الْوَسَطْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 90,
+        "text": "فَلْتَسْجُنِ الدُّنْيَا بِبُغْضِ مَنْ قَسَطْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 91,
+        "text": "فَلْتَسْجُنِ النَّفْسَ بِكَثْرَةِ السَّهَرْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 92,
+        "text": "أَمَّا الْهَوَى فَسِجْنُهُ صُمْتًا ظَهَرْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 93,
+        "text": "يَا أَيُّهَا الْمُرِيدُ لَازِمِ الْأَدَبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 94,
+        "text": "فَإِنَّهُ يَكْفِي الْبَلَاءَ وَالْوَدَبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 95,
+        "text": "وَمِنْهُ رَحْمَةُ الصَّغِيرِ بِاحْتِرَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 96,
+        "text": "مَنْ كَانَ فَوْقَكَ فَذَا نَهْجُ الْمَرَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 97,
+        "text": "وَمِنْهُ جَعْلُكَ كَنَفْسِكَ الَّذِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 98,
+        "text": "مَاثَلْتَهُ وَبِالْمُقَدِّمِ لُذِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 99,
+        "text": "وَمِنْهُ إِدْمَانُ النَّصِيحَةِ لِمَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 100,
+        "text": "رَأَيْتَهُ مِنَ الْبَرَايَا فِي الزَّمَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 101,
+        "text": "فَلْتَنْوِ تَوْبَةً لِذِي الْعِصْيَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 102,
+        "text": "لِوَجْهِ مَنْ نَهَى عَنِ الطُّغْيَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 103,
+        "text": "وَفِي الْحَدِيثِ لَا تَزَالُ أُمَّتِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 104,
+        "text": "كُنْ ذَا اقْتِدَاءٍ بِهُدَى الْأَئِمَّةِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 105,
+        "text": "وَلَا تَكُنْ طَالِبَ حَقِّ نَفْسِكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 106,
+        "text": "إِنْ رُمْتَ أَنْ تَكُونَ فَوْقَ جِنْسِكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 107,
+        "text": "فَلَا تُجَالِسْ مَنْ يَكُونُ أَكْبَرَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 108,
+        "text": "مِنْكَ بِلَا ضَرُورَةٍ بَلِ اصْبِرَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 109,
+        "text": "حَتَّى يَكُونَ طَالِبَ الْمُجَالَسَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 110,
+        "text": "مِنْكَ فَجَالِسْهُ بِلَا مُجَانَسَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 111,
+        "text": "فَحَيْثُمَا جَالَسْتَهُ فَبِوَقَارْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 112,
+        "text": "جَالِسْهُ ذَا سَكِينَةٍ مَعَ احْتِقَارْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 113,
+        "text": "وَلَا تَكُنْ فَوْقَ الْفِرَاشِ مَعَ مَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 114,
+        "text": "تَطْلُبُ يُمْنَهُ الَّذِي فِيهِ الْأَمَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 115,
+        "text": "وَلَا تَكُنْ مُلَاصِقًا لَهُ لَدَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 116,
+        "text": "مَجْلِسِهِ وَصَفِّ مِنْهُ الْخَلَدَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 117,
+        "text": "وَمِنْهُ تَرْكُ الذَّنْبِ وَالْعُيُوبِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 118,
+        "text": "تَارِكُهَا يَفُوزُ بِالْغُيُوبِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 119,
+        "text": "وَمِنْهُ عَفْوُكَ بِلَا عُدْوَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 120,
+        "text": "لِوَجْهِ بَاقٍ جَادَ بِالْإِخْوَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 121,
+        "text": "وَمِنْهُ تَكْثِيرُ التِّلَاوَةِ مَعَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 122,
+        "text": "صَلَاتِنَا عَلَى بَشِيرٍ جَمَعَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 123,
+        "text": "صَلَّى عَلَيْهِ اللَّهُ بِالتَّسْلِيمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 124,
+        "text": "وَالْآلِ وَالصَّحْبِ ذَوِي الْعُلُومِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 125,
+        "text": "مَا انْتَفَعَ الْمُرِيدُ بِاتِّبَاعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 126,
+        "text": "أَمْرِ مُرَبِّيهِ طَوِيلِ الْبَاعِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "قَالَ لِوَجْهِ اللَّهِ عَبْدُهُ الْخَدِيمْ ۞ كَانَ لَهُ بِالْكَرَمِ الْبَاقِي الْقَدِيمْ",
+        "translations": {
+          "it.karamati": "Ha detto, per il Volto di Allah, il Suo servo, il Servitore (Khadīm): sia per lui, nella Sua generosità, l'Eterno (Al-Bāqī), il Preesistente (Al-Qadīm).",
+          "en.karamati": "Spoke, for the Countenance of Allah, His servant, the Servant (Khadīm): may the Everlasting (Al-Bāqī), the Eternal without beginning (Al-Qadīm), be with him in generosity.",
+          "fr.karamati": "A dit, pour la Face d'Allah, Son serviteur, le Serviteur (Khadīm) : que soit pour lui, par Sa générosité, l'Éternel (Al-Bāqī), le Préexistant (Al-Qadīm)."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "بِسْمِ الْإِلَهِ حَبَّذَا الرَّحْمَانُ ۞ نِعْمَ الرَّحِيمُ جَاءَنِي الْأَمَانُ",
+        "translations": {
+          "it.karamati": "Nel nome di Dio (Al-Ilāh) — quanto è mirabile il Compassionevole (Ar-Raḥmān), quanto è eccelso il Misericordioso (Ar-Raḥīm)! — mi è giunta la sicurezza.",
+          "en.karamati": "In the name of God (Al-Ilāh) — how admirable is the Most Compassionate (Ar-Raḥmān), how excellent is the Most Merciful (Ar-Raḥīm)! — safety has come to me.",
+          "fr.karamati": "Au nom de Dieu (Al-Ilāh) — qu'Il est admirable, le Tout-Miséricordieux (Ar-Raḥmān), qu'Il est excellent, le Très-Miséricordieux (Ar-Raḥīm) ! — la sécurité m'est parvenue."
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "أَعَاذَنِي الْبَاقِي مِنَ الشَّيْطَانِ ۞ فِي كُلِّ مَجْلِسٍ وَفِي أَوْطَانِ",
+        "translations": {
+          "it.karamati": "L'Eterno (Al-Bāqī) mi ha posto al riparo da Satana, in ogni assemblea e in tutte le dimore.",
+          "en.karamati": "The Everlasting (Al-Bāqī) has sheltered me from Satan, in every gathering and in all homelands.",
+          "fr.karamati": "L'Éternel (Al-Bāqī) m'a préservé de Satan, dans toute assemblée et dans toutes les contrées."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "إِلَى سِوَايَ الضُّرُّ وَاللَّعِينُ ۞ وَكَانَ لِي بِالْكَرَمِ الْمُعِينُ",
+        "translations": {
+          "it.karamati": "Lontano da me, verso altri, siano il danno e il Maledetto (Satana), mentre è stato per me, con la Sua generosità, il Soccorritore (Al-Muʿīn).",
+          "en.karamati": "Away from me, to others, be harm and the Accursed One (Satan), while the Helper (Al-Muʿīn) has been with me in generosity.",
+          "fr.karamati": "Loin de moi, vers d'autres, soient le mal et le Maudit (Satan), tandis qu'est pour moi, par Sa générosité, le Secoureur (Al-Muʿīn)."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "إِلَى سِوَايَ الْكَدُّ كَالْأَعْدَاءِ ۞ وَكَانَ لِي الْبَاقِي بِغَيْرِ الدَّاءِ",
+        "translations": {
+          "it.karamati": "Lontano da me, verso altri, siano la fatica penosa al pari dei nemici, mentre è stato per me l'Eterno (Al-Bāqī), senza alcun male.",
+          "en.karamati": "Away from me, to others, be wearying toil just like the enemies, while the Everlasting (Al-Bāqī) has been for me without any affliction.",
+          "fr.karamati": "Loin de moi, vers d'autres, soient la peine accablante tout comme les ennemis, tandis que l'Éternel (Al-Bāqī) est pour moi sans aucun mal."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "الْحَمْدُ وَالشُّكْرُ بِلَا انْصِرَامِ ۞ لِلَّهِ ذِي الْجَلَالِ وَالْإِكْرَامِ",
+        "translations": {
+          "it.karamati": "La lode e la gratitudine senza fine appartengono ad Allah, il Signore della Maestà e della Munificenza (Dhū l-Jalāli wa l-Ikrām).",
+          "en.karamati": "Praise and gratitude without cessation belong to Allah, Possessor of Majesty and Munificence (Dhū l-Jalāli wa l-Ikrām).",
+          "fr.karamati": "La louange et la gratitude sans interruption appartiennent à Allah, Détenteur de la Majesté et de la Munificence (Dhū l-Jalāli wa l-Ikrām)."
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "وَأَفْضَلُ الصَّلَاةِ وَالسَّلَامِ ۞ عَلَى الَّذِي لَهُ بِهِ كَلَامِي",
+        "translations": {
+          "it.karamati": "E la più eccelsa benedizione e pace siano su Colui (Muḥammad) al quale e per mezzo del quale è rivolto il mio dire,",
+          "en.karamati": "And the most excellent blessing and peace be upon him (Muḥammad), to whom and through whom my speech is directed,",
+          "fr.karamati": "Et la plus excellente prière et paix soient sur Celui (Muḥammad) à qui et par qui s'adresse ma parole,"
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "وَأَنْفَعُ الصَّلَاةِ وَالتَّسْلِيمِ ۞ عَلَى الَّذِي خِدْمَتُهُ عُلُومِي",
+        "translations": {
+          "it.karamati": "e la più giovevole benedizione e salutazione di pace su Colui (Muḥammad) il cui servizio costituisce tutte le mie scienze,",
+          "en.karamati": "and the most beneficial blessing and greeting of peace upon him (Muḥammad), whose service constitutes all my sciences,",
+          "fr.karamati": "et la plus profitable prière et salutation de paix sur Celui (Muḥammad) dont le service constitue toutes mes sciences,"
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "وَأَبْرَكُ الصَّلَاةِ مَعْ خَيْرِ السَّلَامْ ۞ عَلَى النَّبِيِّ الْمُنْتَقَى الْمَاحِي الْمَلَامْ",
+        "translations": {
+          "it.karamati": "e la più benedetta preghiera unita alla migliore pace sul Profeta Prescelto (Muḥammad), Colui che cancella il biasimo (Al-Māḥī),",
+          "en.karamati": "and the most blessed prayer together with the finest peace upon the Chosen Prophet (Muḥammad), the Effacer of blame (Al-Māḥī),",
+          "fr.karamati": "et la plus bénie des prières jointe à la meilleure paix sur le Prophète Élu (Muḥammad), Celui qui efface le blâme (Al-Māḥī),"
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "سَيِّدِنَا حَبِيبِنَا الْخَلِيلِ ۞ شَفِيعِنَا الْمُكَثِّرِ الْقَلِيلِ",
+        "translations": {
+          "it.karamati": "nostro signore, nostro amato, l'Intimo Amico (Al-Khalīl), nostro intercessore che moltiplica ciò che è poco,",
+          "en.karamati": "our master, our beloved, the Intimate Friend (Al-Khalīl), our intercessor who multiplies what is little,",
+          "fr.karamati": "notre seigneur, notre bien-aimé, l'Ami intime (Al-Khalīl), notre intercesseur qui multiplie ce qui est peu,"
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "مُحَمَّدٍ لَيْثِ الْعِدَى ذِي الْعِلْمِ ۞ مَنِ امَّحَى ظُلْمِي بِهِ ذَا عِلْمِ",
+        "translations": {
+          "it.karamati": "Muḥammad, leone contro i nemici, detentore della scienza, colui grazie al quale la mia colpa è stata cancellata, colmo di scienza.",
+          "en.karamati": "Muḥammad, lion against the foes, possessor of knowledge, through whom my wrongdoing was erased, endowed with knowledge.",
+          "fr.karamati": "Muḥammad, lion face aux ennemis, détenteur de la science, celui par qui mon iniquité a été effacée, lui doté de science."
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "عَلَيْهِ فِي آلٍ وَصَحْبٍ كَرُمُوا ۞ صَلَاةُ مَنْ مِنْهُ أَتَانِي الْكَرَمُ",
+        "translations": {
+          "it.karamati": "Su di lui (Muḥammad), in seno a una Famiglia e a Compagni nobilitati, scenda la benedizione di Colui (Allah) dal quale mi è giunta la generosità;",
+          "en.karamati": "Upon him (Muḥammad), amidst a Family and Companions endowed with nobility, be the blessing of Him (Allah) from Whom generosity came to me;",
+          "fr.karamati": "Sur lui (Muḥammad), au sein d'une Famille et de Compagnons anoblis, descende la prière de Celui (Allah) de qui m'est venue la générosité ;"
+        }
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "عَلَيْهِ فِي آلٍ وَصَحْبٍ عَظُمُوا ۞ سَلَامُ مَنْ مِنْهُ أَتَانِي الْأَعْظَمُ",
+        "translations": {
+          "it.karamati": "su di lui, in seno a una Famiglia e a Compagni magnificati, scenda la pace di Colui (Allah) dal quale mi è giunto il dono più grande;",
+          "en.karamati": "upon him, amidst a Family and Companions of great stature, be the peace of Him (Allah) from Whom the greatest bounty came to me;",
+          "fr.karamati": "sur lui, au sein d'une Famille et de Compagnons magnifiés, descende la paix de Celui (Allah) de qui m'est venu le plus grand bienfait ;"
+        }
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "عَلَيْهِ فِي آلٍ وَصَحْبِهِ الرِّجَالْ ۞ صَلَاةُ بَاقٍ قَدْ كَفَانِيَ الْمَجَالْ",
+        "translations": {
+          "it.karamati": "su di lui, in seno a una Famiglia e ai suoi Compagni, uomini valorosi, scenda la benedizione di un Eterno (Al-Bāqī) che mi ha preservato in ogni campo.",
+          "en.karamati": "upon him, amidst a Family and his Companions, men of valor, be the blessing of an Everlasting One (Al-Bāqī) Who has sufficed me in every arena.",
+          "fr.karamati": "sur lui, au sein d'une Famille et de ses Compagnons, hommes valeureux, descende la prière d'un Éternel (Al-Bāqī) qui m'a suffi en tout domaine."
+        }
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "وَبَعْدُ فَالْعَوْنُ عَلَى قَصِيدَهْ ۞ مِنَ الَّذِي مَحَا سِوَى الْمُفِيدَهْ",
+        "translations": {
+          "it.karamati": "Ciò premesso, l'aiuto per comporre una qaṣīda proviene da Colui (Allah) che ha cancellato tutto ciò che non è giovevole,",
+          "en.karamati": "Now then, assistance to compose a qaṣīda comes from Him (Allah) Who has erased all save what is beneficial,",
+          "fr.karamati": "Cela dit, le secours pour composer une qaṣīda vient de Celui (Allah) qui a effacé tout ce qui n'est pas profitable,"
+        }
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "تَهْدِي الْمَنَازِلَ مَعَ الْمَوَاطِنِ ۞ تَنْفَعُ كُلَّ رَاحِلٍ وَقَاطِنِ",
+        "translations": {
+          "it.karamati": "che guida alle stazioni spirituali e alle dimore, e giova a ogni viaggiatore e a ogni residente;",
+          "en.karamati": "guiding to the spiritual stations along with the homelands, benefiting every traveler and every resident;",
+          "fr.karamati": "qui guide vers les stations spirituelles ainsi que les demeures, et profite à tout voyageur comme à tout résident ;"
+        }
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "أُرْجُوزَةً قَدْ تُخْجِلُ الْيَاقُوتَا ۞ وَالدُّرَّ عِلْمًا لِلْبَرَايَا قُوتَا",
+        "translations": {
+          "it.karamati": "un'urjūza (poema in metro rajaz) che fa arrossire il rubino e le perle, scienza che è nutrimento per le creature,",
+          "en.karamati": "an urjūza (poem in rajaz meter) that puts the ruby and pearls to shame, a knowledge that is nourishment for creation,",
+          "fr.karamati": "une urjūza (poème en mètre rajaz) qui fait rougir le rubis et les perles, science qui est subsistance pour les créatures,"
+        }
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "مَانِعَةً مِنَ الْأَعَادِي وَالْوَدَبْ ۞ حَاوِيَةً خَيْرَ خِصَالٍ وَأَدَبْ",
+        "translations": {
+          "it.karamati": "che protegge dai nemici e dalla sventura, e racchiude le migliori virtù e il miglior buon contegno (adab).",
+          "en.karamati": "shielding from enemies and misfortune, and encompassing the finest virtues and spiritual courtesy (adab).",
+          "fr.karamati": "qui protège contre les ennemis et la détresse, et renferme les meilleures vertus et la plus noble bienséance (adab)."
+        }
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "سَمَّيْتُهَا جَالِبَةَ الْبُرُورِ ۞ وَإِنَّهَا دَافِعَةُ الْغُرُورِ",
+        "translations": {
+          "it.karamati": "L'ho chiamata «Colei che attira le opere pie» (Jālibatu l-Burūr), ed essa in verità è «Colei che respinge l'illusione» (Dāfiʿatu l-Ghurūr).",
+          "en.karamati": "I have named it \"She Who Attracts Righteous Deeds\" (Jālibatu l-Burūr), and truly it is \"She Who Repels Delusion\" (Dāfiʿatu l-Ghurūr).",
+          "fr.karamati": "Je l'ai nommée « Celle qui attire les œuvres pies » (Jālibatu l-Burūr), et elle est en vérité « Celle qui repousse l'illusion » (Dāfiʿatu l-Ghurūr)."
+        }
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "يَا طَالِبَ الْوُصُولِ لِلَّهِ الْكَرِيمْ ۞ هَاكَ قَصِيدَةً عُلَاهَا لَا تَرِيمْ",
+        "translations": {
+          "it.karamati": "O tu che cerchi di giungere ad Allah il Generoso (Al-Karīm), ecco per te una qaṣīda la cui altezza non viene mai meno:",
+          "en.karamati": "O seeker of arrival unto Allah the Generous (Al-Karīm), take this qaṣīda whose loftiness never fades:",
+          "fr.karamati": "Ô toi qui cherches à parvenir à Allah le Généreux (Al-Karīm), voici pour toi une qaṣīda dont l'élévation ne cesse jamais :"
+        }
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "نَظَمَهَا الْعَبْدُ الْخَدِيمُ أَحْمَدُ ۞ لِوَجْهِ مَنْ هُوَ الْإِلَهُ الصَّمَدُ",
+        "translations": {
+          "it.karamati": "l'ha composta in versi il servo, il Servitore Aḥmad (Bamba), per il Volto di Colui che è Dio, l'Assoluto (Aṣ-Ṣamad);",
+          "en.karamati": "the servant, the Servant Aḥmad (Bamba), composed it in verse for the Countenance of Him Who is God, the Eternal Refuge (Aṣ-Ṣamad);",
+          "fr.karamati": "l'a versifiée le serviteur, le Serviteur Aḥmad (Bamba), pour la Face de Celui qui est Dieu, l'Absolu (Aṣ-Ṣamad) ;"
+        }
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "نَظَمَهَا تَرْبِيَةً وَتَرْقِيَهْ ۞ لِمَنْ تَعَلَّقُوا بِهِ لِلتَّصْفِيَهْ",
+        "translations": {
+          "it.karamati": "l'ha composta come educazione spirituale (tarbiya) ed elevazione per coloro che si sono legati a lui (o a Lui) per la purificazione.",
+          "en.karamati": "he composed it as spiritual upbringing (tarbiya) and elevation for those who have attached themselves to him (or to Him) for purification.",
+          "fr.karamati": "il l'a versifiée comme éducation spirituelle (tarbiya) et élévation pour ceux qui se sont attachés à lui (ou à Lui) en vue de la purification."
+        }
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "هَاكَ وَصِيَّتِيَ يَا مُرِيدُ ۞ تَحْوِ بِهَا جُمْلَةَ مَا تُرِيدُ",
+        "translations": {
+          "it.karamati": "Ecco il mio testamento spirituale, o aspirante discepolo (murīd): per suo mezzo otterrai l'insieme di ciò che desideri.",
+          "en.karamati": "Take my spiritual counsel, O aspiring disciple (murīd): through it you shall encompass the sum of all you desire.",
+          "fr.karamati": "Voici mon testament spirituel, ô aspirant disciple (murīd) : tu rassembleras par lui l'ensemble de ce que tu désires."
+        }
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "فَقَدِّمِ الْعِلْمَ عَلَى كُلِّ عَمَلْ ۞ إِذَا أَرَدْتَ أَنْ تَفُوزَ بِالْأَمَلْ",
+        "translations": {
+          "it.karamati": "Anteponi dunque la scienza a ogni opera, se vuoi conseguire ciò che speri;",
+          "en.karamati": "Therefore put knowledge before every deed, if you wish to attain what you hope for;",
+          "fr.karamati": "Place donc la science avant toute œuvre, si tu veux obtenir ce que tu espères ;"
+        }
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "وَلَا تَكُنْ فِي كُلِّ يَوْمٍ تَارِكَا ۞ تَعَلُّمًا وَاعْمَلْ بِهِ مُدَارِكَا",
+        "translations": {
+          "it.karamati": "e non tralasciare alcun giorno l'apprendimento, e mettilo in pratica con assiduità ininterrotta.",
+          "en.karamati": "and let no day find you forsaking learning, and act upon it with unbroken diligence.",
+          "fr.karamati": "et ne sois aucun jour celui qui délaisse l'apprentissage, mais agis selon lui avec une assiduité continue."
+        }
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "فَالْعِلْمُ يُحْيِي قَلْبَ مَنْ تَعَلَّمَا ۞ يُنَوِّرُ النَّفْسَ يَقِيهَا الظُّلَمَا",
+        "translations": {
+          "it.karamati": "Poiché la scienza vivifica il cuore di chi impara, illumina l'anima e la preserva dalle tenebre.",
+          "en.karamati": "For knowledge revives the heart of whoever learns, illuminates the soul, and shields it from darkness.",
+          "fr.karamati": "Car la science vivifie le cœur de celui qui apprend, illumine l'âme et la préserve des ténèbres."
+        }
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "وَاعْلَمْ بِأَنَّمَا تَفَاوُتُ الْبَرَى ۞ بِالْعِلْمِ وَالدِّينِ يَكُونُ فَاصْبِرَا",
+        "translations": {
+          "it.karamati": "E sappi che la distinzione di grado tra le creature avviene unicamente per mezzo della scienza e della religione: sii dunque paziente e perseverante!",
+          "en.karamati": "And know that the disparity in rank among creatures comes only through knowledge and religion — so be steadfast!",
+          "fr.karamati": "Et sache que la distinction entre les créatures ne se fait que par la science et la religion : fais donc preuve de patience !"
+        }
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "وَبِهِمَا يَفْضُلُ مَنْ قَدْ فَضَلَا ۞ لَا بِتَفَاخُرٍ بِقَوْمٍ فُضَلَا",
+        "translations": {
+          "it.karamati": "E per mezzo di entrambe eccelle chi eccelle, non già vantandosi di appartenere a gente nobile e virtuosa.",
+          "en.karamati": "Through them both excels whoever has excelled — not by boasting of noble and virtuous kin.",
+          "fr.karamati": "C'est par elles deux qu'excelle quiconque a excellé, et non en se glorifiant d'un peuple d'hommes vertueux."
+        }
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "قَدْ قَالَ رَبُّكَ فَلَا أَنْسَابَا ۞ بَيْنَهُمُ اطْلُبِ الْهُدَى احْتِسَابَا",
+        "translations": {
+          "it.karamati": "Ha già detto il tuo Signore: «Non vi saranno più legami di stirpe tra loro» (Corano 23:101); cerca dunque la retta guida mirando unicamente alla ricompensa divina.",
+          "en.karamati": "Your Lord has already declared: \"There shall be no ties of kinship among them\" (Quran 23:101); seek right guidance hoping solely for Allah's reward.",
+          "fr.karamati": "Ton Seigneur a déjà dit : « Il n'y aura plus de liens de parenté entre eux » (Coran 23:101) ; recherche donc la guidée en n'escomptant que la récompense d'Allah."
+        }
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "وَإِنْ تَعَلَّمْتَ فَبِاللَّهِ اسْتَعِنْ ۞ وَلَازِمِ الْإِخْلَاصَ مِنْ حَيْثُ تَعِنّْ",
+        "translations": {
+          "it.karamati": "E quando impari, chiedi aiuto ad Allah, e attieniti costantemente alla sincerità ovunque ti si presenti occasione.",
+          "en.karamati": "And when you learn, seek Allah's help, and cleave constantly to sincerity wherever the occasion arises.",
+          "fr.karamati": "Et lorsque tu apprends, implore le secours d'Allah, et attache-toi constamment à la sincérité en toute circonstance qui se présente."
+        }
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "وَلَازِمِ الدَّرْسَ لَهُ مَعَ الْوَرَعْ ۞ يُولِجُ مَنْ بِالْفَقْرِ بَابَهُ قَرَعْ",
+        "translations": {
+          "it.karamati": "E persevera nello studio per Lui insieme allo scrupolo pio (waraʿ): Egli (Allah) fa entrare chi bussa alla Sua porta con povertà spirituale.",
+          "en.karamati": "And persevere in study for His sake along with pious scrupulousness (waraʿ): He (Allah) admits whoever knocks at His door in spiritual poverty.",
+          "fr.karamati": "Et persévère dans l'étude pour Lui avec le scrupule pieux (waraʿ) : Il (Allah) fait entrer celui qui frappe à Sa porte dans la pauvreté spirituelle."
+        }
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "وَالدَّرْسَ وَالْعَمَلَ لَازِمْ كُلَّ حِينْ ۞ وَلَا تَزَلْ مُقْتَدِيًا بِالصَّالِحِينْ",
+        "translations": {
+          "it.karamati": "Attieniti costantemente allo studio e all'operare in ogni tempo, e non cessare mai di seguire l'esempio dei giusti.",
+          "en.karamati": "Cleave constantly to study and practice at all times, and never cease taking the righteous as your model.",
+          "fr.karamati": "Attache-toi constamment à l'étude et à la pratique en tout temps, et ne cesse jamais de prendre modèle sur les vertueux."
+        }
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "وَخَالِفِ النَّفْسَ الَّتِي تَبْغِي الشِّبَعْ ۞ وَكَثْرَةَ النَّوْمِ وَتَعْصِي الْمُتَّبَعْ",
+        "translations": {
+          "it.karamati": "E opponiti all'anima carnale (nafs) che brama la sazietà e l'abbondanza di sonno, e disobbedisce al Seguito (Muḥammad).",
+          "en.karamati": "And oppose the carnal soul (nafs) that craves satiety and excessive sleep, and disobeys the One Followed (Muḥammad).",
+          "fr.karamati": "Et contredis l'âme charnelle (nafs) qui convoite la satiété et l'excès de sommeil, et désobéit au Suivi (Muḥammad)."
+        }
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "وَفَارِقِ الَّذِي يَعُوقُ أَبَدَا ۞ عَنْ خَيْرِ مَعْبُودٍ بِحَقٍّ عُبِدَا",
+        "translations": {
+          "it.karamati": "E separati sempre da ciò che distoglie dal Migliore degli adorati, Colui che è adorato secondo verità (Allah).",
+          "en.karamati": "And forever part from whatever holds you back from the Best of those worshipped, Who is worshipped in truth (Allah).",
+          "fr.karamati": "Et sépare-toi à jamais de ce qui détourne du Meilleur des adorés, Celui qui est adoré en toute vérité (Allah)."
+        }
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "خَمْسُ خِصَالٍ تُوجِبُ الْوُصُولَا ۞ لِمَنْ بَرَا الْفُرُوعَ وَالْأُصُولَا",
+        "translations": {
+          "it.karamati": "Cinque qualità assicurano l'approdo a Colui (Allah) che ha creato i rami e le radici:",
+          "en.karamati": "Five traits ensure arrival unto Him (Allah) Who created both the branches and the roots:",
+          "fr.karamati": "Cinq qualités assurent l'arrivée auprès de Celui (Allah) qui a créé les branches et les racines :"
+        }
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "أَوَّلُهَا الصَّلَاةُ فِي الْجَمَاعَهْ ۞ فَإِنَّهَا تَجُرُّ خَيْرَ طَاعَهْ",
+        "translations": {
+          "it.karamati": "la prima di esse è la preghiera in comunità, poiché essa attira la migliore obbedienza;",
+          "en.karamati": "the first of them is prayer in congregation, for it draws forth the finest obedience;",
+          "fr.karamati": "la première d'entre elles est la prière en assemblée, car elle attire la meilleure obéissance ;"
+        }
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "وَالثَّانِ تَرْكُ ذِي عِنَادٍ وَفَسَادْ ۞ فَبِعْ وَلَا تُقِلْ وَلَا تَخْشَ الْكَسَادْ",
+        "translations": {
+          "it.karamati": "la seconda è abbandonare l'uomo ostinato e corrotto: vendi (recidi ogni legame) senza revocare l'accordo e non temere la perdita;",
+          "en.karamati": "the second is forsaking the stubborn and corrupt person: sell (cut ties cleanly) without revoking the bargain, and fear no stagnation;",
+          "fr.karamati": "la deuxième est de délaisser l'homme obstiné et corrompu : vends (romps sans retour) sans résilier l'accord et ne crains pas la mévente ;"
+        }
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "text": "وَالثَّالِثُ الدُّعَاءُ عِنْدَ قَصْدِكَا ۞ لِحَاجَةٍ إِزْرَعْ تَفُزْ بِحَصْدِكَا",
+        "translations": {
+          "it.karamati": "la terza è l'invocazione (duʿāʾ) quando ti volgi a un bisogno: semina, e riuscirai nel tuo raccolto;",
+          "en.karamati": "the third is supplication (duʿāʾ) whenever you intend a need: sow, and you shall triumph in your harvest;",
+          "fr.karamati": "la troisième est l'invocation (duʿāʾ) lorsque tu vises un besoin : sème, et tu réussiras ta moisson ;"
+        }
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "text": "وَالرَّابِعُ اعْتِبَارُ حَقِّ ذِي الْوَرَى ۞ فِيهِمْ لِوَجْهِ خَالِقٍ قَدْ صَوَّرَا",
+        "translations": {
+          "it.karamati": "la quarta è tenere in considerazione il diritto di queste creature nei loro riguardi, per il Volto di un Creatore (Allah) che le ha plasmate;",
+          "en.karamati": "the fourth is honoring the right of these creatures toward them, for the Countenance of a Creator (Allah) Who fashioned them;",
+          "fr.karamati": "la quatrième est de considérer le droit de ces créatures à leur égard, pour la Face d'un Créateur (Allah) qui les a façonnées ;"
+        }
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "text": "وَالْخَامِسُ الْإِقْسَاطُ لَا تُفَرِّطَا ۞ وَلَا تَكُنْ فِي أَيِّ شَيْءٍ مُفْرِطَا",
+        "translations": {
+          "it.karamati": "la quinta è la giusta misura: non essere negligente per difetto, e non eccedere in alcuna cosa.",
+          "en.karamati": "the fifth is moderation and fairness: do not fall short through negligence, nor go to excess in anything.",
+          "fr.karamati": "la cinquième est la juste mesure : ne sois pas négligent par défaut, et n'excède en aucune chose."
+        }
+      },
+      {
+        "number": 41,
+        "verseFrom": 81,
+        "verseTo": 82,
+        "text": "يَا طَالِبَ الْوُصُولِ لِلْمَلِيكِ ۞ أَرْبَعَةً خَالِفْ لَدَى السُّلُوكِ",
+        "translations": {
+          "it.karamati": "O tu che cerchi di giungere al Sovrano (Al-Malīk), opponiti a quattro (avversari) lungo il cammino spirituale (sulūk):",
+          "en.karamati": "O seeker of arrival unto the Sovereign King (Al-Malīk), oppose four (adversaries) along the spiritual path (sulūk):",
+          "fr.karamati": "Ô toi qui cherches à parvenir au Souverain (Al-Malīk), contredis quatre (adversaires) durant le cheminement spirituel (sulūk) :"
+        }
+      },
+      {
+        "number": 42,
+        "verseFrom": 83,
+        "verseTo": 84,
+        "text": "هُمُ الْعِدَى لِكُلِّ مَنْ أَرَادَا ۞ طَاعَةَ مَنْ يُولِي الْفَتَى الْمُرَادَا",
+        "translations": {
+          "it.karamati": "essi sono i nemici di chiunque desideri l'obbedienza a Colui (Allah) che elargisce al discepolo ciò che brama.",
+          "en.karamati": "they are the foes of everyone who desires obedience to Him (Allah) Who grants the aspirant what he seeks.",
+          "fr.karamati": "ils sont les ennemis de quiconque désire l'obéissance à Celui (Allah) qui octroie au jeune disciple ce qu'il ambitionne."
+        }
+      },
+      {
+        "number": 43,
+        "verseFrom": 85,
+        "verseTo": 86,
+        "text": "إِبْلِيسُ وَالنَّفْسُ كَذَلِكَ الْهَوَى ۞ وَمِثْلُ ذِي الدُّنْيَا مُطِيعُهَا هَوَى",
+        "translations": {
+          "it.karamati": "Sono Iblīs (Satana) e l'anima carnale (nafs), così come la passione (hawā), e al pari di essi questo basso mondo (dunyā): chi gli obbedisce precipita in rovina.",
+          "en.karamati": "They are Iblīs (Satan) and the carnal soul (nafs), likewise passion (hawā), and similarly this lower world (dunyā): whoever obeys it plunges into ruin.",
+          "fr.karamati": "Ce sont Iblīs (Satan) et l'âme charnelle (nafs), ainsi que la passion (hawā), et pareillement ce bas monde (dunyā) : celui qui lui obéit tombe dans l'abîme."
+        }
+      },
+      {
+        "number": 44,
+        "verseFrom": 87,
+        "verseTo": 88,
+        "text": "فَلْتَسْجُنِ الْكُلَّ وَكَسِّرِ السِّلَاحْ ۞ وَاطْلُبْ وُصُولًا لِلَّذِي يُعْطِي الْفَلَاحْ",
+        "translations": {
+          "it.karamati": "Imprigionali dunque tutti e spezza le loro armi, e cerca l'approdo presso Colui (Allah) che elargisce la riuscita.",
+          "en.karamati": "So imprison them all and shatter their weapons, and seek arrival unto Him (Allah) Who bestows success.",
+          "fr.karamati": "Emprisonne-les donc tous et brise leurs armes, et recherche l'arrivée auprès de Celui (Allah) qui accorde la réussite."
+        }
+      },
+      {
+        "number": 45,
+        "verseFrom": 89,
+        "verseTo": 90,
+        "text": "فَلْتَسْجُنِ الشَّيْطَانَ بِالْجُوعِ الْوَسَطْ ۞ فَلْتَسْجُنِ الدُّنْيَا بِبُغْضِ مَنْ قَسَطْ",
+        "translations": {
+          "it.karamati": "Imprigiona Satana con una fame moderata, e imprigiona il basso mondo con l'avversione verso chi devia dalla giustizia;",
+          "en.karamati": "Imprison Satan through moderate hunger, and imprison the lower world through aversion toward whoever deviates from justice;",
+          "fr.karamati": "Emprisonne Satan par une faim modérée, et emprisonne ce bas monde par l'aversion envers celui qui s'écarte de la justice ;"
+        }
+      },
+      {
+        "number": 46,
+        "verseFrom": 91,
+        "verseTo": 92,
+        "text": "فَلْتَسْجُنِ النَّفْسَ بِكَثْرَةِ السَّهَرْ ۞ أَمَّا الْهَوَى فَسِجْنُهُ صُمْتًا ظَهَرْ",
+        "translations": {
+          "it.karamati": "imprigiona l'anima carnale con l'abbondanza di veglia notturna; quanto alla passione, la sua prigione si è manifestata nel silenzio.",
+          "en.karamati": "imprison the carnal soul through abundant night vigil; as for passion, its prison has manifested as silence.",
+          "fr.karamati": "emprisonne l'âme charnelle par l'abondance de veilles nocturnes ; quant à la passion, sa prison s'est manifestée dans le silence."
+        }
+      },
+      {
+        "number": 47,
+        "verseFrom": 93,
+        "verseTo": 94,
+        "text": "يَا أَيُّهَا الْمُرِيدُ لَازِمِ الْأَدَبْ ۞ فَإِنَّهُ يَكْفِي الْبَلَاءَ وَالْوَدَبْ",
+        "translations": {
+          "it.karamati": "O aspirante discepolo (murīd), attieniti costantemente al buon contegno (adab), poiché esso preserva dalla prova e dalla sventura.",
+          "en.karamati": "O aspiring disciple (murīd), cleave constantly to spiritual courtesy (adab), for it shields from affliction and misfortune.",
+          "fr.karamati": "Ô aspirant disciple (murīd), attache-toi constamment à la bienséance (adab), car elle préserve de l'épreuve et de la détresse."
+        }
+      },
+      {
+        "number": 48,
+        "verseFrom": 95,
+        "verseTo": 96,
+        "text": "وَمِنْهُ رَحْمَةُ الصَّغِيرِ بِاحْتِرَامْ ۞ مَنْ كَانَ فَوْقَكَ فَذَا نَهْجُ الْمَرَامْ",
+        "translations": {
+          "it.karamati": "Ne fa parte la misericordia verso il più piccolo unita al rispetto per chi ti è superiore: questa è la via della meta agognata.",
+          "en.karamati": "Part of it is mercy toward the younger joined with respect for whoever is above you: this is the path to the desired goal.",
+          "fr.karamati": "En fait partie la miséricorde envers le plus jeune jointe au respect pour celui qui est au-dessus de toi : telle est la voie du but recherché."
+        }
+      },
+      {
+        "number": 49,
+        "verseFrom": 97,
+        "verseTo": 98,
+        "text": "وَمِنْهُ جَعْلُكَ كَنَفْسِكَ الَّذِي ۞ مَاثَلْتَهُ وَبِالْمُقَدِّمِ لُذِ",
+        "translations": {
+          "it.karamati": "Ne fa parte il considerare come te stesso colui al quale sei pari; e rifugiati in Colui che fa avanzare (Allah, Al-Muqaddim).",
+          "en.karamati": "Part of it is treating as yourself the one who is your peer; and take refuge in the Advancer (Allah, Al-Muqaddim).",
+          "fr.karamati": "En fait partie le fait de considérer comme toi-même celui dont tu es l'égal ; et réfugie-toi auprès de Celui qui fait avancer (Allah, Al-Muqaddim)."
+        }
+      },
+      {
+        "number": 50,
+        "verseFrom": 99,
+        "verseTo": 100,
+        "text": "وَمِنْهُ إِدْمَانُ النَّصِيحَةِ لِمَنْ ۞ رَأَيْتَهُ مِنَ الْبَرَايَا فِي الزَّمَنْ",
+        "translations": {
+          "it.karamati": "Ne fa parte la perseveranza nel buon consiglio verso chiunque tra le creature tu incontri nel corso del tempo.",
+          "en.karamati": "Part of it is constancy in sincere counsel toward whomever among creatures you encounter in the course of time.",
+          "fr.karamati": "En fait partie l'assiduité dans le bon conseil envers quiconque parmi les créatures tu rencontres au fil du temps."
+        }
+      },
+      {
+        "number": 51,
+        "verseFrom": 101,
+        "verseTo": 102,
+        "text": "فَلْتَنْوِ تَوْبَةً لِذِي الْعِصْيَانِ ۞ لِوَجْهِ مَنْ نَهَى عَنِ الطُّغْيَانِ",
+        "translations": {
+          "it.karamati": "Proponiti dunque (di desiderare) il pentimento per il trasgressore, per il Volto di Colui (Allah) che ha vietato la tracotanza.",
+          "en.karamati": "Intend therefore (to wish) repentance for the disobedient, for the Countenance of Him (Allah) Who forbade transgression.",
+          "fr.karamati": "Aie donc l'intention (de souhaiter) le repentir pour le désobéissant, pour la Face de Celui (Allah) qui a interdit la transgression."
+        }
+      },
+      {
+        "number": 52,
+        "verseFrom": 103,
+        "verseTo": 104,
+        "text": "وَفِي الْحَدِيثِ لَا تَزَالُ أُمَّتِي ۞ كُنْ ذَا اقْتِدَاءٍ بِهُدَى الْأَئِمَّةِ",
+        "translations": {
+          "it.karamati": "E nel ḥadīth è detto: «Non cesserà la mia comunità...»; sii dunque uno che segue la retta guida degli Imām.",
+          "en.karamati": "And in the ḥadīth it is said: \"My community shall never cease...\"; so be one who follows the guidance of the Imāms.",
+          "fr.karamati": "Et dans le ḥadīth il est dit : « Ma communauté ne cessera... » ; sois donc de ceux qui suivent la guidée des Imāms."
+        }
+      },
+      {
+        "number": 53,
+        "verseFrom": 105,
+        "verseTo": 106,
+        "text": "وَلَا تَكُنْ طَالِبَ حَقِّ نَفْسِكَا ۞ إِنْ رُمْتَ أَنْ تَكُونَ فَوْقَ جِنْسِكَا",
+        "translations": {
+          "it.karamati": "E non essere uno che rivendica il diritto della propria anima, se brami elevarti al di sopra dei tuoi simili.",
+          "en.karamati": "And do not be one who demands the right of your own ego, if you aspire to rise above your peers.",
+          "fr.karamati": "Et ne sois pas de ceux qui réclament le droit de leur propre âme, si tu aspires à t'élever au-dessus de tes semblables."
+        }
+      },
+      {
+        "number": 54,
+        "verseFrom": 107,
+        "verseTo": 108,
+        "text": "فَلَا تُجَالِسْ مَنْ يَكُونُ أَكْبَرَا ۞ مِنْكَ بِلَا ضَرُورَةٍ بَلِ اصْبِرَا",
+        "translations": {
+          "it.karamati": "Non sedere dunque in compagnia di chi è più grande di te senza necessità, bensì sii paziente,",
+          "en.karamati": "So do not sit in the company of one greater than yourself without necessity, rather be patient,",
+          "fr.karamati": "Ne t'assieds donc pas en compagnie de celui qui est plus grand que toi sans nécessité, mais patiente,"
+        }
+      },
+      {
+        "number": 55,
+        "verseFrom": 109,
+        "verseTo": 110,
+        "text": "حَتَّى يَكُونَ طَالِبَ الْمُجَالَسَهْ ۞ مِنْكَ فَجَالِسْهُ بِلَا مُجَانَسَهْ",
+        "translations": {
+          "it.karamati": "finché non sia egli stesso a chiederti di sedere con lui; allora siedi con lui senza familiarità indebita.",
+          "en.karamati": "until he himself seeks your company; then sit with him without undue familiarity.",
+          "fr.karamati": "jusqu'à ce qu'il soit lui-même demandeur de ta compagnie ; alors assieds-toi avec lui sans familiarité déplacée."
+        }
+      },
+      {
+        "number": 56,
+        "verseFrom": 111,
+        "verseTo": 112,
+        "text": "فَحَيْثُمَا جَالَسْتَهُ فَبِوَقَارْ ۞ جَالِسْهُ ذَا سَكِينَةٍ مَعَ احْتِقَارْ",
+        "translations": {
+          "it.karamati": "E ovunque tu sieda con lui, siedi con gravità e dignità, dotato di serenità (sakīna) e con umile disprezzo di te stesso.",
+          "en.karamati": "And wherever you sit with him, sit with dignity, endowed with serenity (sakīna) and humble self-effacement.",
+          "fr.karamati": "Et partout où tu t'assieds avec lui, assieds-toi avec gravité, empli de sérénité (sakīna) et d'humble effacement de soi."
+        }
+      },
+      {
+        "number": 57,
+        "verseFrom": 113,
+        "verseTo": 114,
+        "text": "وَلَا تَكُنْ فَوْقَ الْفِرَاشِ مَعَ مَنْ ۞ تَطْلُبُ يُمْنَهُ الَّذِي فِيهِ الْأَمَنْ",
+        "translations": {
+          "it.karamati": "E non stare sul medesimo tappeto con colui del quale cerchi la benedizione nella quale risiede la sicurezza.",
+          "en.karamati": "And do not sit upon the same mat with one whose blessing — wherein lies safety — you seek.",
+          "fr.karamati": "Et ne sois pas sur le même tapis avec celui dont tu recherches la bénédiction dans laquelle réside la sécurité."
+        }
+      },
+      {
+        "number": 58,
+        "verseFrom": 115,
+        "verseTo": 116,
+        "text": "وَلَا تَكُنْ مُلَاصِقًا لَهُ لَدَى ۞ مَجْلِسِهِ وَصَفِّ مِنْهُ الْخَلَدَا",
+        "translations": {
+          "it.karamati": "E non stare stretto accanto a lui nella sua assemblea, e purifica il tuo cuore nei suoi confronti.",
+          "en.karamati": "And do not press close against him in his gathering, and keep your heart pure toward him.",
+          "fr.karamati": "Et ne sois pas collé contre lui lors de son assemblée, et purifie ton cœur à son égard."
+        }
+      },
+      {
+        "number": 59,
+        "verseFrom": 117,
+        "verseTo": 118,
+        "text": "وَمِنْهُ تَرْكُ الذَّنْبِ وَالْعُيُوبِ ۞ تَارِكُهَا يَفُوزُ بِالْغُيُوبِ",
+        "translations": {
+          "it.karamati": "Ne fa parte l'abbandono del peccato e dei difetti: chi li abbandona consegue i misteri dell'Invisibile.",
+          "en.karamati": "Part of it is abandoning sin and faults: whoever leaves them attains the mysteries of the Unseen.",
+          "fr.karamati": "En fait partie l'abandon du péché et des défauts : celui qui les délaisse accède aux mystères de l'Invisible."
+        }
+      },
+      {
+        "number": 60,
+        "verseFrom": 119,
+        "verseTo": 120,
+        "text": "وَمِنْهُ عَفْوُكَ بِلَا عُدْوَانِ ۞ لِوَجْهِ بَاقٍ جَادَ بِالْإِخْوَانِ",
+        "translations": {
+          "it.karamati": "Ne fa parte il tuo perdonare senza ostilità, per il Volto di un Eterno (Al-Bāqī) che ha elargito generosamente i fratelli.",
+          "en.karamati": "Part of it is your forgiving without enmity, for the Countenance of an Everlasting One (Al-Bāqī) Who generously bestowed the brethren.",
+          "fr.karamati": "En fait partie ton pardon sans hostilité, pour la Face d'un Éternel (Al-Bāqī) qui a généreusement accordé les frères."
+        }
+      },
+      {
+        "number": 61,
+        "verseFrom": 121,
+        "verseTo": 122,
+        "text": "وَمِنْهُ تَكْثِيرُ التِّلَاوَةِ مَعَا ۞ صَلَاتِنَا عَلَى بَشِيرٍ جَمَعَا",
+        "translations": {
+          "it.karamati": "Ne fa parte il moltiplicare la recitazione (del Corano), unita alla nostra benedizione su un Nunzio di lieta novella (Muḥammad) che ha riunito (ogni perfezione).",
+          "en.karamati": "Part of it is multiplying recitation (of the Quran), together with our blessing upon a Bringer of glad tidings (Muḥammad) who gathered (every perfection).",
+          "fr.karamati": "En fait partie la multiplication de la récitation (du Coran), jointe à notre prière sur un Annonciateur de bonne nouvelle (Muḥammad) qui a réuni (toute perfection)."
+        }
+      },
+      {
+        "number": 62,
+        "verseFrom": 123,
+        "verseTo": 124,
+        "text": "صَلَّى عَلَيْهِ اللَّهُ بِالتَّسْلِيمِ ۞ وَالْآلِ وَالصَّحْبِ ذَوِي الْعُلُومِ",
+        "translations": {
+          "it.karamati": "Allah effonda su di lui (Muḥammad) la benedizione insieme alla pace, e sulla (sua) Famiglia e sui Compagni, detentori delle scienze,",
+          "en.karamati": "May Allah bestow blessing and peace upon him (Muḥammad), and upon his Family and Companions, possessors of knowledge,",
+          "fr.karamati": "Qu'Allah répande sur lui (Muḥammad) Sa prière avec la paix, ainsi que sur la Famille et les Compagnons, détenteurs des sciences,"
+        }
+      },
+      {
+        "number": 63,
+        "verseFrom": 125,
+        "verseTo": 126,
+        "text": "مَا انْتَفَعَ الْمُرِيدُ بِاتِّبَاعِ ۞ أَمْرِ مُرَبِّيهِ طَوِيلِ الْبَاعِ",
+        "translations": {
+          "it.karamati": "finché il discepolo (murīd) trarrà giovamento dal seguire l'ordine del proprio educatore spirituale (murabbī) dal braccio lungo (vasto nella scienza e nella generosità).",
+          "en.karamati": "as long as the disciple (murīd) benefits from following the command of his spiritual guide (murabbī) of vast reach and stature.",
+          "fr.karamati": "aussi longtemps que le disciple (murīd) tirera profit de l'obéissance à l'ordre de son éducateur spirituel (murabbī) à la vaste envergure."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 201,
+    "name": "Allaahu Min Kulli Kariimin",
+    "transliterationName": "Allaahu Min Kulli Kariimin",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Allah è più generoso di ogni generoso: chi si dirige verso di Lui, a lui si sottomette la generosità."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Sottomettiti a Lui tutto intero, per fede, e persevera nell'eccellenza (iḥsān) verso il Compassionevole (Ar-Raḥmān)."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Volgiti a Lui con la gratitudine, senza ingratitudine: sarai preservato dal Suo rendiconto e dai fuochi (dell'Inferno)."
+      }
+    ]
+  }
+}

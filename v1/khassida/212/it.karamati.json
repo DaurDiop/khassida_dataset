@@ -1,0 +1,43 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 212,
+    "name": "Laa Takhaf",
+    "transliterationName": "Laa Takhaf",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Allo Scelto ho condotto lodi che racchiudono rettitudine; lo benedica Colui che per mezzo di lui ha dato il soccorso."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Allah lo ha reso eccellente nell'aspetto e lo ha reso grande nel carattere; per mezzo di lui ha volto verso altri che noi chi ci invidiava."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Il saluto di pace di Colui che mi ha preservato da ogni corruzione (sia) sull'intercessore che mi ha preservato da tutto ciò che si è corrotto."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "I beni del mio Signore si sono diretti verso di me, per i Giardini, per mezzo di lui; e Allah ha reso limpidi per me i sostentamenti e il paese."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "La mia vita ha trionfato perché Allah è per me per sempre: Egli ha protetto la mia famiglia e ha preservato il corpo e l'animo."
+      }
+    ]
+  }
+}

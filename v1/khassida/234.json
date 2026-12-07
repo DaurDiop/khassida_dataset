@@ -1,0 +1,290 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 234,
+    "name": "Salaatu Rahiimin",
+    "transliterationName": "Salaatu Rahiimin",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "صَلَاةُ رَحِيمٍ لَّمْ يَزَلْ خَيْرَ رَحْمَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "عَلَى عَبْدِ بَاقٍ صَانَ رُوحِ وَجُثْمَانِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "فَرِحْتُ بِأَنَّ اللَّهَ رَبِّى وَعَاصِمِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "وَأَنَّ الْمُقَفَّى قَدْ حَمَانِى بِإِحْسَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "رَفَعْتُ إِلَى الْمَاحِى سُلُوكِى وَمَدَّ لِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "مِنَ اللَّهِ مَا قَدْ غَابَ عَنْ كُلِّ إِنْسَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "مَدَدْتُّ إِلَى ذِى الْعَرْشِ بِالْمُنْتَقَى يَدِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "وَلِى مَدَّ رَبِّى الْأَجْرَ مِنْ غَيْرِ مِيزَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "دَعَانِى لِمَدْحِى مَعْ صَلَاتِى عَلَى النَّبِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "وِدَادٌ وَلِى قَدْ زَانَ سَجْعِى وَمِيزَانِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "حَوَيْتُ رِضَى رَبِّى وَرِضْوَانَ شَافِعِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "عَلَيْهِ صَلَاةُ اللَّهِ فِى كُلِّ أَحْيَانِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "مُرَادِىَ كَوْنِىَ عَبْدَ رَبِّى خَدِيمَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "عَلَيْهِ سَلَامُ اللَّهِ مَااللَّهُ أَحْيَانِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "حَوَيْتُ كِتَابًا مِّنْهُ قَدْ جَآءَ مُنْزَلًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "نَّفَى لِسِوَى ذَاتِى بِهِ كُلَّ شَيْطَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "مَتِى أَتْلُ ءَايَاتِ الْكِتَابِ الَّذِى بِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "أَتَانَا تَطِبْ نَفْسِى وَعُمْرِى وَأَوْطَانِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "مَحَا اللَّهُ عَنِّى غَيْرَ رِضْوَانِهِۦ كَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "حَبَانَا بِتَطْهِيرٍ بِهِۦ بَعْدَ غُفْرَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "دَعَانَا لِشُكْرِ اللَّهِ قَوْدِى إِلَى النَّبِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "بِهِۦ خِدْمَةً فَاقَتْ بِهِۦ غَيْرَ جِيرَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "أُلُوفُ صَلَاةٍ مَّعْ سَلَامٍ بِلَا انْتِهَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "عَلَى عَبْدِ بَاقٍ صَانَ رُوحِى وَجُثْمَانِۦ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "صَلَاةُ رَحِيمٍ لَّمْ يَزَلْ خَيْرَ رَحْمَانِ ۞ عَلَى عَبْدِ بَاقٍ صَانَ رُوحِ وَجُثْمَانِۦ",
+        "translations": {
+          "it.karamati": "La benedizione di un Misericordioso che non ha mai cessato di essere il migliore dei compassionevoli (sia) sul servo del Permanente, che ha preservato la (mia) anima e il mio corpo.",
+          "en.karamati": "The blessing of a Merciful One Who has never ceased to be the best of the compassionate (be) upon the servant of the Everlasting, who has guarded (my) soul and my body.",
+          "fr.karamati": "La bénédiction d'un Miséricordieux qui n'a jamais cessé d'être le meilleur des compatissants (soit) sur le serviteur du Permanent, qui a préservé (mon) âme et mon corps."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "فَرِحْتُ بِأَنَّ اللَّهَ رَبِّى وَعَاصِمِى ۞ وَأَنَّ الْمُقَفَّى قَدْ حَمَانِى بِإِحْسَانِ",
+        "translations": {
+          "it.karamati": "Mi sono rallegrato che Allah è il mio Signore e il mio Protettore, e che l'Ultimo venuto (al-Muqaffā) mi ha protetto con beneficenza.",
+          "en.karamati": "I rejoiced that Allah is my Lord and my Protector, and that the Last to come (al-Muqaffā) has shielded me with kindness.",
+          "fr.karamati": "Je me suis réjoui qu'Allah soit mon Seigneur et mon Protecteur, et que le Dernier venu (al-Muqaffā) m'ait protégé avec bienfaisance."
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "رَفَعْتُ إِلَى الْمَاحِى سُلُوكِى وَمَدَّ لِى ۞ مِنَ اللَّهِ مَا قَدْ غَابَ عَنْ كُلِّ إِنْسَانِ",
+        "translations": {
+          "it.karamati": "Ho elevato verso il Cancellatore il mio cammino (spirituale), ed egli mi ha porto da Allah ciò che è rimasto nascosto a ogni essere umano.",
+          "en.karamati": "I raised my (spiritual) path to the Effacer, and he extended to me from Allah what has remained hidden from every human being.",
+          "fr.karamati": "J'ai élevé vers l'Effaceur mon cheminement (spirituel), et il m'a tendu de la part d'Allah ce qui est resté caché à tout être humain."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "مَدَدْتُّ إِلَى ذِى الْعَرْشِ بِالْمُنْتَقَى يَدِى ۞ وَلِى مَدَّ رَبِّى الْأَجْرَ مِنْ غَيْرِ مِيزَانِ",
+        "translations": {
+          "it.karamati": "Ho teso la mia mano al Signore del Trono per mezzo dello Scelto, e il mio Signore mi ha porto la ricompensa al di là di ogni bilancia.",
+          "en.karamati": "I stretched out my hand to the Lord of the Throne through the Select One, and my Lord extended to me the reward beyond any scale.",
+          "fr.karamati": "J'ai tendu ma main vers le Seigneur du Trône par l'Élu, et mon Seigneur m'a tendu la récompense au-delà de toute balance."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "دَعَانِى لِمَدْحِى مَعْ صَلَاتِى عَلَى النَّبِى ۞ وِدَادٌ وَلِى قَدْ زَانَ سَجْعِى وَمِيزَانِۦ",
+        "translations": {
+          "it.karamati": "Mi ha chiamato alla mia lode, con la mia benedizione sul Profeta, un amore che ha adornato per me la mia rima e il mio metro.",
+          "en.karamati": "A love has called me to my praise, with my blessing upon the Prophet, which has adorned for me my rhyme and my metre.",
+          "fr.karamati": "M'a appelé à ma louange, avec ma bénédiction sur le Prophète, un amour qui a orné pour moi ma rime et mon mètre."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "حَوَيْتُ رِضَى رَبِّى وَرِضْوَانَ شَافِعِى ۞ عَلَيْهِ صَلَاةُ اللَّهِ فِى كُلِّ أَحْيَانِۦ",
+        "translations": {
+          "it.karamati": "Ho ottenuto il compiacimento del mio Signore e il gradimento del mio intercessore: su di lui la benedizione di Allah in ogni momento.",
+          "en.karamati": "I have won the good pleasure of my Lord and the approval of my intercessor: upon him the blessing of Allah at every moment.",
+          "fr.karamati": "J'ai obtenu l'agrément de mon Seigneur et la satisfaction de mon intercesseur : sur lui la bénédiction d'Allah en tout moment."
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "مُرَادِىَ كَوْنِىَ عَبْدَ رَبِّى خَدِيمَهُ ۞ عَلَيْهِ سَلَامُ اللَّهِ مَااللَّهُ أَحْيَانِۦ",
+        "translations": {
+          "it.karamati": "Il mio intento è essere servo del mio Signore e suo Servitore (Khadīm): su di lui la pace di Allah, finché Allah mi farà vivere.",
+          "en.karamati": "My aim is to be the servant of my Lord and his Servant (Khadīm): upon him the peace of Allah, as long as Allah keeps me alive.",
+          "fr.karamati": "Mon but est d'être serviteur de mon Seigneur et son Serviteur (Khadīm) : sur lui la paix d'Allah, tant qu'Allah me fera vivre."
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "حَوَيْتُ كِتَابًا مِّنْهُ قَدْ جَآءَ مُنْزَلًا ۞ نَّفَى لِسِوَى ذَاتِى بِهِ كُلَّ شَيْطَانِ",
+        "translations": {
+          "it.karamati": "Ho ottenuto un Libro che da Lui è giunto rivelato, per mezzo del quale Egli ha scacciato ogni demonio verso altri che me.",
+          "en.karamati": "I have obtained a Book that has come from Him revealed, through which He has driven every devil towards others than me.",
+          "fr.karamati": "J'ai obtenu un Livre qui de Sa part est venu révélé, par lequel Il a chassé tout démon vers d'autres que moi."
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "مَتِى أَتْلُ ءَايَاتِ الْكِتَابِ الَّذِى بِهِۦ ۞ أَتَانَا تَطِبْ نَفْسِى وَعُمْرِى وَأَوْطَانِى",
+        "translations": {
+          "it.karamati": "Quando recito i versetti del Libro con cui egli è venuto a noi, si rasserenano la mia anima, la mia vita e le mie patrie.",
+          "en.karamati": "Whenever I recite the verses of the Book with which he came to us, my soul, my life and my homelands are made sweet.",
+          "fr.karamati": "Quand je récite les versets du Livre avec lequel il est venu à nous, s'apaisent mon âme, ma vie et mes patries."
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "مَحَا اللَّهُ عَنِّى غَيْرَ رِضْوَانِهِۦ كَمَا ۞ حَبَانَا بِتَطْهِيرٍ بِهِۦ بَعْدَ غُفْرَانِ",
+        "translations": {
+          "it.karamati": "Allah ha cancellato da me tutto ciò che non è il Suo compiacimento, così come ci ha gratificati di una purificazione per mezzo di lui, dopo il perdono.",
+          "en.karamati": "Allah has effaced from me all that is not His good pleasure, just as He has favoured us with a purification through him, after forgiveness.",
+          "fr.karamati": "Allah a effacé de moi tout ce qui n'est pas Son agrément, de même qu'Il nous a gratifiés d'une purification par lui, après le pardon."
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "دَعَانَا لِشُكْرِ اللَّهِ قَوْدِى إِلَى النَّبِى ۞ بِهِۦ خِدْمَةً فَاقَتْ بِهِۦ غَيْرَ جِيرَانِ",
+        "translations": {
+          "it.karamati": "Ci ha chiamati alla gratitudine verso Allah il mio condurre al Profeta un servizio con cui ho superato coloro che non (gli) sono vicini.",
+          "en.karamati": "My bringing to the Prophet a service, by which I have surpassed those who are not (his) neighbours, has called us to gratitude towards Allah.",
+          "fr.karamati": "Nous a appelés à la gratitude envers Allah le fait que j'aie conduit au Prophète un service par lequel j'ai surpassé ceux qui ne (lui) sont pas proches."
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "أُلُوفُ صَلَاةٍ مَّعْ سَلَامٍ بِلَا انْتِهَا ۞ عَلَى عَبْدِ بَاقٍ صَانَ رُوحِى وَجُثْمَانِۦ",
+        "translations": {
+          "it.karamati": "Migliaia di benedizioni con la pace, senza fine, (siano) sul servo del Permanente, che ha preservato la mia anima e il mio corpo.",
+          "en.karamati": "Thousands of blessings with peace, without end, (be) upon the servant of the Everlasting, who has guarded my soul and my body.",
+          "fr.karamati": "Des milliers de bénédictions avec la paix, sans fin, (soient) sur le serviteur du Permanent, qui a préservé mon âme et mon corps."
+        }
+      }
+    ]
+  }
+}

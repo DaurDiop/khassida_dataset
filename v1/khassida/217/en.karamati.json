@@ -1,0 +1,379 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 217,
+    "name": "Matlabul Maqarri",
+    "transliterationName": "Matlabul Maqarri",
+    "meter": null,
+    "edition": "en.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Thus spoke the humble servant of Allah, Aḥmad the blameworthy, who draws strength from the might of the Most Merciful (Ar-Raḥīm):"
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Praise be to Allah, Who by His grace has veiled my faults from the sight of creation,"
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "so much so that they deem me a man of religion and exalt my standing at every time,"
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "even though I am baser than every ignoble soul: glory be to Him, a Generous (Karīm) and Wise (Ḥakīm) Lord!"
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "Then twofold peace and blessings without end upon the Noble One, master of modesty (Muḥammad),"
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "Muḥammad, endowed with a sublime character (Quran 68:4), and upon (his) Family and Companions, men of true submission."
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "Now my purpose today is the praise of Allah and gratitude to Him, Exalted is He, without end."
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "He is God (Al-Ilāh), the Creator (Al-Khāliq), the All-Merciful (Ar-Raḥmān); and He is the Most Merciful (Ar-Raḥīm), the King (Al-Malik), the Supreme Judge (Ad-Dayyān)."
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "He is the Peace (As-Salām), the Giver of faith (Al-Muʾmin), the Most Holy (Al-Quddūs); He is the Guardian (Al-Muhaymin), to Him belong all souls."
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "He is the Mighty (Al-ʿAzīz) and He is the Compeller (Al-Jabbār), and the Supreme in Greatness (Al-Mutakabbir); He is the Forgiver (Al-Ghaffār)."
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "And the Originator (Al-Mubdiʾ), the Fashioner (Al-Muṣawwir), the All-Knowing (Al-ʿAlīm), the Maker (Al-Bāriʾ), the Subduer (Al-Qahhār), and the Wise (Al-Ḥakīm)."
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "He is the Bestower of honour (Al-Muʿizz), the Humiliator (Al-Mudhill), and the All-Hearing (As-Samīʿ); He is the Subtle (Al-Laṭīf), the Judge (Al-Ḥakam), the Just (Al-ʿAdl), the Incomparable Originator (Al-Badīʿ)."
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "And the Exalter (Ar-Rāfiʿ), the Loving (Al-Wadūd), and He is the Abaser (Al-Khāfiḍ); and the Expander (Al-Bāsiṭ), the Glorious (Al-Majīd), and He is the Withholder (Al-Qābiḍ)."
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "And He is the Watchful (Ar-Raqīb), the Responsive (Al-Mujīb), the All-Embracing (Al-Wāsiʿ), and the Resurrector (Al-Bāʿith), the Self-Subsisting (Al-Qayyūm), and He is the Benefactor (An-Nāfiʿ)."
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "And He is the Strong (Al-Qawī), the Firm (Al-Matīn), and the Majestic (Al-Jalīl); and He is the Protector (Al-Walī), the Pardoner (Al-ʿAfuww), and the Trustee (Al-Wakīl)."
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "And the One (Al-Wāḥid), the Giver of life (Al-Muḥyī), the Giver of death (Al-Mumīt), the Living (Al-Ḥayy), and the Supremely Exalted (Al-Mutaʿālī), the Benign (Al-Barr), and the Self-Sufficient (Al-Ghanī)."
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "And the One (Al-Aḥad), the Singular (Al-Fard), He is the Expediter (Al-Muqaddim); He is the Delayer (Al-Muʾakhkhir), He is the Avenger (Al-Muntaqim)."
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "And the Manifest (Aẓ-Ẓāhir), the Provider (Ar-Razzāq), and the Bestower (Al-Wahhāb); and the Hidden (Al-Bāṭin), the Opener (Al-Fattāḥ), and the Accepter of repentance (At-Tawwāb)."
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "And He is the Possessor of Majesty and Generosity (Dhū l-Jalāl wa l-Ikrām), and the Master of the Kingdom (Mālik al-Mulk) forevermore."
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "And He is the Most Compassionate (Ar-Raʾūf), the Eternal Refuge (Aṣ-Ṣamad), the Enricher (Al-Mughnī), the Praiseworthy (Al-Ḥamīd); and the Able (Al-Qādir), the All-Powerful (Al-Muqtadir), the Governor (Al-Wālī), the Guide to the Right Path (Ar-Rashīd)."
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "And He is the Great (Al-Kabīr), the Preserver (Al-Ḥafīẓ), and the All-Forgiving (Al-Ghafūr); and He is the Sustainer (Al-Muqīt), the Reckoner (Al-Ḥasīb), and the Appreciative (Ash-Shakūr)."
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "And the Inheritor (Al-Wārith), the All-Seeing (Al-Baṣīr), and He is the Preventer (Al-Māniʿ); and the Afflicter (Aḍ-Ḍārr), the Magnificent (Al-ʿAẓīm), and He is the Gatherer (Al-Jāmiʿ)."
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "And He is the Rescuer (Al-Mughīth), the Truth (Al-Ḥaqq), the Giver (Al-Muʿṭī), and Light (Nūr); glory be to Him, Exalted is He: He is the Guide (Al-Hādī), the Patient (Aṣ-Ṣabūr)."
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "And it is He (Allah) Whose good is hoped for in both abodes: there is thus no god in existence besides Him."
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "O my Master, I am the needy, the transient; and truly I am the lowly servant, the wrongdoer."
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "I am the ignoble, the wretched, the destitute; I am the weak, the ignorant, the indebted."
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "I am the lazy, the helpless, the weary; I am the dull-witted, the sinner, the blameworthy."
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "I am the glutton and I am the idler; and truly I am the sleeper and the chatterer."
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "And truly I am the greedy one prone to distractions; and truly I am the pauper burdened with needs."
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "I am the one who has never ceased to be in disobedience and heedlessness at every time."
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "I am the one whose striving has been ruined by ostentation, self-conceit, and seeking fame throughout my life."
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "I am the one whom sleep has prevented from ever being seen to hold a spiritual station."
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "I am the one whom blameworthy sin has held back from the ranks to which I aspired."
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "I am the one whom passion has hindered today from attaining what each of my peers has attained."
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "I am the one whom idle gossip has hindered from attaining what the people of perfection have attained."
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "I am the one who eats the flesh of others (by backbiting) and has not multiplied good deeds."
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "I am the wrongdoer who abounds in excess, and passion has led my intellect to ruin."
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "text": "I am the one who has been heedless of what my Lord commanded, when drowsiness overcame my eyes."
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "text": "I am the one who sleeps through the nights without supererogatory prayers for the Face of the Governor (Al-Wālī)."
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "text": "I am the one who eats during the day without voluntary devotion for the Face of the Maker (Al-Bāriʾ)."
+      },
+      {
+        "number": 41,
+        "verseFrom": 81,
+        "verseTo": 82,
+        "text": "I am the one who did not guard his limbs from what the Real (Al-Ḥaqq) forbade, thus becoming inclined to sin."
+      },
+      {
+        "number": 42,
+        "verseFrom": 83,
+        "verseTo": 84,
+        "text": "I am the one who did not shun blame, neglecting my duty: “alas, my grief over what (I neglected)!” (Quran 39:56)."
+      },
+      {
+        "number": 43,
+        "verseFrom": 85,
+        "verseTo": 86,
+        "text": "Why do I not repent now with firm restraint, seeking forgiveness from the Forgiver (Al-Ghaffār)?"
+      },
+      {
+        "number": 44,
+        "verseFrom": 87,
+        "verseTo": 88,
+        "text": "I seek forgiveness from Allah the Magnificent (Al-ʿAẓīm) and repent unto Him, for He, Exalted is He, is the Forgiver of sins."
+      },
+      {
+        "number": 45,
+        "verseFrom": 89,
+        "verseTo": 90,
+        "text": "O Subtle (Al-Laṭīf), O All-Aware (Al-Khabīr), O All-Knowing (Al-ʿAlīm), forgive Your confessing servant, O Forbearing (Al-Ḥalīm)!"
+      },
+      {
+        "number": 46,
+        "verseFrom": 91,
+        "verseTo": 92,
+        "text": "And accept his repentance: he has none besides You in whom to hope, neither here nor in the Hereafter."
+      },
+      {
+        "number": 47,
+        "verseFrom": 93,
+        "verseTo": 94,
+        "text": "And do not take Your ignoble servant to task for his baseness, for You have never ceased to be Generous (Karīm)."
+      },
+      {
+        "number": 48,
+        "verseFrom": 95,
+        "verseTo": 96,
+        "text": "He calls upon You to make lasting the bounties You have lavished and the favours You have bestowed upon him."
+      },
+      {
+        "number": 49,
+        "verseFrom": 97,
+        "verseTo": 98,
+        "text": "Do not tear away the veil with which You have covered his faults, lest he incur abhorrence."
+      },
+      {
+        "number": 50,
+        "verseFrom": 99,
+        "verseTo": 100,
+        "text": "And veil his faults tomorrow (on the Day of Judgement), O my Lord, just as You have veiled him here by grace and generosity."
+      },
+      {
+        "number": 51,
+        "verseFrom": 101,
+        "verseTo": 102,
+        "text": "And make him one of Your servants whose affair is upright and who have built up the religion."
+      },
+      {
+        "number": 52,
+        "verseFrom": 103,
+        "verseTo": 104,
+        "text": "And make him among those who are made safe from punishment, and “no fear shall be upon them, nor shall they grieve” (Quran 10:62)."
+      },
+      {
+        "number": 53,
+        "verseFrom": 105,
+        "verseTo": 106,
+        "text": "And deliver him, then guide him and guide through him, and grant well-being to him and to whoever is attached to him,"
+      },
+      {
+        "number": 54,
+        "verseFrom": 107,
+        "verseTo": 108,
+        "text": "and to every believing man and believing woman, and to every man and woman of firm certainty."
+      },
+      {
+        "number": 55,
+        "verseFrom": 109,
+        "verseTo": 110,
+        "text": "Were You not more generous than every generous one, or were You not more merciful than every merciful one,"
+      },
+      {
+        "number": 56,
+        "verseFrom": 111,
+        "verseTo": 112,
+        "text": "You would not have veiled from creation my ugly state and my glaring fault."
+      },
+      {
+        "number": 57,
+        "verseFrom": 113,
+        "verseTo": 114,
+        "text": "Yet You are the Generous (Al-Karīm) and the Forbearing (Al-Ḥalīm), the Veiler of faults (As-Sātir), the Forgiver (Al-Ghāfir), and the Most Merciful (Ar-Raḥīm)."
+      },
+      {
+        "number": 58,
+        "verseFrom": 115,
+        "verseTo": 116,
+        "text": "To You, my God, belong praise and gratitude together, without end, for all that has come to pass."
+      },
+      {
+        "number": 59,
+        "verseFrom": 117,
+        "verseTo": 118,
+        "text": "And surely bless, O our Lord, and grant peace upon him who has surpassed everyone who rose high,"
+      },
+      {
+        "number": 60,
+        "verseFrom": 119,
+        "verseTo": 120,
+        "text": "Muḥammad, the protector from blame, he whose love is my provision until the Day of Resurrection,"
+      },
+      {
+        "number": 61,
+        "verseFrom": 121,
+        "verseTo": 122,
+        "text": "and upon his Family and his Companions, so long as we attain a good end through the Most Beautiful Names (Al-Asmāʾ al-Ḥusnā)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1417 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 217,
+    "name": "Matlabul Maqarri",
+    "transliterationName": "Matlabul Maqarri",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "قَالَ عُبَيْدُ اللَّهِ أَحْمَدُ الْمُلِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "أَلْمُتَعَزِّزُ بِعِزَّةِ الرَّحِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "أَلْحَمْدُ لِلَّهِ الَّذِي قَدْ سَتَرَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "بِفَضْلِهِ مَعَايِبِي عَنِ الْوَرَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "حَتَّى يَظُنُّوا أَنَّنِي ذُو دِينِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "وَعَظَّمُوا شَأْنِيَ كُلَّ حِينِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "مَعْ أَنَّنِي أَقْبَحُ مِن كُلِّ لَئِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "سُبْحَانَهُ رَبًّا كَرِيمًا وَحَكِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "ثُمَّ السَّلَامَانِ بِلَا انْتِهَاءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "عَلَى الْكَرِيمِ صَاحِبِ الْحَيَاءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "مُحَمَّدٍ ذِي الْخُلُقِ الْعَظِيمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "وَالْئَالِ وَالصَّحْبِ ذَوِ التَّسْلِيمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "هَذَا وَقَصْدِ الْيَوْمَ حَمْدُ اللَّهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "وَشُكْرُهُ جَلَّ بِلَا تَنَاهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "هُوَ الْإِلَهُ الْخَالِقُ الرَّحْمَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "وَهْوَ الرَّحِيمُ الْمَلِكُ الدَّيَّانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "هُوَ السَّلَامُ الْمُومِنُ الْقُدُّوسُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "هُوَ الْمُهَيْمِنُ لَهُ النُّفُوسُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "هُوَ الْعَزِيزُ وَهُوَ الْجَبَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "وَالْمُتَكَبِّرُ هُوَ الْغَفَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "وَالْمُبْدِئُ الْمُصَوِّرُ الْعَلِيمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "الْبَارِئُ الْقَهَّارُ وَالْحَكِيمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "هُوَ الْمُعِزُّ وَالْمُذِلُّ وَالسَّمِيعْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "هُوَ اللَّطِيفُ الْحَكَمُ الْعَدْلُ الْبَدِيعْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "وَالرَّافِعُ الْوَدُودُ وَهُوَ الْخَافِضُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "وَالْبَاسِطُ الْمَجِيدُ وَهْوَ الْقَابِضُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "وَهْوَ الرَّقِيبُ وَالْمُجِيبُ الْوَاسِعُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "وَالْبَاعِثُ الْقَيُّومُ وَهْوَ النَّافِعُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "وَهْوَ الْقَوِيُّ وَالْمَتِينُ وَالْجَلِيلْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "وَهْوَ الْوَلِيُّ وَالْعَفُوُّ وَالْوَكِيلْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "وَالْوَاحِدُ الْمُحْيِي الْمُمِيتُ الْحَيُّ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "وَالْمُتَعَالِي الْبَرُّ وَالْغَنِيُّ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "وَالْأَحَدُ الْفَرْدُ هُوَ الْمُقَدِّمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "هُوَ الْمُؤَخِّرُ هُوَ الْمُنْتَقِمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "وَالظَّاهِرُ الرَّزَّاقُ وَالْوَهَّابُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "وَالْبَاطِنُ الْفَتَّاحُ وَالتَّوَّابُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "وَهُوَ ذُو الْجَلَالِ وَالِاكْرَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "وَمَالِكُ الْمُلْكِ عَلَى الدَّوَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "وَهُوَ الرَّءُوفُ الصَّمَدُ الْمُغْنِي الْحَمِيدْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "وَالْقَادِرُ الْمُقْتَدِرُ الْوَالِي الرَّشِيدْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "وَهُوَ الْكَبِيرُ وَالْحَفِيظُ وَالْغَفُورْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "وَهْوَ الْمُقِيتُ وَالْحَسِيبُ وَالشَّكُورْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "وَالْوَارِثُ الْبَصِيرُ وَهْوَ الْمَانِعُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "وَالضَّارُّ وَالْعَظِيمُ وَهْوَ الْجَامِعُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "وَهْوَ الْمُغِيثُ الْحَقُّ وَالْمُعْطِي وَنُورْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "سُبْحَانَهُ جَلَّ هُوَ الْهَادِي الصَّبُورْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "وَهُوَ فِي الدَّارَيْنِ يُرْجَى خَيْرُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "فَلَا إِلَهٌ فِي الْوُجُودِ غَيْرُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "يَا سَيِّدِي أَنَا الْفَقِيرُ الْفَانِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "وَإِنَّنِي الْعَبْدُ الْحَقِيرُ الْجَانِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "أَنَا اللَّئِيمُ الْبَائِسُ الْمِسْكِينُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "أَنَا الضَّعِيفُ الْجَاهِلُ الْمَدِينُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "أَنَا الْكَسُولُ الْحَاجِزُ السَّئِيمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "أَنَا الْبَلِيدُ الْمُجْرِمُ الْمُلِيمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "أَنَا الْأَكُولُ وَأَنَا الْبَطَّالُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "وَإِنَّنِي النَّائِمُ وَالْقَوَّالُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "وَإِنَّنِي الْحَرِيصُ ذُوا الْتِفَاتِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "وَإِنَّنِي الصَّعْلُوكُ ذُوا الْحَاجَاتِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "أَنَا الَّذِي مَا زِلْتُ ذَا عِصْيَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "وَغَفْلَةٍ فِي كُلِّ مَا أَحْيَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "أَنَا الَّذِي أَفْسَدَ سَعْيِيَ الرِّيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "وَالْعُجْبُ وَالسُّمْعَةُ طُولَ دَهْرِيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "أَنَا الَّذِي قَدْ عَاقَنِي الْمَنَامُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "عَن أَن يُرَى دَهْرًا لِّيَ الْمَقَامُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 65,
+        "text": "أَنَا الَّذِي قَدْ عَاقَنِي الذَّنْبُ الْمُلِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 66,
+        "text": "عَنِ الْمَرَاتِبِ الَّتِي كُنْتُ أَرُومْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 67,
+        "text": "أَنَا الَّذِي قَدْ عَاقَنِي الْيَوْمَ هَوَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 68,
+        "text": "عَن نَّيْلِ مَا كُلٌّ مِّنِ اِمْثَالِي احْتَوَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 69,
+        "text": "أَنَا الَّذِي قَدْ عَاقَنِي قِيلَ وَقَالْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 70,
+        "text": "عَن نَّيْلِ مَا قَدْ نَالَهُ أَهْلُ الْكَمَالْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 71,
+        "text": "أَنَا الَّذِي أَأْكُلُ لَحْمَ الْغَيْرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 72,
+        "text": "وَلَمْ أَكُن مُكَثِّرًا لِّلْخَيْرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 73,
+        "text": "أَنَا الظَّلُومُ الْمُكْثِرُ الْفُضُولِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 74,
+        "text": "وَقَادَ لِلرَّدَى الْهَوَى مَعْقُولِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 75,
+        "text": "أَنَا الَّذِي غَفَلْتُ عَمَّا أَمَرَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 76,
+        "text": "رَبِّي بِهِ إِذْ غَلَبَ الْعَيْنَ الْكَرَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 77,
+        "text": "أَنَا الَّذِي أَرْقُدُ فِي اللَّيَالِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 78,
+        "text": "بِلَا تَنَفُّلٍ لِّوَجْهِ الْوَالِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 79,
+        "text": "أَنَا الَّذِي أَأْكُلُ فِي النَّهَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 80,
+        "text": "بِلَا تَطَوُّعٍ لِّوَجْهِ الْبَارِي",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 81,
+        "text": "أَنَا الَّذِي لَمْ أَحْفَظِ الْجَوَارِحَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 82,
+        "text": "عَمَّا نَهَى الْحَقُّ فَصِرْتُ جَانِحَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 83,
+        "text": "أَنَا الَّذِي لَمْ أَجْتَنِبْ مَلَامَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 84,
+        "text": "مُفَرِّطًا يَا حَسْرَتَى عَلَى مَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 85,
+        "text": "لِمْ لَا أَتُوبُ الْآنَ ذَا اذْدِجَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 86,
+        "text": "طَالِبَ غُفْرَانٍ مِّنَ الْغَفَّارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 87,
+        "text": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ وَأَتُوبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 88,
+        "text": "إِلَيْهِ وَهْوَ جَلَّ غَافِرُ الذُّنُوبْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 89,
+        "text": "أَيَا لَطِيفُ يَا خَبِيرُ يَا عَلِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 90,
+        "text": "إِغْفِرْ لِعَبْدِكَ الْمُقِرِّ يَا حَلِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 91,
+        "text": "وُتُبْ عَلَيْهِ مَا لَهُ سِوَاكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 92,
+        "text": "مَن يَّرْتَجِي هُنَا وَلَا هَنَاكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 93,
+        "text": "وَلَا تُوَاخِذْ عَبْدَكَ اللَّئِيمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 94,
+        "text": "بِلُؤْمِهِ إِذْ لَمْ تَزَلْ كَرِيمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 95,
+        "text": "يَدْعُوكَ أَن تُدِيمَ مَا أَسْبَغْتَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 96,
+        "text": "مِن نِّعَمٍ عَلَيْهِ قَدْ اَنَعَمْتَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 97,
+        "text": "لَا تَهْتِكَ السِّتْرَ الَّتِي سَتَرْتَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 98,
+        "text": "عُيُوبَهُ بِهِ فَيَحْوِي الْمَقْتَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 99,
+        "text": "وَاسْتُرْ عُيُوبَهُ غَدًا رَّبِّ كَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 100,
+        "text": "سَتَرْتَهُ فَضْلًا هُنَا وَكَرَّمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 101,
+        "text": "وَاجْعَلْهُ مِن عِبَادِكَ الَّذِينَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 102,
+        "text": "صَلُحَ أَمْرُهُمْ فَشَادُوا الدِّينَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 103,
+        "text": "وَاجْعَلْهُ مِمَّن مِن عَذَابٍ يُومِنُونْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 104,
+        "text": "وَلَا يَخَافُونَ وَلَا هُمْ يَحْزَنُونْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 105,
+        "text": "وَنَجِّهِ ثُمَّ اهْدِهِ وَاهْدِ بِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 106,
+        "text": "وَعَافِهِ وَمَن تَعَلَّقَ بِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 107,
+        "text": "وَكُلَّ مُومِنٍ وَكُلَّ مُومِنَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 108,
+        "text": "وَكُلَّ مُوقِنٍ وَكُلَّ مُوقِنَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 109,
+        "text": "لَوْ لَمْ تَكُن أَكْرَمَ مِن كُلِّ كَرِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 110,
+        "text": "أَوْ لَمْ تَكُن أَرْحَمَ مِن كُلِّ رَحِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 111,
+        "text": "لَمَّا سَتَرْتَ وَصْفِيَ الْقَبِيحَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 112,
+        "text": "عَنِ الْوَرَي وَعَيْبِيَ الْوَضِيحَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 113,
+        "text": "لَكِنَّكَ الْكَرِيمُ وَالْحَلِيمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 114,
+        "text": "وَالسَّاتِرُ الْغَافِرُ وَالرَّحِيمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 115,
+        "text": "لَكَ إِلَهِي الْحَمْدُ وَالشُّكْرُ مَعَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 116,
+        "text": "بِلَا نِهَايَةٍ عَلَى مَا وَقَعَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 117,
+        "text": "وَصَلِّيَن يَا رَبَّنَا وَسَلِّمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 118,
+        "text": "عَلَى الَّذِي قَدْ فَاقَ كُلَّ مَن سَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 119,
+        "text": "مُحَمَّدٍ الْوَاقِي مِنَ الْمَلَامَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 120,
+        "text": "مَن حُبُّهُ زَادِي إِلَى الْقِيَامَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 121,
+        "text": "وَءَالِهِ وَصَحْبِهِ مَا نِلْنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 122,
+        "text": "حُسْنَ الْخِتَامِ بِالْأَسَامِي الْحُسْنَى",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "قَالَ عُبَيْدُ اللَّهِ أَحْمَدُ الْمُلِيمْ ۞ أَلْمُتَعَزِّزُ بِعِزَّةِ الرَّحِيمْ",
+        "translations": {
+          "it.karamati": "Ha detto il piccolo servo di Allah, Aḥmad il biasimevole, colui che trae forza dalla potenza del Misericordioso (Ar-Raḥīm):",
+          "en.karamati": "Thus spoke the humble servant of Allah, Aḥmad the blameworthy, who draws strength from the might of the Most Merciful (Ar-Raḥīm):",
+          "fr.karamati": "A dit le petit serviteur d'Allah, Aḥmad le blâmable, celui qui puise sa force dans la puissance du Très-Miséricordieux (Ar-Raḥīm) :"
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "أَلْحَمْدُ لِلَّهِ الَّذِي قَدْ سَتَرَا ۞ بِفَضْلِهِ مَعَايِبِي عَنِ الْوَرَى",
+        "translations": {
+          "it.karamati": "Lode ad Allah che, per Sua grazia, ha velato i miei difetti agli occhi delle creature,",
+          "en.karamati": "Praise be to Allah, Who by His grace has veiled my faults from the sight of creation,",
+          "fr.karamati": "Louange à Allah qui, par Sa grâce, a voilé mes défauts aux yeux des créatures,"
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "حَتَّى يَظُنُّوا أَنَّنِي ذُو دِينِ ۞ وَعَظَّمُوا شَأْنِيَ كُلَّ حِينِ",
+        "translations": {
+          "it.karamati": "al punto che esse pensano che io sia uomo di religione, e magnificano il mio rango in ogni tempo,",
+          "en.karamati": "so much so that they deem me a man of religion and exalt my standing at every time,",
+          "fr.karamati": "au point qu'elles pensent que je suis un homme de religion et qu'elles magnifient mon rang en tout temps,"
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "مَعْ أَنَّنِي أَقْبَحُ مِن كُلِّ لَئِيمْ ۞ سُبْحَانَهُ رَبًّا كَرِيمًا وَحَكِيمْ",
+        "translations": {
+          "it.karamati": "benché io sia più spregevole di ogni uomo vile: gloria a Lui, Signore Generoso (Karīm) e Saggio (Ḥakīm)!",
+          "en.karamati": "even though I am baser than every ignoble soul: glory be to Him, a Generous (Karīm) and Wise (Ḥakīm) Lord!",
+          "fr.karamati": "bien que je sois plus vil que tout homme ignoble : gloire à Lui, Seigneur Généreux (Karīm) et Sage (Ḥakīm) !"
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "ثُمَّ السَّلَامَانِ بِلَا انْتِهَاءِ ۞ عَلَى الْكَرِيمِ صَاحِبِ الْحَيَاءِ",
+        "translations": {
+          "it.karamati": "Poi la benedizione e la pace senza fine sul Generoso, padrone del pudore (Muḥammad),",
+          "en.karamati": "Then twofold peace and blessings without end upon the Noble One, master of modesty (Muḥammad),",
+          "fr.karamati": "Puis les deux saluts (la bénédiction et la paix) sans fin sur le Généreux, maître de la pudeur (Muḥammad),"
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "مُحَمَّدٍ ذِي الْخُلُقِ الْعَظِيمِ ۞ وَالْئَالِ وَالصَّحْبِ ذَوِ التَّسْلِيمِ",
+        "translations": {
+          "it.karamati": "Muḥammad, dotato di un carattere sublime (Corano 68:4), e sulla (sua) Famiglia e sui Compagni, uomini di piena sottomissione.",
+          "en.karamati": "Muḥammad, endowed with a sublime character (Quran 68:4), and upon (his) Family and Companions, men of true submission.",
+          "fr.karamati": "Muḥammad, doué d'un caractère sublime (Coran 68:4), ainsi que sur (sa) Famille et les Compagnons, hommes de pleine soumission."
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "هَذَا وَقَصْدِ الْيَوْمَ حَمْدُ اللَّهِ ۞ وَشُكْرُهُ جَلَّ بِلَا تَنَاهِ",
+        "translations": {
+          "it.karamati": "Orbene, il mio intento oggi è la lode di Allah e la gratitudine verso di Lui, l'Eccelso, senza fine.",
+          "en.karamati": "Now my purpose today is the praise of Allah and gratitude to Him, Exalted is He, without end.",
+          "fr.karamati": "Or mon dessein aujourd'hui est la louange d'Allah et la gratitude envers Lui, l'Exalté, sans limite."
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "هُوَ الْإِلَهُ الْخَالِقُ الرَّحْمَانُ ۞ وَهْوَ الرَّحِيمُ الْمَلِكُ الدَّيَّانُ",
+        "translations": {
+          "it.karamati": "Egli è Dio (Al-Ilāh), il Creatore (Al-Khāliq), il Compassionevole (Ar-Raḥmān); ed Egli è il Misericordioso (Ar-Raḥīm), il Re (Al-Malik), il Giudice supremo (Ad-Dayyān).",
+          "en.karamati": "He is God (Al-Ilāh), the Creator (Al-Khāliq), the All-Merciful (Ar-Raḥmān); and He is the Most Merciful (Ar-Raḥīm), the King (Al-Malik), the Supreme Judge (Ad-Dayyān).",
+          "fr.karamati": "Il est Dieu (Al-Ilāh), le Créateur (Al-Khāliq), le Tout-Miséricordieux (Ar-Raḥmān) ; et Il est le Très-Miséricordieux (Ar-Raḥīm), le Roi (Al-Malik), le Juge suprême (Ad-Dayyān)."
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "هُوَ السَّلَامُ الْمُومِنُ الْقُدُّوسُ ۞ هُوَ الْمُهَيْمِنُ لَهُ النُّفُوسُ",
+        "translations": {
+          "it.karamati": "Egli è la Pace (As-Salām), il Garante della fede (Al-Muʾmin), il Santissimo (Al-Quddūs); Egli è il Vigilante (Al-Muhaymin), a Lui appartengono le anime.",
+          "en.karamati": "He is the Peace (As-Salām), the Giver of faith (Al-Muʾmin), the Most Holy (Al-Quddūs); He is the Guardian (Al-Muhaymin), to Him belong all souls.",
+          "fr.karamati": "Il est la Paix (As-Salām), le Garant de la foi (Al-Muʾmin), le Très-Saint (Al-Quddūs) ; Il est le Vigilant (Al-Muhaymin), à Lui appartiennent les âmes."
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "هُوَ الْعَزِيزُ وَهُوَ الْجَبَّارُ ۞ وَالْمُتَكَبِّرُ هُوَ الْغَفَّارُ",
+        "translations": {
+          "it.karamati": "Egli è il Potente (Al-ʿAzīz) ed Egli è l'Irresistibile (Al-Jabbār), e il Superbo (Al-Mutakabbir); Egli è il Perdonatore (Al-Ghaffār).",
+          "en.karamati": "He is the Mighty (Al-ʿAzīz) and He is the Compeller (Al-Jabbār), and the Supreme in Greatness (Al-Mutakabbir); He is the Forgiver (Al-Ghaffār).",
+          "fr.karamati": "Il est le Puissant (Al-ʿAzīz) et Il est le Contraignant (Al-Jabbār), et le Superbe (Al-Mutakabbir) ; Il est le Pardonneur (Al-Ghaffār)."
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "وَالْمُبْدِئُ الْمُصَوِّرُ الْعَلِيمُ ۞ الْبَارِئُ الْقَهَّارُ وَالْحَكِيمُ",
+        "translations": {
+          "it.karamati": "E l'Iniziatore (Al-Mubdiʾ), il Plasmatore (Al-Muṣawwir), l'Onnisciente (Al-ʿAlīm), il Produttore (Al-Bāriʾ), il Dominatore (Al-Qahhār) e il Saggio (Al-Ḥakīm).",
+          "en.karamati": "And the Originator (Al-Mubdiʾ), the Fashioner (Al-Muṣawwir), the All-Knowing (Al-ʿAlīm), the Maker (Al-Bāriʾ), the Subduer (Al-Qahhār), and the Wise (Al-Ḥakīm).",
+          "fr.karamati": "Et l'Initiateur (Al-Mubdiʾ), le Façonneur (Al-Muṣawwir), l'Omniscient (Al-ʿAlīm), le Producteur (Al-Bāriʾ), le Dominateur (Al-Qahhār) et le Sage (Al-Ḥakīm)."
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "هُوَ الْمُعِزُّ وَالْمُذِلُّ وَالسَّمِيعْ ۞ هُوَ اللَّطِيفُ الْحَكَمُ الْعَدْلُ الْبَدِيعْ",
+        "translations": {
+          "it.karamati": "Egli è Colui che dà onore (Al-Muʿizz), Colui che umilia (Al-Mudhill) e l'Audiente (As-Samīʿ); Egli è il Sottile (Al-Laṭīf), il Giudice (Al-Ḥakam), il Giusto (Al-ʿAdl), il Creatore mirabile (Al-Badīʿ).",
+          "en.karamati": "He is the Bestower of honour (Al-Muʿizz), the Humiliator (Al-Mudhill), and the All-Hearing (As-Samīʿ); He is the Subtle (Al-Laṭīf), the Judge (Al-Ḥakam), the Just (Al-ʿAdl), the Incomparable Originator (Al-Badīʿ).",
+          "fr.karamati": "Il est Celui qui honore (Al-Muʿizz), Celui qui humilie (Al-Mudhill) et l'Audient (As-Samīʿ) ; Il est le Subtil (Al-Laṭīf), le Juge (Al-Ḥakam), le Juste (Al-ʿAdl), le Créateur merveilleux (Al-Badīʿ)."
+        }
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "وَالرَّافِعُ الْوَدُودُ وَهُوَ الْخَافِضُ ۞ وَالْبَاسِطُ الْمَجِيدُ وَهْوَ الْقَابِضُ",
+        "translations": {
+          "it.karamati": "E Colui che innalza (Ar-Rāfiʿ), l'Amorevole (Al-Wadūd), ed Egli è Colui che abbassa (Al-Khāfiḍ); e Colui che estende (Al-Bāsiṭ), il Glorioso (Al-Majīd), ed Egli è Colui che restringe (Al-Qābiḍ).",
+          "en.karamati": "And the Exalter (Ar-Rāfiʿ), the Loving (Al-Wadūd), and He is the Abaser (Al-Khāfiḍ); and the Expander (Al-Bāsiṭ), the Glorious (Al-Majīd), and He is the Withholder (Al-Qābiḍ).",
+          "fr.karamati": "Et Celui qui élève (Ar-Rāfiʿ), le Très-Aimant (Al-Wadūd), et Il est Celui qui abaisse (Al-Khāfiḍ) ; et Celui qui étend (Al-Bāsiṭ), le Glorieux (Al-Majīd), et Il est Celui qui resserre (Al-Qābiḍ)."
+        }
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "وَهْوَ الرَّقِيبُ وَالْمُجِيبُ الْوَاسِعُ ۞ وَالْبَاعِثُ الْقَيُّومُ وَهْوَ النَّافِعُ",
+        "translations": {
+          "it.karamati": "Ed Egli è l'Osservatore (Ar-Raqīb), Colui che esaudisce (Al-Mujīb), il Vasto (Al-Wāsiʿ), e Colui che risuscita (Al-Bāʿith), il Sussistente (Al-Qayyūm), ed Egli è il Benefattore (An-Nāfiʿ).",
+          "en.karamati": "And He is the Watchful (Ar-Raqīb), the Responsive (Al-Mujīb), the All-Embracing (Al-Wāsiʿ), and the Resurrector (Al-Bāʿith), the Self-Subsisting (Al-Qayyūm), and He is the Benefactor (An-Nāfiʿ).",
+          "fr.karamati": "Et Il est l'Observateur (Ar-Raqīb), Celui qui exauce (Al-Mujīb), le Vaste (Al-Wāsiʿ), et Celui qui ressuscite (Al-Bāʿith), le Subsistant (Al-Qayyūm), et Il est le Bienfaiteur (An-Nāfiʿ)."
+        }
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "وَهْوَ الْقَوِيُّ وَالْمَتِينُ وَالْجَلِيلْ ۞ وَهْوَ الْوَلِيُّ وَالْعَفُوُّ وَالْوَكِيلْ",
+        "translations": {
+          "it.karamati": "Ed Egli è il Forte (Al-Qawī), il Saldo (Al-Matīn) e il Maestoso (Al-Jalīl); ed Egli è il Protettore (Al-Walī), Colui che cancella le colpe (Al-ʿAfuww) e il Garante (Al-Wakīl).",
+          "en.karamati": "And He is the Strong (Al-Qawī), the Firm (Al-Matīn), and the Majestic (Al-Jalīl); and He is the Protector (Al-Walī), the Pardoner (Al-ʿAfuww), and the Trustee (Al-Wakīl).",
+          "fr.karamati": "Et Il est le Fort (Al-Qawī), l'Inébranlable (Al-Matīn) et le Majestueux (Al-Jalīl) ; et Il est le Protecteur (Al-Walī), l'Indulgent qui efface les fautes (Al-ʿAfuww) et le Garant (Al-Wakīl)."
+        }
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "وَالْوَاحِدُ الْمُحْيِي الْمُمِيتُ الْحَيُّ ۞ وَالْمُتَعَالِي الْبَرُّ وَالْغَنِيُّ",
+        "translations": {
+          "it.karamati": "E l'Unico (Al-Wāḥid), il Datore di vita (Al-Muḥyī), il Datore di morte (Al-Mumīt), il Vivente (Al-Ḥayy), e l'Altissimo sopra ogni cosa (Al-Mutaʿālī), il Benefico (Al-Barr) e il Ricco (Al-Ghanī).",
+          "en.karamati": "And the One (Al-Wāḥid), the Giver of life (Al-Muḥyī), the Giver of death (Al-Mumīt), the Living (Al-Ḥayy), and the Supremely Exalted (Al-Mutaʿālī), the Benign (Al-Barr), and the Self-Sufficient (Al-Ghanī).",
+          "fr.karamati": "Et l'Unique (Al-Wāḥid), le Donateur de vie (Al-Muḥyī), le Donateur de mort (Al-Mumīt), le Vivant (Al-Ḥayy), et le Très-Élevé (Al-Mutaʿālī), le Bienfaisant (Al-Barr) et le Riche (Al-Ghanī)."
+        }
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "وَالْأَحَدُ الْفَرْدُ هُوَ الْمُقَدِّمُ ۞ هُوَ الْمُؤَخِّرُ هُوَ الْمُنْتَقِمُ",
+        "translations": {
+          "it.karamati": "E l'Uno (Al-Aḥad), il Singolare (Al-Fard), Egli è Colui che fa avanzare (Al-Muqaddim); Egli è Colui che fa indietreggiare (Al-Muʾakhkhir), Egli è il Vendicatore (Al-Muntaqim).",
+          "en.karamati": "And the One (Al-Aḥad), the Singular (Al-Fard), He is the Expediter (Al-Muqaddim); He is the Delayer (Al-Muʾakhkhir), He is the Avenger (Al-Muntaqim).",
+          "fr.karamati": "Et l'Un (Al-Aḥad), le Singulier (Al-Fard), Il est Celui qui fait avancer (Al-Muqaddim) ; Il est Celui qui fait reculer (Al-Muʾakhkhir), Il est le Vengeur (Al-Muntaqim)."
+        }
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "وَالظَّاهِرُ الرَّزَّاقُ وَالْوَهَّابُ ۞ وَالْبَاطِنُ الْفَتَّاحُ وَالتَّوَّابُ",
+        "translations": {
+          "it.karamati": "E il Manifesto (Aẓ-Ẓāhir), il Provveditore (Ar-Razzāq) e il Donatore (Al-Wahhāb); e il Nascosto (Al-Bāṭin), l'Apritore (Al-Fattāḥ) e Colui che accoglie il pentimento (At-Tawwāb).",
+          "en.karamati": "And the Manifest (Aẓ-Ẓāhir), the Provider (Ar-Razzāq), and the Bestower (Al-Wahhāb); and the Hidden (Al-Bāṭin), the Opener (Al-Fattāḥ), and the Accepter of repentance (At-Tawwāb).",
+          "fr.karamati": "Et l'Apparent (Aẓ-Ẓāhir), le Pourvoyeur (Ar-Razzāq) et le Donateur (Al-Wahhāb) ; et le Caché (Al-Bāṭin), Celui qui ouvre (Al-Fattāḥ) et Celui qui accueille le repentir (At-Tawwāb)."
+        }
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "وَهُوَ ذُو الْجَلَالِ وَالِاكْرَامِ ۞ وَمَالِكُ الْمُلْكِ عَلَى الدَّوَامِ",
+        "translations": {
+          "it.karamati": "Ed Egli è il Possessore della Maestà e della Generosità (Dhū l-Jalāl wa l-Ikrām), e il Re del Regno (Mālik al-Mulk) in eterno.",
+          "en.karamati": "And He is the Possessor of Majesty and Generosity (Dhū l-Jalāl wa l-Ikrām), and the Master of the Kingdom (Mālik al-Mulk) forevermore.",
+          "fr.karamati": "Et Il est le Détenteur de la Majesté et de la Générosité (Dhū l-Jalāl wa l-Ikrām), et le Maître du Royaume (Mālik al-Mulk) à jamais."
+        }
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "وَهُوَ الرَّءُوفُ الصَّمَدُ الْمُغْنِي الْحَمِيدْ ۞ وَالْقَادِرُ الْمُقْتَدِرُ الْوَالِي الرَّشِيدْ",
+        "translations": {
+          "it.karamati": "Ed Egli è il Pietosissimo (Ar-Raʾūf), l'Assoluto (Aṣ-Ṣamad), l'Arricchente (Al-Mughnī), il Degno di lode (Al-Ḥamīd); e il Potente (Al-Qādir), l'Onnipotente (Al-Muqtadir), il Reggente (Al-Wālī), il Retto Direttore (Ar-Rashīd).",
+          "en.karamati": "And He is the Most Compassionate (Ar-Raʾūf), the Eternal Refuge (Aṣ-Ṣamad), the Enricher (Al-Mughnī), the Praiseworthy (Al-Ḥamīd); and the Able (Al-Qādir), the All-Powerful (Al-Muqtadir), the Governor (Al-Wālī), the Guide to the Right Path (Ar-Rashīd).",
+          "fr.karamati": "Et Il est le Très-Compatissant (Ar-Raʾūf), l'Absolu (Aṣ-Ṣamad), Celui qui enrichit (Al-Mughnī), le Digne de louange (Al-Ḥamīd) ; et le Puissant (Al-Qādir), le Tout-Puissant (Al-Muqtadir), le Gouverneur (Al-Wālī), le Droit Guide (Ar-Rashīd)."
+        }
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "وَهُوَ الْكَبِيرُ وَالْحَفِيظُ وَالْغَفُورْ ۞ وَهْوَ الْمُقِيتُ وَالْحَسِيبُ وَالشَّكُورْ",
+        "translations": {
+          "it.karamati": "Ed Egli è il Grande (Al-Kabīr), il Custode (Al-Ḥafīẓ) e il Perdonatore (Al-Ghafūr); ed Egli è il Nutritore (Al-Muqīt), Colui che tiene il conto (Al-Ḥasīb) e il Riconoscente (Ash-Shakūr).",
+          "en.karamati": "And He is the Great (Al-Kabīr), the Preserver (Al-Ḥafīẓ), and the All-Forgiving (Al-Ghafūr); and He is the Sustainer (Al-Muqīt), the Reckoner (Al-Ḥasīb), and the Appreciative (Ash-Shakūr).",
+          "fr.karamati": "Et Il est le Grand (Al-Kabīr), le Gardien (Al-Ḥafīẓ) et le Très-Pardonnant (Al-Ghafūr) ; et Il est le Nourricier (Al-Muqīt), Celui qui tient le compte (Al-Ḥasīb) et le Reconnaissant (Ash-Shakūr)."
+        }
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "وَالْوَارِثُ الْبَصِيرُ وَهْوَ الْمَانِعُ ۞ وَالضَّارُّ وَالْعَظِيمُ وَهْوَ الْجَامِعُ",
+        "translations": {
+          "it.karamati": "E l'Erede (Al-Wārith), il Veggente (Al-Baṣīr), ed Egli è il Preservatore (Al-Māniʿ); e Colui che nuoce (Aḍ-Ḍārr), l'Immenso (Al-ʿAẓīm), ed Egli è Colui che riunisce (Al-Jāmiʿ).",
+          "en.karamati": "And the Inheritor (Al-Wārith), the All-Seeing (Al-Baṣīr), and He is the Preventer (Al-Māniʿ); and the Afflicter (Aḍ-Ḍārr), the Magnificent (Al-ʿAẓīm), and He is the Gatherer (Al-Jāmiʿ).",
+          "fr.karamati": "Et l'Héritier (Al-Wārith), le Clairvoyant (Al-Baṣīr), et Il est Celui qui empêche (Al-Māniʿ) ; et Celui qui nuit (Aḍ-Ḍārr), l'Immense (Al-ʿAẓīm), et Il est Celui qui rassemble (Al-Jāmiʿ)."
+        }
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "وَهْوَ الْمُغِيثُ الْحَقُّ وَالْمُعْطِي وَنُورْ ۞ سُبْحَانَهُ جَلَّ هُوَ الْهَادِي الصَّبُورْ",
+        "translations": {
+          "it.karamati": "Ed Egli è il Soccorritore (Al-Mughīth), la Verità (Al-Ḥaqq), il Largitore (Al-Muʿṭī) e Luce (Nūr); gloria a Lui, l'Eccelso: Egli è la Guida (Al-Hādī), il Paziente (Aṣ-Ṣabūr).",
+          "en.karamati": "And He is the Rescuer (Al-Mughīth), the Truth (Al-Ḥaqq), the Giver (Al-Muʿṭī), and Light (Nūr); glory be to Him, Exalted is He: He is the Guide (Al-Hādī), the Patient (Aṣ-Ṣabūr).",
+          "fr.karamati": "Et Il est le Secoureur (Al-Mughīth), la Vérité (Al-Ḥaqq), le Dispensateur (Al-Muʿṭī) et Lumière (Nūr) ; gloire à Lui, l'Exalté : Il est le Guide (Al-Hādī), le Très-Patient (Aṣ-Ṣabūr)."
+        }
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "وَهُوَ فِي الدَّارَيْنِ يُرْجَى خَيْرُهُ ۞ فَلَا إِلَهٌ فِي الْوُجُودِ غَيْرُهُ",
+        "translations": {
+          "it.karamati": "Ed è Lui (Allah) il cui bene si spera nelle due dimore: non vi è dunque dio nell'esistenza all'infuori di Lui.",
+          "en.karamati": "And it is He (Allah) Whose good is hoped for in both abodes: there is thus no god in existence besides Him.",
+          "fr.karamati": "Et c'est de Lui (Allah) que l'on espère le bien dans les deux demeures : il n'y a donc point de dieu dans l'existence en dehors de Lui."
+        }
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "يَا سَيِّدِي أَنَا الْفَقِيرُ الْفَانِي ۞ وَإِنَّنِي الْعَبْدُ الْحَقِيرُ الْجَانِي",
+        "translations": {
+          "it.karamati": "O mio Signore, io sono il povero, l'effimero; e in verità io sono il servo spregevole, il colpevole.",
+          "en.karamati": "O my Master, I am the needy, the transient; and truly I am the lowly servant, the wrongdoer.",
+          "fr.karamati": "Ô mon Maître, je suis le pauvre, l'éphémère ; et en vérité je suis le serviteur méprisable, le coupable."
+        }
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "أَنَا اللَّئِيمُ الْبَائِسُ الْمِسْكِينُ ۞ أَنَا الضَّعِيفُ الْجَاهِلُ الْمَدِينُ",
+        "translations": {
+          "it.karamati": "Io sono il vile, il miserabile, l'indigente; io sono il debole, l'ignorante, il debitore.",
+          "en.karamati": "I am the ignoble, the wretched, the destitute; I am the weak, the ignorant, the indebted.",
+          "fr.karamati": "Je suis le vil, le misérable, l'indigent ; je suis le faible, l'ignorant, le débiteur."
+        }
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "أَنَا الْكَسُولُ الْحَاجِزُ السَّئِيمُ ۞ أَنَا الْبَلِيدُ الْمُجْرِمُ الْمُلِيمُ",
+        "translations": {
+          "it.karamati": "Io sono il pigro, l'impotente, lo svogliato; io sono l'ottuso, il peccatore, il biasimevole.",
+          "en.karamati": "I am the lazy, the helpless, the weary; I am the dull-witted, the sinner, the blameworthy.",
+          "fr.karamati": "Je suis le paresseux, l'impuissant, le lassé ; je suis l'obtus, le pécheur, le blâmable."
+        }
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "أَنَا الْأَكُولُ وَأَنَا الْبَطَّالُ ۞ وَإِنَّنِي النَّائِمُ وَالْقَوَّالُ",
+        "translations": {
+          "it.karamati": "Io sono il goloso e io sono l'ozioso; e in verità io sono il dormiglione e il ciarliero.",
+          "en.karamati": "I am the glutton and I am the idler; and truly I am the sleeper and the chatterer.",
+          "fr.karamati": "Je suis le glouton et je suis l'oisif ; et en vérité je suis le dormeur et le bavard."
+        }
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "وَإِنَّنِي الْحَرِيصُ ذُوا الْتِفَاتِ ۞ وَإِنَّنِي الصَّعْلُوكُ ذُوا الْحَاجَاتِ",
+        "translations": {
+          "it.karamati": "E in verità io sono l'avido incline alle distrazioni; e in verità io sono il mendico colmo di bisogni.",
+          "en.karamati": "And truly I am the greedy one prone to distractions; and truly I am the pauper burdened with needs.",
+          "fr.karamati": "Et en vérité je suis le cupide enclin aux distractions ; et en vérité je suis l'indigent accablé de besoins."
+        }
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "أَنَا الَّذِي مَا زِلْتُ ذَا عِصْيَانِ ۞ وَغَفْلَةٍ فِي كُلِّ مَا أَحْيَانِ",
+        "translations": {
+          "it.karamati": "Io sono colui che non ha cessato di essere nella disobbedienza e nella negligenza in ogni tempo.",
+          "en.karamati": "I am the one who has never ceased to be in disobedience and heedlessness at every time.",
+          "fr.karamati": "Je suis celui qui n'a cessé de demeurer dans la désobéissance et la négligence en tout temps."
+        }
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "أَنَا الَّذِي أَفْسَدَ سَعْيِيَ الرِّيَا ۞ وَالْعُجْبُ وَالسُّمْعَةُ طُولَ دَهْرِيَا",
+        "translations": {
+          "it.karamati": "Io sono colui il cui sforzo è stato guastato dall'ostentazione, dalla vanagloria e dalla ricerca di fama per tutta la mia vita.",
+          "en.karamati": "I am the one whose striving has been ruined by ostentation, self-conceit, and seeking fame throughout my life.",
+          "fr.karamati": "Je suis celui dont l'effort a été corrompu par l'ostentation, la vanité et la recherche de renommée tout au long de ma vie."
+        }
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "أَنَا الَّذِي قَدْ عَاقَنِي الْمَنَامُ ۞ عَن أَن يُرَى دَهْرًا لِّيَ الْمَقَامُ",
+        "translations": {
+          "it.karamati": "Io sono colui che il sonno ha impedito che mi si riconosca mai un grado spirituale.",
+          "en.karamati": "I am the one whom sleep has prevented from ever being seen to hold a spiritual station.",
+          "fr.karamati": "Je suis celui que le sommeil a empêché de voir jamais reconnu pour moi un rang spirituel."
+        }
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "أَنَا الَّذِي قَدْ عَاقَنِي الذَّنْبُ الْمُلِيمْ ۞ عَنِ الْمَرَاتِبِ الَّتِي كُنْتُ أَرُومْ",
+        "translations": {
+          "it.karamati": "Io sono colui che il peccato biasimevole ha tenuto lontano dai ranghi a cui aspiravo.",
+          "en.karamati": "I am the one whom blameworthy sin has held back from the ranks to which I aspired.",
+          "fr.karamati": "Je suis celui que le péché blâmable a tenu éloigné des degrés auxquels j'aspirais."
+        }
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "أَنَا الَّذِي قَدْ عَاقَنِي الْيَوْمَ هَوَى ۞ عَن نَّيْلِ مَا كُلٌّ مِّنِ اِمْثَالِي احْتَوَى",
+        "translations": {
+          "it.karamati": "Io sono colui che oggi la passione ha impedito di conseguire ciò che ciascuno dei miei pari ha raggiunto.",
+          "en.karamati": "I am the one whom passion has hindered today from attaining what each of my peers has attained.",
+          "fr.karamati": "Je suis celui que la passion a aujourd'hui empêché d'obtenir ce que chacun de mes pairs a atteint."
+        }
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "أَنَا الَّذِي قَدْ عَاقَنِي قِيلَ وَقَالْ ۞ عَن نَّيْلِ مَا قَدْ نَالَهُ أَهْلُ الْكَمَالْ",
+        "translations": {
+          "it.karamati": "Io sono colui che il chiacchiericcio ha impedito di conseguire ciò che ha raggiunto la gente della perfezione.",
+          "en.karamati": "I am the one whom idle gossip has hindered from attaining what the people of perfection have attained.",
+          "fr.karamati": "Je suis celui que les commérages ont empêché d'obtenir ce qu'ont atteint les gens de la perfection."
+        }
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "أَنَا الَّذِي أَأْكُلُ لَحْمَ الْغَيْرِ ۞ وَلَمْ أَكُن مُكَثِّرًا لِّلْخَيْرِ",
+        "translations": {
+          "it.karamati": "Io sono colui che mangia la carne altrui (con la maldicenza) e che non moltiplica il bene.",
+          "en.karamati": "I am the one who eats the flesh of others (by backbiting) and has not multiplied good deeds.",
+          "fr.karamati": "Je suis celui qui mange la chair d'autrui (par la médisance) et qui n'a pas multiplié le bien."
+        }
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "أَنَا الظَّلُومُ الْمُكْثِرُ الْفُضُولِ ۞ وَقَادَ لِلرَّدَى الْهَوَى مَعْقُولِي",
+        "translations": {
+          "it.karamati": "Io sono l'iniquo che abbonda nel superfluo, e la passione ha condotto alla rovina il mio intelletto.",
+          "en.karamati": "I am the wrongdoer who abounds in excess, and passion has led my intellect to ruin.",
+          "fr.karamati": "Je suis l'injuste qui abonde dans le superflu, et la passion a mené mon esprit à la perdition."
+        }
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "text": "أَنَا الَّذِي غَفَلْتُ عَمَّا أَمَرَا ۞ رَبِّي بِهِ إِذْ غَلَبَ الْعَيْنَ الْكَرَى",
+        "translations": {
+          "it.karamati": "Io sono colui che è rimasto negligente verso ciò che il mio Signore ha ordinato, quando il torpore ha vinto gli occhi.",
+          "en.karamati": "I am the one who has been heedless of what my Lord commanded, when drowsiness overcame my eyes.",
+          "fr.karamati": "Je suis celui qui a négligé ce que mon Seigneur a ordonné, lorsque la somnolence a vaincu mes yeux."
+        }
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "text": "أَنَا الَّذِي أَرْقُدُ فِي اللَّيَالِي ۞ بِلَا تَنَفُّلٍ لِّوَجْهِ الْوَالِي",
+        "translations": {
+          "it.karamati": "Io sono colui che dorme nelle notti senza preghiere supererogatorie per il Volto del Reggente (Al-Wālī).",
+          "en.karamati": "I am the one who sleeps through the nights without supererogatory prayers for the Face of the Governor (Al-Wālī).",
+          "fr.karamati": "Je suis celui qui dort durant les nuits sans prières surérogatoires pour la Face du Gouverneur (Al-Wālī)."
+        }
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "text": "أَنَا الَّذِي أَأْكُلُ فِي النَّهَارِ ۞ بِلَا تَطَوُّعٍ لِّوَجْهِ الْبَارِي",
+        "translations": {
+          "it.karamati": "Io sono colui che mangia durante il giorno senza devozione volontaria per il Volto del Creatore (Al-Bāriʾ).",
+          "en.karamati": "I am the one who eats during the day without voluntary devotion for the Face of the Maker (Al-Bāriʾ).",
+          "fr.karamati": "Je suis celui qui mange durant le jour sans dévotion volontaire pour la Face du Créateur (Al-Bāriʾ)."
+        }
+      },
+      {
+        "number": 41,
+        "verseFrom": 81,
+        "verseTo": 82,
+        "text": "أَنَا الَّذِي لَمْ أَحْفَظِ الْجَوَارِحَا ۞ عَمَّا نَهَى الْحَقُّ فَصِرْتُ جَانِحَا",
+        "translations": {
+          "it.karamati": "Io sono colui che non ha custodito le proprie membra da ciò che il Vero (Al-Ḥaqq) ha proibito, divenendo così incline al peccato.",
+          "en.karamati": "I am the one who did not guard his limbs from what the Real (Al-Ḥaqq) forbade, thus becoming inclined to sin.",
+          "fr.karamati": "Je suis celui qui n'a pas préservé ses membres de ce que le Vrai (Al-Ḥaqq) a interdit, devenant ainsi enclin au péché."
+        }
+      },
+      {
+        "number": 42,
+        "verseFrom": 83,
+        "verseTo": 84,
+        "text": "أَنَا الَّذِي لَمْ أَجْتَنِبْ مَلَامَا ۞ مُفَرِّطًا يَا حَسْرَتَى عَلَى مَا",
+        "translations": {
+          "it.karamati": "Io sono colui che non ha evitato il biasimo, trascurando i propri doveri: «ohimè, rimpianto mio per quanto (ho trascurato)!» (Corano 39:56).",
+          "en.karamati": "I am the one who did not shun blame, neglecting my duty: “alas, my grief over what (I neglected)!” (Quran 39:56).",
+          "fr.karamati": "Je suis celui qui n'a pas évité le blâme, négligeant mes devoirs : « hélas ! quel regret pour ce que (j'ai négligé) ! » (Coran 39:56)."
+        }
+      },
+      {
+        "number": 43,
+        "verseFrom": 85,
+        "verseTo": 86,
+        "text": "لِمْ لَا أَتُوبُ الْآنَ ذَا اذْدِجَارِ ۞ طَالِبَ غُفْرَانٍ مِّنَ الْغَفَّارِ",
+        "translations": {
+          "it.karamati": "Perché non mi pento ora con fermo ravvedimento, implorando perdono dal Perdonatore (Al-Ghaffār)?",
+          "en.karamati": "Why do I not repent now with firm restraint, seeking forgiveness from the Forgiver (Al-Ghaffār)?",
+          "fr.karamati": "Pourquoi ne me repentirais-je pas maintenant avec une ferme retenue, implorant le pardon du Très-Pardonnant (Al-Ghaffār) ?"
+        }
+      },
+      {
+        "number": 44,
+        "verseFrom": 87,
+        "verseTo": 88,
+        "text": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ وَأَتُوبْ ۞ إِلَيْهِ وَهْوَ جَلَّ غَافِرُ الذُّنُوبْ",
+        "translations": {
+          "it.karamati": "Chiedo perdono ad Allah l'Immenso (Al-ʿAẓīm) e mi pento volgendomi a Lui, ed Egli, l'Eccelso, è Colui che perdona i peccati.",
+          "en.karamati": "I seek forgiveness from Allah the Magnificent (Al-ʿAẓīm) and repent unto Him, for He, Exalted is He, is the Forgiver of sins.",
+          "fr.karamati": "J'implore le pardon d'Allah l'Immense (Al-ʿAẓīm) et je me repens vers Lui, car Il est, l'Exalté, Celui qui pardonne les péchés."
+        }
+      },
+      {
+        "number": 45,
+        "verseFrom": 89,
+        "verseTo": 90,
+        "text": "أَيَا لَطِيفُ يَا خَبِيرُ يَا عَلِيمْ ۞ إِغْفِرْ لِعَبْدِكَ الْمُقِرِّ يَا حَلِيمْ",
+        "translations": {
+          "it.karamati": "O Sottile (Al-Laṭīf), o Ben Informato (Al-Khabīr), o Onnisciente (Al-ʿAlīm), perdona al Tuo servo che confessa (le sue colpe), o Clemente (Al-Ḥalīm)!",
+          "en.karamati": "O Subtle (Al-Laṭīf), O All-Aware (Al-Khabīr), O All-Knowing (Al-ʿAlīm), forgive Your confessing servant, O Forbearing (Al-Ḥalīm)!",
+          "fr.karamati": "Ô Subtil (Al-Laṭīf), ô Parfaitement Informé (Al-Khabīr), ô Omniscient (Al-ʿAlīm), pardonne à Ton serviteur qui avoue (ses fautes), ô Longanime (Al-Ḥalīm) !"
+        }
+      },
+      {
+        "number": 46,
+        "verseFrom": 91,
+        "verseTo": 92,
+        "text": "وُتُبْ عَلَيْهِ مَا لَهُ سِوَاكَا ۞ مَن يَّرْتَجِي هُنَا وَلَا هَنَاكَا",
+        "translations": {
+          "it.karamati": "E accogli il suo pentimento: egli non ha altri all'infuori di Te in cui sperare, né quaggiù né nell'Aldilà.",
+          "en.karamati": "And accept his repentance: he has none besides You in whom to hope, neither here nor in the Hereafter.",
+          "fr.karamati": "Et accueille son repentir : il n'a nul autre que Toi en qui espérer, ni ici-bas ni dans l'au-delà."
+        }
+      },
+      {
+        "number": 47,
+        "verseFrom": 93,
+        "verseTo": 94,
+        "text": "وَلَا تُوَاخِذْ عَبْدَكَ اللَّئِيمَا ۞ بِلُؤْمِهِ إِذْ لَمْ تَزَلْ كَرِيمَا",
+        "translations": {
+          "it.karamati": "E non punire il Tuo servo vile per la sua viltà, poiché Tu non hai mai cessato di essere Generoso (Karīm).",
+          "en.karamati": "And do not take Your ignoble servant to task for his baseness, for You have never ceased to be Generous (Karīm).",
+          "fr.karamati": "Et ne punis pas Ton serviteur vil pour sa bassesse, car Tu n'as jamais cessé d'être Généreux (Karīm)."
+        }
+      },
+      {
+        "number": 48,
+        "verseFrom": 95,
+        "verseTo": 96,
+        "text": "يَدْعُوكَ أَن تُدِيمَ مَا أَسْبَغْتَا ۞ مِن نِّعَمٍ عَلَيْهِ قَدْ اَنَعَمْتَا",
+        "translations": {
+          "it.karamati": "Egli Ti invoca affinché Tu renda durature le grazie che hai profuso e i benefici di cui lo hai colmato.",
+          "en.karamati": "He calls upon You to make lasting the bounties You have lavished and the favours You have bestowed upon him.",
+          "fr.karamati": "Il T'invoque afin que Tu perpétues les grâces que Tu as répandues et les bienfaits dont Tu l'as comblé."
+        }
+      },
+      {
+        "number": 49,
+        "verseFrom": 97,
+        "verseTo": 98,
+        "text": "لَا تَهْتِكَ السِّتْرَ الَّتِي سَتَرْتَا ۞ عُيُوبَهُ بِهِ فَيَحْوِي الْمَقْتَا",
+        "translations": {
+          "it.karamati": "Non squarciare il velo con cui hai coperto i suoi difetti, sì che egli non incorra nell'esecrazione.",
+          "en.karamati": "Do not tear away the veil with which You have covered his faults, lest he incur abhorrence.",
+          "fr.karamati": "Ne déchire pas le voile dont Tu as couvert ses défauts, de peur qu'il n'encoure l'exécration."
+        }
+      },
+      {
+        "number": 50,
+        "verseFrom": 99,
+        "verseTo": 100,
+        "text": "وَاسْتُرْ عُيُوبَهُ غَدًا رَّبِّ كَمَا ۞ سَتَرْتَهُ فَضْلًا هُنَا وَكَرَّمَا",
+        "translations": {
+          "it.karamati": "E vela i suoi difetti domani (nel Giorno del Giudizio), o mio Signore, così come lo hai velato quaggiù per grazia e generosità.",
+          "en.karamati": "And veil his faults tomorrow (on the Day of Judgement), O my Lord, just as You have veiled him here by grace and generosity.",
+          "fr.karamati": "Et voile ses défauts demain (au Jour du Jugement), ô mon Seigneur, comme Tu l'as voilé ici-bas par grâce et générosité."
+        }
+      },
+      {
+        "number": 51,
+        "verseFrom": 101,
+        "verseTo": 102,
+        "text": "وَاجْعَلْهُ مِن عِبَادِكَ الَّذِينَا ۞ صَلُحَ أَمْرُهُمْ فَشَادُوا الدِّينَا",
+        "translations": {
+          "it.karamati": "E rendilo uno dei Tuoi servi la cui condizione è retta e che hanno edificato la religione.",
+          "en.karamati": "And make him one of Your servants whose affair is upright and who have built up the religion.",
+          "fr.karamati": "Et fais de lui l'un de Tes serviteurs dont la condition est droite et qui ont édifié la religion."
+        }
+      },
+      {
+        "number": 52,
+        "verseFrom": 103,
+        "verseTo": 104,
+        "text": "وَاجْعَلْهُ مِمَّن مِن عَذَابٍ يُومِنُونْ ۞ وَلَا يَخَافُونَ وَلَا هُمْ يَحْزَنُونْ",
+        "translations": {
+          "it.karamati": "E rendilo tra coloro che sono messi al sicuro dal castigo e «non avranno nulla da temere né saranno afflitti» (Corano 10:62).",
+          "en.karamati": "And make him among those who are made safe from punishment, and “no fear shall be upon them, nor shall they grieve” (Quran 10:62).",
+          "fr.karamati": "Et place-le parmi ceux qui sont mis à l'abri du châtiment et qui « n'éprouveront nulle crainte et ne seront point affligés » (Coran 10:62)."
+        }
+      },
+      {
+        "number": 53,
+        "verseFrom": 105,
+        "verseTo": 106,
+        "text": "وَنَجِّهِ ثُمَّ اهْدِهِ وَاهْدِ بِهِ ۞ وَعَافِهِ وَمَن تَعَلَّقَ بِهِ",
+        "translations": {
+          "it.karamati": "E salvalo, poi guidalo e guida per mezzo suo, e dona salute e protezione a lui e a chiunque sia legato a lui,",
+          "en.karamati": "And deliver him, then guide him and guide through him, and grant well-being to him and to whoever is attached to him,",
+          "fr.karamati": "Et sauve-le, puis guide-le et guide par son entremise, et accorde la sauvegarde à lui ainsi qu'à quiconque lui est attaché,"
+        }
+      },
+      {
+        "number": 54,
+        "verseFrom": 107,
+        "verseTo": 108,
+        "text": "وَكُلَّ مُومِنٍ وَكُلَّ مُومِنَهْ ۞ وَكُلَّ مُوقِنٍ وَكُلَّ مُوقِنَهْ",
+        "translations": {
+          "it.karamati": "e a ogni credente, uomo e donna, e a ogni persona salda nella certezza, uomo e donna.",
+          "en.karamati": "and to every believing man and believing woman, and to every man and woman of firm certainty.",
+          "fr.karamati": "ainsi qu'à tout croyant et toute croyante, et à tout homme et toute femme emplis de certitude."
+        }
+      },
+      {
+        "number": 55,
+        "verseFrom": 109,
+        "verseTo": 110,
+        "text": "لَوْ لَمْ تَكُن أَكْرَمَ مِن كُلِّ كَرِيمْ ۞ أَوْ لَمْ تَكُن أَرْحَمَ مِن كُلِّ رَحِيمْ",
+        "translations": {
+          "it.karamati": "Se Tu non fossi più generoso di ogni generoso, o se non fossi più misericordioso di ogni misericordioso,",
+          "en.karamati": "Were You not more generous than every generous one, or were You not more merciful than every merciful one,",
+          "fr.karamati": "Si Tu n'étais pas plus généreux que tout généreux, ou si Tu n'étais pas plus miséricordieux que tout miséricordieux,"
+        }
+      },
+      {
+        "number": 56,
+        "verseFrom": 111,
+        "verseTo": 112,
+        "text": "لَمَّا سَتَرْتَ وَصْفِيَ الْقَبِيحَا ۞ عَنِ الْوَرَي وَعَيْبِيَ الْوَضِيحَا",
+        "translations": {
+          "it.karamati": "non avresti velato alle creature la mia indole turpe e il mio difetto manifesto.",
+          "en.karamati": "You would not have veiled from creation my ugly state and my glaring fault.",
+          "fr.karamati": "Tu n'aurais pas voilé aux créatures ma nature honteuse et mon défaut manifeste."
+        }
+      },
+      {
+        "number": 57,
+        "verseFrom": 113,
+        "verseTo": 114,
+        "text": "لَكِنَّكَ الْكَرِيمُ وَالْحَلِيمُ ۞ وَالسَّاتِرُ الْغَافِرُ وَالرَّحِيمُ",
+        "translations": {
+          "it.karamati": "Ma Tu sei il Generoso (Al-Karīm) e il Clemente (Al-Ḥalīm), Colui che vela (As-Sātir), il Perdonatore (Al-Ghāfir) e il Misericordioso (Ar-Raḥīm).",
+          "en.karamati": "Yet You are the Generous (Al-Karīm) and the Forbearing (Al-Ḥalīm), the Veiler of faults (As-Sātir), the Forgiver (Al-Ghāfir), and the Most Merciful (Ar-Raḥīm).",
+          "fr.karamati": "Mais Tu es le Généreux (Al-Karīm) et le Longanime (Al-Ḥalīm), Celui qui voile (As-Sātir), le Pardonneur (Al-Ghāfir) et le Très-Miséricordieux (Ar-Raḥīm)."
+        }
+      },
+      {
+        "number": 58,
+        "verseFrom": 115,
+        "verseTo": 116,
+        "text": "لَكَ إِلَهِي الْحَمْدُ وَالشُّكْرُ مَعَا ۞ بِلَا نِهَايَةٍ عَلَى مَا وَقَعَا",
+        "translations": {
+          "it.karamati": "A Te, mio Dio, appartengono insieme la lode e la gratitudine, senza fine, per tutto ciò che è accaduto.",
+          "en.karamati": "To You, my God, belong praise and gratitude together, without end, for all that has come to pass.",
+          "fr.karamati": "À Toi, mon Dieu, appartiennent ensemble la louange et la gratitude, sans fin, pour tout ce qui est advenu."
+        }
+      },
+      {
+        "number": 59,
+        "verseFrom": 117,
+        "verseTo": 118,
+        "text": "وَصَلِّيَن يَا رَبَّنَا وَسَلِّمَا ۞ عَلَى الَّذِي قَدْ فَاقَ كُلَّ مَن سَمَا",
+        "translations": {
+          "it.karamati": "E benedici davvero, o nostro Signore, e concedi la pace a colui che ha superato chiunque si sia elevato,",
+          "en.karamati": "And surely bless, O our Lord, and grant peace upon him who has surpassed everyone who rose high,",
+          "fr.karamati": "Et bénis assurément, ô notre Seigneur, et accorde la paix à celui qui a surpassé quiconque s'est élevé,"
+        }
+      },
+      {
+        "number": 60,
+        "verseFrom": 119,
+        "verseTo": 120,
+        "text": "مُحَمَّدٍ الْوَاقِي مِنَ الْمَلَامَهْ ۞ مَن حُبُّهُ زَادِي إِلَى الْقِيَامَهْ",
+        "translations": {
+          "it.karamati": "Muḥammad, colui che preserva dal biasimo, colui il cui amore è la mia provvista fino al Giorno della Resurrezione,",
+          "en.karamati": "Muḥammad, the protector from blame, he whose love is my provision until the Day of Resurrection,",
+          "fr.karamati": "Muḥammad, celui qui préserve du blâme, celui dont l'amour est mon viatique jusqu'au Jour de la Résurrection,"
+        }
+      },
+      {
+        "number": 61,
+        "verseFrom": 121,
+        "verseTo": 122,
+        "text": "وَءَالِهِ وَصَحْبِهِ مَا نِلْنَا ۞ حُسْنَ الْخِتَامِ بِالْأَسَامِي الْحُسْنَى",
+        "translations": {
+          "it.karamati": "e sulla sua Famiglia e sui suoi Compagni, finché conseguiremo una buona conclusione per mezzo dei Nomi più belli (Al-Asmāʾ al-Ḥusnā).",
+          "en.karamati": "and upon his Family and his Companions, so long as we attain a good end through the Most Beautiful Names (Al-Asmāʾ al-Ḥusnā).",
+          "fr.karamati": "ainsi que sur sa Famille et ses Compagnons, tant que nous obtiendrons une bonne fin par les plus beaux Noms (Al-Asmāʾ al-Ḥusnā)."
+        }
+      }
+    ]
+  }
+}

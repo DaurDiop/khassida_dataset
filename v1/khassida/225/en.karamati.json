@@ -1,0 +1,43 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 225,
+    "name": "Muhammad",
+    "transliterationName": "Muhammad",
+    "meter": null,
+    "edition": "en.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "I have praised for years the Generous, the Chosen One, the Ocean (of bounty), and in praising him I have surpassed, in the (poetic) metre, whole peoples."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "My God has favoured me with what I hoped for, for my praise of him who overthrew whoever rejected Islam."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "My aim is everlasting gratitude to Allah through the Prophet: upon him the two greetings of peace of the One for Whom I have driven the pens."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "My ink and my pens have turned to my Lord, (I being) servant of him in whose praise I have surpassed the illustrious."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "What called me to the praise of the Prophet Muḥammad was my departure from (the land of) those who made me suffer for years."
+      }
+    ]
+  }
+}

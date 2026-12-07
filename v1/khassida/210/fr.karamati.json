@@ -1,0 +1,43 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 210,
+    "name": "Kufiitu",
+    "transliterationName": "Kufiitu",
+    "meter": null,
+    "edition": "fr.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "J'ai été préservé de tout mal, ô Allah, par le secret de « Il n'y a de dieu qu'Allah »."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Accorde-moi mon vœu tel que je le désire, par le secret de « Il n'y a de dieu qu'Allah »."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Rends-moi facile le difficile tel que je le désire, par le secret de « Il n'y a de dieu qu'Allah »."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Sur le Prophète, l'Élu, ô Allah, répands la bénédiction avec « Il n'y a de dieu qu'Allah »."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "(Que soit) la bénédiction de Celui qui enrichit (Al-Mughnī), avec la paix d'Allah, par le secret de « Il n'y a de dieu qu'Allah »."
+      }
+    ]
+  }
+}

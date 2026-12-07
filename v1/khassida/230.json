@@ -1,0 +1,902 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 230,
+    "name": "Raa Iya 2",
+    "transliterationName": "Raa Iya 2",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "صَلَّى عَلَيْهِ الَّذِى فِى الْجَهْرِ قَدَّمَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "مُسَلِّمًا طِبْقَ مَا يَهْوَى وَيَخْتَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "وَالْأَالِ مَنْ بِاخْتِصَاصٍ قَدْ حَوَوْاْ شَرَفًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "لِّأَنَّهُمْ لِلْوَرَى سَادَاتٌ أَخْيَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "وَصَحْبِهِ الْغُرِّ مَنْ أَقْرَانَهُمْ سَبَقُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "إِذْ بَعْضُهُمْ هَاجَرُواْ وَالْبَعْضُ أَنْصَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "لَهُمْ لَدَى اللَّهِ تَخْصِيصٌ بِمَا ظَفِرُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "هُمُ النُّجُومُ لِقَوْمٍ فِى الدُّجَى سَارُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "لَهُمْ لَدَى اللَّهِ تَنْوِيلٌ شَفَى عِلَلًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "إِذْ زَايَلَ الْكُلَّ أَدْنَاسٌ وَأَكْدَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "بِالنُّصْحِ لِلْخَلْقِ وَالْإِيمَانِ قَدْ جُبِلُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "طُرًّا وَخَفْضِ الَّذِى أَعْلَتْهُ كُفَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "وَالصَّفْحُ وَالْحِلْمُ دَأْبًا لِّلْجَمِيعِ كَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "كَانُواْ يُدِيمُونَ تَقْوًى حَيْثُمَا دَارُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "لَا سِيَّمَا الْخُلَفَآ الصِّدِّيقُ عُّمَرٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "عُثْمَانُهُمْ وَعَلِىٌّ نِّعْمَ الْأَبْرَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "عَلَيْهِمُ الدَّهْرَ رِضْوَانُ الْإِلَاهِ كَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "قَدِ اسْتَنَارُواْ بِنُورٍ مِّنْهُ الْأَنْوَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "سَأَلْتُ رَبِّى بِالْمُخْتَارِ ثُمَّ بِهِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "أَنْ يَّذْهَبَ الْيَوْمَ عَنِّى الذَّنْبُ وَالْعَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "أَنْ لَّايَرُومَ انْخِفَاضِى الدَّهْرَ أَشْرَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "أَنْ لَّايُقَارِبَنِى بِالسُّوءِ غَرَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "أَنْ لَّاتَرُومَ جَنَابِى فِى غَدٍ نَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "أَنْ لَّايُوَاجِهَنِى بِالْمَكْرِ مَكَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "أَنْ لَّايُخَادِعَنِى بِالْغَدْرِ غَدَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "أَنْ تَنْتَفِى عَنْ فُؤَادِى الْيَوْمَ أَغْيَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "سَأَلْتُ رَبِّى صَلَاةً مِّنْهُ دَآئِمَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "عَنِّى لَهُ مَعَ قَوْمٍ أَلَهُ صَارُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "سَأَلْتُ رَبِّى صَلَاةً مِّنْهُ دَآئِمَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "عَنِّى لَهُ مَعَ مَنْ فِى حُبِّهِۦ حَارُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "سَأَلْتُ رَبِّى صَلَاةً قَدْ تُّطَهِّرُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "مِنْهُ إِلَيْهِ لَهَا نُورٌ وَأَسْرَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "سَأَلْتُ رَبِّى صَلَاةً قَدْ تُّقَرِّبُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "إِلَيْهِ دُنْيَا وَأُخْرَى مِثْلَ مَنْ خَارُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "أَمَّآ أَبُوبَكْرٍ الصِّدِّيقُ سَيِّدُنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "فَلِلْجَمِيعِ بِأَنْ قَدْ فَاقَ إِقْرَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "وَبَانَ إِذْرَافَقَ الْمُخْتَارَ وَحْدَهُمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "فِى الضَّيْقِ نَحْوَ مَحَلٍّ فِيهِ الْأَنْصَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "إِذْ أَخْرَجُوهُ بِتَكْذِيبٍ وَبَاعَدَهُمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "مُهَاجِرًا لِّمَكَانٍ أَرْضُهُ الدَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "بَاتُواْ بِمَكْرٍ عَظِيمٍ حَوْلَ مَرْقَدِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "وَالْكُلُّ مِنْهُمْ بِسُوءٍ فِيهِ أَمَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "وَقَابَلُوهُ بِسُوءٍ حَاسِدِينَ لَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "فِى لَيْلَةٍ سَارَفِيهَا وَهْوَ صَبَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "وَوَجَّهُواْ نَحْوَهُ مَنْ وَّاجَرُوهُ عَلَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "إِتْيَانِهِۦ فَوْقَ طِرْفٍ وَهْوَ كَرَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "سَاقُواْ سُرَاقَةً سِرًّا كَىْ يَّجِىءَ بِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "وَأَنْ يَّكُونَ لَهُ أَجْرٌ وَمِقْدَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "وَأَمَّهُ بِجَوَادٍ كَىْ يَّفُوزَ بِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "يُعْطَى مِنَ الْأَجْرِ ثُمَّ الطِّرْفُ قَرَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "وَعَاهَدَ الْبَرَّ مَرَّاتٍ لِّيُنْقِذَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "حَتَّى يَتُوبَ لِمَنْ لِّلذَّنْبِ غَفَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "وَحِينَ أَبْصَرَهُ الصِّدِّقُ ذَا سَرَعٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "وَتَحْتَهُ شَيْظَمٌ بِالشَّأْوِ فَرَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "وَلَيْسَ عِنْدَهُمَا غَيْرُ الْحَفِيظِ لَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "قَالَ الْمُكَرَّمُ لَا تَحْزَنْ لِّمَنْ جَارُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "فَصَارَ يُدْعَى بِشَانِى اثْنَيْنِ حِينَ هُمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "أَخْفَاهُمَا النَّسْجُ وَالْوَرْقَآءُ وَالْغَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 65,
+        "text": "وَفِى فَضَآئِلِهِۦ ءَاىٌ مُّفَصَّلَةٌ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 66,
+        "text": "قَدُ انْزِلَتْ وَأَحَادِيثٌ وَأَخْبَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 67,
+        "text": "وَاسَى النَّبِىَّ بِأَمْوَالٍ وَأَنْكَحَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 68,
+        "text": "بِنْتًا وَلَمْ يَعْرُهُ شَكٌّ وَإِنْكَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 69,
+        "text": "لَمْ يَشْرَبِ الْخَمْرَ لَمْ يَسْجُدْ إِلَى صَنَمٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 70,
+        "text": "وَالْوَالِدَانِ مَعَ الْأَوْلَادِ أَبْرَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 71,
+        "text": "أَمَّآ أَبُو حَفْصٍ الْفَارُوقُ سَيِّيدُنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 72,
+        "text": "فَفِى مَزَايَاهُ لَا يَرْتَابُ دَيَّارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 73,
+        "text": "وَهْوَ الْمُتِمُّ ذَوِ الْإِسْلَامِ يَوْمَ هَدَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 74,
+        "text": "مِيمًا بِهِۦ كَانَ لِلْإِسْلَامِ إِظْهَارُ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "صَلَّى عَلَيْهِ الَّذِى فِى الْجَهْرِ قَدَّمَهُ ۞ مُسَلِّمًا طِبْقَ مَا يَهْوَى وَيَخْتَارُ",
+        "translations": {
+          "it.karamati": "Lo benedica Colui che, in pubblico, lo ha posto innanzi, salutandolo con pace, in conformità a ciò che egli ama e sceglie;",
+          "en.karamati": "May He bless him Who, in public, set him foremost, greeting him with peace, in accordance with what he loves and chooses;",
+          "fr.karamati": "Que le bénisse Celui qui, en public, l'a placé en avant, le saluant de paix, conformément à ce qu'il aime et choisit ;"
+        },
+        "appNumber": 39
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "وَالْأَالِ مَنْ بِاخْتِصَاصٍ قَدْ حَوَوْاْ شَرَفًا ۞ لِّأَنَّهُمْ لِلْوَرَى سَادَاتٌ أَخْيَارُ",
+        "translations": {
+          "it.karamati": "e la Famiglia, coloro che per privilegio hanno ottenuto nobiltà, poiché essi sono, per le creature, signori eletti;",
+          "en.karamati": "and the Family, those who by special favour have attained nobility, for they are, for creatures, chosen masters;",
+          "fr.karamati": "et la Famille, ceux qui par privilège ont obtenu la noblesse, car ils sont, pour les créatures, des maîtres élus ;"
+        },
+        "appNumber": 40
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "وَصَحْبِهِ الْغُرِّ مَنْ أَقْرَانَهُمْ سَبَقُواْ ۞ إِذْ بَعْضُهُمْ هَاجَرُواْ وَالْبَعْضُ أَنْصَارُ",
+        "translations": {
+          "it.karamati": "e i suoi Compagni luminosi, che hanno preceduto i loro pari, poiché alcuni di loro emigrarono e gli altri sono gli Ausiliari (Anṣār).",
+          "en.karamati": "and his radiant Companions, who outstripped their peers, for some of them emigrated and the others are the Helpers (Anṣār).",
+          "fr.karamati": "et ses Compagnons lumineux, qui ont devancé leurs pairs, car certains d'entre eux émigrèrent et les autres sont les Auxiliaires (Anṣār)."
+        },
+        "appNumber": 41
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "لَهُمْ لَدَى اللَّهِ تَخْصِيصٌ بِمَا ظَفِرُواْ ۞ هُمُ النُّجُومُ لِقَوْمٍ فِى الدُّجَى سَارُواْ",
+        "translations": {
+          "it.karamati": "Essi hanno presso Allah un privilegio per ciò che hanno conseguito: sono le stelle per gente che viaggia nelle tenebre.",
+          "en.karamati": "They have with Allah a special distinction for what they attained: they are the stars for people who journey in the darkness.",
+          "fr.karamati": "Ils ont auprès d'Allah un privilège pour ce qu'ils ont acquis : ils sont les étoiles pour des gens qui cheminent dans les ténèbres."
+        },
+        "appNumber": 42
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "لَهُمْ لَدَى اللَّهِ تَنْوِيلٌ شَفَى عِلَلًا ۞ إِذْ زَايَلَ الْكُلَّ أَدْنَاسٌ وَأَكْدَارُ",
+        "translations": {
+          "it.karamati": "Essi hanno presso Allah un dono che ha guarito i mali, poiché ha lasciato tutti loro ogni sozzura e torbido.",
+          "en.karamati": "They have with Allah a gift that has healed ailments, for every defilement and turbidity has left them all.",
+          "fr.karamati": "Ils ont auprès d'Allah un don qui a guéri les maux, car toute souillure et tout trouble les ont tous quittés."
+        },
+        "appNumber": 43
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "بِالنُّصْحِ لِلْخَلْقِ وَالْإِيمَانِ قَدْ جُبِلُواْ ۞ طُرًّا وَخَفْضِ الَّذِى أَعْلَتْهُ كُفَّارُ",
+        "translations": {
+          "it.karamati": "Al buon consiglio per le creature e alla fede sono stati plasmati tutti quanti, e ad abbassare ciò che i miscredenti avevano innalzato.",
+          "en.karamati": "For sincere counsel to creatures and for faith they were all fashioned, every one, and for lowering what the unbelievers had raised.",
+          "fr.karamati": "Au bon conseil envers les créatures et à la foi ils ont été façonnés, tous sans exception, et à abaisser ce que les mécréants avaient élevé."
+        },
+        "appNumber": 44
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "وَالصَّفْحُ وَالْحِلْمُ دَأْبًا لِّلْجَمِيعِ كَمَا ۞ كَانُواْ يُدِيمُونَ تَقْوًى حَيْثُمَا دَارُواْ",
+        "translations": {
+          "it.karamati": "Il perdono e la clemenza erano costantemente (propri) di tutti, così come erano soliti perseverare nel timor di Dio ovunque si volgessero.",
+          "en.karamati": "Pardon and forbearance were constantly (the trait) of all, just as they persevered in God-fearing wherever they turned.",
+          "fr.karamati": "Le pardon et la clémence étaient constamment (le propre) de tous, de même qu'ils persévéraient dans la crainte de Dieu partout où ils se tournaient."
+        },
+        "appNumber": 45
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "لَا سِيَّمَا الْخُلَفَآ الصِّدِّيقُ عُّمَرٍ ۞ عُثْمَانُهُمْ وَعَلِىٌّ نِّعْمَ الْأَبْرَارُ",
+        "translations": {
+          "it.karamati": "Soprattutto i Califfi: il Veridico (Abū Bakr), ʿUmar, ʿUthmān fra loro e ʿAlī: che eccellenti uomini pii!",
+          "en.karamati": "Above all the Caliphs: the Truthful (Abū Bakr), ʿUmar, ʿUthmān among them and ʿAlī: how excellent are the pious!",
+          "fr.karamati": "Surtout les Califes : le Véridique (Abū Bakr), ʿUmar, ʿUthmān parmi eux et ʿAlī : quels excellents hommes pieux !"
+        },
+        "appNumber": 46
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "عَلَيْهِمُ الدَّهْرَ رِضْوَانُ الْإِلَاهِ كَمَا ۞ قَدِ اسْتَنَارُواْ بِنُورٍ مِّنْهُ الْأَنْوَارُ",
+        "translations": {
+          "it.karamati": "Su di loro, per sempre, il compiacimento di Dio, poiché sono stati illuminati da una luce da cui (provengono) le luci.",
+          "en.karamati": "Upon them, forever, the good pleasure of God, for they have been illumined by a light from which (come) the lights.",
+          "fr.karamati": "Sur eux, à jamais, l'agrément de Dieu, car ils ont été illuminés par une lumière d'où (proviennent) les lumières."
+        },
+        "appNumber": 47
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "سَأَلْتُ رَبِّى بِالْمُخْتَارِ ثُمَّ بِهِمْ ۞ أَنْ يَّذْهَبَ الْيَوْمَ عَنِّى الذَّنْبُ وَالْعَارُ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore, per il Prescelto e poi per loro, che oggi si allontanino da me il peccato e l'onta.",
+          "en.karamati": "I have asked my Lord, by the Chosen One and then by them, that sin and disgrace depart from me today.",
+          "fr.karamati": "J'ai demandé à mon Seigneur, par l'Élu puis par eux, que s'éloignent de moi aujourd'hui le péché et la honte."
+        },
+        "appNumber": 48
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ ۞ أَنْ لَّايَرُومَ انْخِفَاضِى الدَّهْرَ أَشْرَارُ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore, per il Prescelto e poi per loro, che mai i malvagi cerchino il mio abbassamento.",
+          "en.karamati": "I have asked my Lord, by the Chosen One and then by them, that the wicked never seek my abasement.",
+          "fr.karamati": "J'ai demandé à mon Seigneur, par l'Élu puis par eux, que jamais les méchants ne cherchent mon abaissement."
+        },
+        "appNumber": 49
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ ۞ أَنْ لَّايُقَارِبَنِى بِالسُّوءِ غَرَّارُ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore, per il Prescelto e poi per loro, che nessun ingannatore mi si avvicini con il male.",
+          "en.karamati": "I have asked my Lord, by the Chosen One and then by them, that no deceiver approach me with evil.",
+          "fr.karamati": "J'ai demandé à mon Seigneur, par l'Élu puis par eux, qu'aucun trompeur ne m'approche avec le mal."
+        },
+        "appNumber": 50
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ ۞ أَنْ لَّاتَرُومَ جَنَابِى فِى غَدٍ نَّارُ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore, per il Prescelto e poi per loro, che domani il Fuoco non cerchi la mia persona.",
+          "en.karamati": "I have asked my Lord, by the Chosen One and then by them, that tomorrow the Fire not seek my person.",
+          "fr.karamati": "J'ai demandé à mon Seigneur, par l'Élu puis par eux, que demain le Feu ne cherche pas ma personne."
+        },
+        "appNumber": 51
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ ۞ أَنْ لَّايُوَاجِهَنِى بِالْمَكْرِ مَكَّارُ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore, per il Prescelto e poi per loro, che nessun tramatore mi affronti con le sue trame.",
+          "en.karamati": "I have asked my Lord, by the Chosen One and then by them, that no schemer confront me with scheming.",
+          "fr.karamati": "J'ai demandé à mon Seigneur, par l'Élu puis par eux, qu'aucun intrigant ne m'affronte avec ses intrigues."
+        },
+        "appNumber": 52
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ ۞ أَنْ لَّايُخَادِعَنِى بِالْغَدْرِ غَدَّارُ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore, per il Prescelto e poi per loro, che nessun traditore mi inganni con il tradimento.",
+          "en.karamati": "I have asked my Lord, by the Chosen One and then by them, that no traitor beguile me with treachery.",
+          "fr.karamati": "J'ai demandé à mon Seigneur, par l'Élu puis par eux, qu'aucun traître ne me trompe par la trahison."
+        },
+        "appNumber": 53
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "سَأَلْتُ رَبِّىَ بِالْمُخْتَارِ ثُمَّ بِهِمْ ۞ أَنْ تَنْتَفِى عَنْ فُؤَادِى الْيَوْمَ أَغْيَارُ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore, per il Prescelto e poi per loro, che oggi siano tolte dal mio cuore le alterità (ciò che è altro da Lui).",
+          "en.karamati": "I have asked my Lord, by the Chosen One and then by them, that the othernesses (all that is other than Him) be removed from my heart today.",
+          "fr.karamati": "J'ai demandé à mon Seigneur, par l'Élu puis par eux, que soient ôtées aujourd'hui de mon cœur les altérités (ce qui est autre que Lui)."
+        },
+        "appNumber": 54
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "سَأَلْتُ رَبِّى صَلَاةً مِّنْهُ دَآئِمَةً ۞ عَنِّى لَهُ مَعَ قَوْمٍ أَلَهُ صَارُواْ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore una benedizione perenne da parte Sua, (offerta) da me per lui, insieme a gente che è divenuta sua Famiglia.",
+          "en.karamati": "I have asked my Lord for a perpetual blessing from Him, (offered) on my behalf for him, together with people who became his Family.",
+          "fr.karamati": "J'ai demandé à mon Seigneur une bénédiction perpétuelle de Sa part, (offerte) de ma part pour lui, avec des gens qui sont devenus sa Famille."
+        },
+        "appNumber": 55
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "سَأَلْتُ رَبِّى صَلَاةً مِّنْهُ دَآئِمَةً ۞ عَنِّى لَهُ مَعَ مَنْ فِى حُبِّهِۦ حَارُواْ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore una benedizione perenne da parte Sua, (offerta) da me per lui, insieme a coloro che nel suo amore sono rimasti smarriti.",
+          "en.karamati": "I have asked my Lord for a perpetual blessing from Him, (offered) on my behalf for him, together with those who in his love have become bewildered.",
+          "fr.karamati": "J'ai demandé à mon Seigneur une bénédiction perpétuelle de Sa part, (offerte) de ma part pour lui, avec ceux qui, dans son amour, sont restés éperdus."
+        },
+        "appNumber": 56
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "سَأَلْتُ رَبِّى صَلَاةً قَدْ تُّطَهِّرُنِى ۞ مِنْهُ إِلَيْهِ لَهَا نُورٌ وَأَسْرَارُ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore una benedizione che mi purifichi, da Lui verso di lui (il Profeta), che abbia luce e segreti.",
+          "en.karamati": "I have asked my Lord for a blessing that purifies me, from Him to him (the Prophet), which has light and secrets.",
+          "fr.karamati": "J'ai demandé à mon Seigneur une bénédiction qui me purifie, de Lui vers lui (le Prophète), qui ait lumière et secrets."
+        },
+        "appNumber": 57
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "سَأَلْتُ رَبِّى صَلَاةً قَدْ تُّقَرِّبُنِى ۞ إِلَيْهِ دُنْيَا وَأُخْرَى مِثْلَ مَنْ خَارُواْ",
+        "translations": {
+          "it.karamati": "Ho chiesto al mio Signore una benedizione che mi avvicini a lui in questo mondo e nell'Altro, come coloro che sono stati eletti.",
+          "en.karamati": "I have asked my Lord for a blessing that brings me near to him in this world and the Next, like those who were chosen.",
+          "fr.karamati": "J'ai demandé à mon Seigneur une bénédiction qui me rapproche de lui ici-bas et dans l'Autre (monde), comme ceux qui ont été élus."
+        },
+        "appNumber": 58
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "أَمَّآ أَبُوبَكْرٍ الصِّدِّيقُ سَيِّدُنَا ۞ فَلِلْجَمِيعِ بِأَنْ قَدْ فَاقَ إِقْرَارُ",
+        "translations": {
+          "it.karamati": "Quanto ad Abū Bakr, il Veridico, nostro signore, vi è da parte di tutti il riconoscimento che egli ha superato (ogni altro).",
+          "en.karamati": "As for Abū Bakr, the Truthful, our master, there is from all the acknowledgement that he surpassed (every other).",
+          "fr.karamati": "Quant à Abū Bakr, le Véridique, notre maître, il y a de la part de tous la reconnaissance qu'il a surpassé (tout autre)."
+        },
+        "appNumber": 59
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "وَبَانَ إِذْرَافَقَ الْمُخْتَارَ وَحْدَهُمَا ۞ فِى الضَّيْقِ نَحْوَ مَحَلٍّ فِيهِ الْأَنْصَارُ",
+        "translations": {
+          "it.karamati": "Ciò si è reso manifesto quando accompagnò il Prescelto, loro due soli, nell'angustia, verso il luogo in cui (erano) gli Ausiliari (Medina),",
+          "en.karamati": "This became manifest when he accompanied the Chosen One, the two of them alone, in hardship, towards the place where the Helpers (were) (Medina),",
+          "fr.karamati": "Cela est devenu manifeste lorsqu'il accompagna l'Élu, eux deux seuls, dans l'adversité, vers le lieu où (étaient) les Auxiliaires (Médine),"
+        },
+        "appNumber": 60
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "إِذْ أَخْرَجُوهُ بِتَكْذِيبٍ وَبَاعَدَهُمْ ۞ مُهَاجِرًا لِّمَكَانٍ أَرْضُهُ الدَّارُ",
+        "translations": {
+          "it.karamati": "quando lo cacciarono smentendolo, ed egli si allontanò da loro, emigrando verso un luogo la cui terra è la Dimora (Medina).",
+          "en.karamati": "when they drove him out, belying him, and he went far from them, emigrating to a place whose land is the Abode (Medina).",
+          "fr.karamati": "lorsqu'ils le chassèrent en le démentant, et qu'il s'éloigna d'eux, émigrant vers un lieu dont la terre est la Demeure (Médine)."
+        },
+        "appNumber": 61
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "بَاتُواْ بِمَكْرٍ عَظِيمٍ حَوْلَ مَرْقَدِهِۦ ۞ وَالْكُلُّ مِنْهُمْ بِسُوءٍ فِيهِ أَمَّارُ",
+        "translations": {
+          "it.karamati": "Passarono la notte, con una grande trama, intorno al suo giaciglio, e ciascuno di loro incitava al male contro di lui;",
+          "en.karamati": "They spent the night, with a great scheme, around his bed, and each of them was urging evil against him;",
+          "fr.karamati": "Ils passèrent la nuit, avec une grande intrigue, autour de sa couche, et chacun d'eux incitait au mal contre lui ;"
+        },
+        "appNumber": 62
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "وَقَابَلُوهُ بِسُوءٍ حَاسِدِينَ لَهُ ۞ فِى لَيْلَةٍ سَارَفِيهَا وَهْوَ صَبَّارُ",
+        "translations": {
+          "it.karamati": "e lo affrontarono con il male, invidiosi di lui, in una notte in cui egli partì; ed egli è assai paziente.",
+          "en.karamati": "and they confronted him with evil, envious of him, on a night in which he set out; and he is most patient.",
+          "fr.karamati": "et ils l'affrontèrent avec le mal, envieux de lui, en une nuit où il partit ; et il est très patient."
+        },
+        "appNumber": 63
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "وَوَجَّهُواْ نَحْوَهُ مَنْ وَّاجَرُوهُ عَلَى ۞ إِتْيَانِهِۦ فَوْقَ طِرْفٍ وَهْوَ كَرَّارُ",
+        "translations": {
+          "it.karamati": "E mandarono verso di lui colui che avevano assoldato per raggiungerlo su un destriero di razza, ed egli era impetuoso nell'assalto.",
+          "en.karamati": "And they sent towards him one whom they had hired to reach him upon a thoroughbred steed, and he was fierce in the charge.",
+          "fr.karamati": "Et ils envoyèrent vers lui celui qu'ils avaient soudoyé pour l'atteindre sur un coursier de race, et il était fougueux à l'assaut."
+        },
+        "appNumber": 64
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "سَاقُواْ سُرَاقَةً سِرًّا كَىْ يَّجِىءَ بِهِۦ ۞ وَأَنْ يَّكُونَ لَهُ أَجْرٌ وَمِقْدَارُ",
+        "translations": {
+          "it.karamati": "Spinsero Surāqa (ibn Mālik), in segreto, affinché lo riportasse, e perché avesse per sé una ricompensa e un rango.",
+          "en.karamati": "They urged Surāqa (ibn Mālik), in secret, to bring him back, and that he might have for himself a reward and a rank.",
+          "fr.karamati": "Ils poussèrent Surāqa (ibn Mālik), en secret, pour qu'il le ramène, et qu'il ait pour lui une récompense et un rang."
+        },
+        "appNumber": 65
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "وَأَمَّهُ بِجَوَادٍ كَىْ يَّفُوزَ بِمَا ۞ يُعْطَى مِنَ الْأَجْرِ ثُمَّ الطِّرْفُ قَرَّارُ",
+        "translations": {
+          "it.karamati": "Lo inseguì su un cavallo veloce per conseguire ciò che sarebbe stato dato in ricompensa; ma poi il destriero si piantò (nel suolo).",
+          "en.karamati": "He pursued him on a swift horse to win what would be given as reward; but then the steed stuck fast (in the ground).",
+          "fr.karamati": "Il le poursuivit sur un cheval rapide pour obtenir ce qui serait donné en récompense ; mais ensuite le coursier s'enfonça (dans le sol)."
+        },
+        "appNumber": 66
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "وَعَاهَدَ الْبَرَّ مَرَّاتٍ لِّيُنْقِذَهُ ۞ حَتَّى يَتُوبَ لِمَنْ لِّلذَّنْبِ غَفَّارُ",
+        "translations": {
+          "it.karamati": "Fece patto col Pio (il Profeta) più volte affinché lo salvasse, finché si pentì verso Colui che dei peccati è il Perdonatore (Al-Ghaffār).",
+          "en.karamati": "He made a pact with the Righteous One (the Prophet) several times that he might save him, until he repented to the One Who of sins is the Forgiver (Al-Ghaffār).",
+          "fr.karamati": "Il fit pacte avec le Pieux (le Prophète) plusieurs fois pour qu'il le sauve, jusqu'à ce qu'il se repente envers Celui qui, des péchés, est le Pardonneur (Al-Ghaffār)."
+        },
+        "appNumber": 67
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "وَحِينَ أَبْصَرَهُ الصِّدِّقُ ذَا سَرَعٍ ۞ وَتَحْتَهُ شَيْظَمٌ بِالشَّأْوِ فَرَّارُ",
+        "translations": {
+          "it.karamati": "Quando il Veridico (Abū Bakr) lo vide sopraggiungere veloce, sotto di lui un destriero slanciato, rapido nella corsa,",
+          "en.karamati": "When the Truthful (Abū Bakr) saw him coming swiftly, beneath him a tall steed, fleet in the race,",
+          "fr.karamati": "Lorsque le Véridique (Abū Bakr) le vit arriver rapidement, sous lui un coursier élancé, prompt à la course,"
+        },
+        "appNumber": 68
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "وَلَيْسَ عِنْدَهُمَا غَيْرُ الْحَفِيظِ لَهُ ۞ قَالَ الْمُكَرَّمُ لَا تَحْزَنْ لِّمَنْ جَارُواْ",
+        "translations": {
+          "it.karamati": "e presso loro due non v'era altri che il Custode (Al-Ḥafīẓ) di lui, disse l'Onorato (Muḥammad): «Non rattristarti» (Corano 9:40), a causa di coloro che hanno oppresso.",
+          "en.karamati": "and with the two of them there was none but his Guardian (Al-Ḥafīẓ), the Honoured One (Muḥammad) said: \"Do not grieve\" (Qurʾān 9:40), because of those who have oppressed.",
+          "fr.karamati": "et auprès d'eux deux il n'y avait d'autre que le Gardien (Al-Ḥafīẓ) de lui, l'Honoré (Muḥammad) dit : « Ne t'attriste pas » (Coran 9:40), à cause de ceux qui ont opprimé."
+        },
+        "appNumber": 69
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "فَصَارَ يُدْعَى بِشَانِى اثْنَيْنِ حِينَ هُمَا ۞ أَخْفَاهُمَا النَّسْجُ وَالْوَرْقَآءُ وَالْغَارُ",
+        "translations": {
+          "it.karamati": "E così fu chiamato «il secondo dei due» (Corano 9:40), quando loro due furono nascosti dalla tela (del ragno), dalla colomba e dalla grotta.",
+          "en.karamati": "And thus he came to be called \"the second of the two\" (Qurʾān 9:40), when the two of them were hidden by the web (of the spider), the dove and the cave.",
+          "fr.karamati": "Et ainsi il fut appelé « le second des deux » (Coran 9:40), lorsqu'eux deux furent cachés par la toile (de l'araignée), la colombe et la grotte."
+        },
+        "appNumber": 70
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "وَفِى فَضَآئِلِهِۦ ءَاىٌ مُّفَصَّلَةٌ ۞ قَدُ انْزِلَتْ وَأَحَادِيثٌ وَأَخْبَارُ",
+        "translations": {
+          "it.karamati": "E sui suoi meriti vi sono versetti (coranici) esplicati, che sono stati rivelati, e ḥadīth e racconti.",
+          "en.karamati": "And concerning his merits there are detailed (Qurʾānic) verses that were revealed, and ḥadīth and reports.",
+          "fr.karamati": "Et sur ses mérites il y a des versets (coraniques) explicités, qui ont été révélés, et des ḥadīth et des récits."
+        },
+        "appNumber": 71
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "وَاسَى النَّبِىَّ بِأَمْوَالٍ وَأَنْكَحَهُ ۞ بِنْتًا وَلَمْ يَعْرُهُ شَكٌّ وَإِنْكَارُ",
+        "translations": {
+          "it.karamati": "Sostenne il Profeta con i (suoi) beni e gli diede in sposa una figlia (ʿĀʾisha), e non lo colse mai dubbio né rinnegamento.",
+          "en.karamati": "He supported the Prophet with (his) wealth and gave him a daughter (ʿĀʾisha) in marriage, and neither doubt nor denial ever touched him.",
+          "fr.karamati": "Il soutint le Prophète de ses biens et lui donna en mariage une fille (ʿĀʾisha), et ne fut jamais atteint par le doute ni le reniement."
+        },
+        "appNumber": 72
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "لَمْ يَشْرَبِ الْخَمْرَ لَمْ يَسْجُدْ إِلَى صَنَمٍ ۞ وَالْوَالِدَانِ مَعَ الْأَوْلَادِ أَبْرَارُ",
+        "translations": {
+          "it.karamati": "Non bevve vino, non si prosternò davanti a un idolo; e i genitori, con i figli, (sono) pii.",
+          "en.karamati": "He never drank wine, never prostrated to an idol; and the parents, with the children, (are) righteous.",
+          "fr.karamati": "Il ne but pas de vin, ne se prosterna pas devant une idole ; et les parents, avec les enfants, (sont) pieux."
+        },
+        "appNumber": 73
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "أَمَّآ أَبُو حَفْصٍ الْفَارُوقُ سَيِّيدُنَا ۞ فَفِى مَزَايَاهُ لَا يَرْتَابُ دَيَّارُ",
+        "translations": {
+          "it.karamati": "Quanto ad Abū Ḥafṣ, il Discriminante (ʿUmar al-Fārūq), nostro signore, sui suoi pregi nessuno dubita.",
+          "en.karamati": "As for Abū Ḥafṣ, the Discerner (ʿUmar al-Fārūq), our master, concerning his merits no one doubts.",
+          "fr.karamati": "Quant à Abū Ḥafṣ, le Discriminateur (ʿUmar al-Fārūq), notre maître, sur ses vertus nul ne doute."
+        },
+        "appNumber": 74
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "وَهْوَ الْمُتِمُّ ذَوِ الْإِسْلَامِ يَوْمَ هَدَى ۞ مِيمًا بِهِۦ كَانَ لِلْإِسْلَامِ إِظْهَارُ",
+        "translations": {
+          "it.karamati": "Egli è colui che completò (il numero di) coloro che avevano abbracciato l'Islam, il giorno in cui fu guidato, (portandoli a) Mīm (quaranta): per mezzo di lui vi fu la manifestazione dell'Islam.",
+          "en.karamati": "He is the one who completed (the number of) those who had embraced Islam, on the day he was guided, (bringing them to) Mīm (forty): through him came the manifestation of Islam.",
+          "fr.karamati": "C'est lui qui compléta (le nombre de) ceux qui avaient embrassé l'Islam, le jour où il fut guidé, (les portant à) Mīm (quarante) : par lui eut lieu la manifestation de l'Islam."
+        },
+        "appNumber": 75
+      }
+    ]
+  }
+}

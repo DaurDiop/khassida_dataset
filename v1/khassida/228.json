@@ -1,0 +1,734 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 228,
+    "name": "Qul Huwa Laahu 1",
+    "transliterationName": "Qul Huwa Laahu 1",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "قَوْلِىَ لَآ إِلَاهَ إِلَّا اللَّهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "مُحَمَّدٌ أَرْسَلَهُ الْإِلَاهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "لِلَّهِ تُبْتُ مِنْ جَمِيعِ ذَنْبِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "وَمِنْهُ أَطْلُبُ صَفَآءَ قَلْبِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "هُوَ الَّذِى نَفْسِى وَدِيعَةٌ لَّهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "فِى أَبَدٍ مَّعَ الَّذِى فَضَّلَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "وَجَّهْةُ وَجْهِىَ لَهُ وَنِيَّتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "إِرْضَاءَهُ وَهْوَ أَجَلُّ مُنْيَتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "أَسْأَلُهُ جَلَّ بِجَاهِ الْمَاحِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "كَوْنِىَ ذَا رِضًى وَذَا فَلَاحِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "لَهُ أُمُورِى ظَاهِرًا وَبَاطِنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "حَيْثُ أَكُونُ رَاحِلًا أَوْقَاطِنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "لَهُ تَقَلُّبِىَ فِى الْمُبَاحِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "بِالشُّكْرِ وَالذِّكْرِ وَبِالرَّبَاحِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "هُوَ الَّذِى يَعْصِمُنِى مِنَ الْحَرَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "وَكُلِّ مَا جَانَسَهُ وَمِنْ حِمَامْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "أَيْقَنْتُ بِالظَّفَرِ بِالْإِجَابَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "ثُمَّ لَهُ أَتُوبُ بِالْإِنَابَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "حَتَّى لَهُ أَتُوبُ مِنْ مَّتَابِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "وَمِنْ خَوَاطِرِى وَمِنْ صَوَابِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "دَعَوْتُهُ وَهْوَ جَلَّ أَكْرَمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "مِنْ أَنْ يَّرُدَّ سَآئِلًا يَعْتَصِمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "الْعِلْمَ وَالْعَمَلَ وَالتَّأَدُبَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "وَالْفَوْزَ بِالْحُسْنَى بِجَاهِ الْمُجْتَبَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "لَهُ صَلَاتُهُ مَعَ سَلامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "عَنِّىَ مِنْهُ دُونَ لِانْصِرَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "لَهُ صَلَاةً مِّنْهُ تَجْلُبُ لِيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "جُمْلَةَ مَآ أَطْلُبُهُ مِنْ رَّبِّيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "هَبْ لِىَ يَاوَهَّابُ مَآ أَخْتَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "دَأْبًا بِمَنْ سُمَاتُهُ الْمُخْتَارُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "قَوْلِىَ لَآ إِلَاهَ إِلَّا اللَّهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "مُحَمَّدٌ أَرْسَلَهُ الْإِلَاهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "لَهُ صَلَاةٌ بِسَلَامٍ مِّنْهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "تَرْزُقُنِى أَخْذًا وَفَهْمًا عَنْهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "هُدَى الْإِلَاهِ حَاجَتِى وَسَنَدِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "سَيِّدُنَا مُحَمَّدٌ فِى أَبَدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "وَثِقْتُ بِاللَّهِ مَعَ الْمُخْتَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "مُحَمَّدٌ وَسِيلَتِى لِلْبَارِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "الْحَمْدُ لِلَّهِ عَلَى اعْتِصَامِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "بِهِ مُصَلِيًا عَلَى الْحِمَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "لِلَّهِ ذِى الْجَلَالِ وَالْحِكْرَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "فَوَّضْتُ أَمْرِىَ بِذَا النِّظَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "لَهُ الْبَرَايَا يَغْفِرُ الْخَطَايَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "مِنْهُ الْهَدَايَا لِذَوِى الْمَزَايَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "هُوَ الَّذِى يَزَحْزِحُ الرَّزَايَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "عَنِّىَ فِى الدَّارَيْنِ وَالْبَلَايَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "أَعْطَيْتُهُ جَلَّ وَعَزَّ ظَاهِرِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "وَبَاطِنِى وَتُبْتُ مِنْ خَوَاطِرِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "حَتَّى إِلَيْهِ تُبْتُ مِمَّا فِى الصِّغَرْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "جَنَيْتُهُ لَاسِيَّمَا مَا فِى الْكِبَرْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "دَعَوْتُهُ وَالْقَلْبُ مِنِّى أَيْقَنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "بِأَنْ يُّجِيبَ دَعَوَاتِى زَمَنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "أَصَحَّنِى يَوْمَ الثُّلَاثَآءِ الْأَحَدْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "مُغْتَرِبًا بِقُلْ هُوَ اللَّهُ أَحَدْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "لَهُ السَّمَاوَاتُ وَالْأَرْضُونَ وَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "بَيْنَهُمَا مِمَّا بَدَآ أَوْ كُتِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "لَهُ تَعَالَى الْعَرْشُ وَالْكُرْسِىُّ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "وَالشَّمْسُ وَالْقَمَرُ وَالدُّرِىُّ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "هُوَ الَّذِى خَلَقَنَا وَأَرْسَلَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "بِوَحْيِهِ إِلَى الْجَمِيعِ الرُّسُلَا",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "قَوْلِىَ لَآ إِلَاهَ إِلَّا اللَّهُ ۞ مُحَمَّدٌ أَرْسَلَهُ الْإِلَاهُ",
+        "translations": {
+          "it.karamati": "La mia parola è: «Non vi è dio se non Allah; Muḥammad, lo ha inviato Dio».",
+          "en.karamati": "My word is: \"There is no god but Allah; Muḥammad, God has sent him\".",
+          "fr.karamati": "Ma parole est : « Il n'y a de dieu qu'Allah ; Muḥammad, Dieu l'a envoyé »."
+        },
+        "appNumber": 1
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "لِلَّهِ تُبْتُ مِنْ جَمِيعِ ذَنْبِى ۞ وَمِنْهُ أَطْلُبُ صَفَآءَ قَلْبِى",
+        "translations": {
+          "it.karamati": "Ad Allah mi sono pentito di tutti i miei peccati, e da Lui chiedo la purezza del mio cuore.",
+          "en.karamati": "To Allah I have repented of all my sins, and from Him I seek purity of heart.",
+          "fr.karamati": "À Allah je me suis repenti de tous mes péchés, et de Lui je demande la pureté de mon cœur."
+        },
+        "appNumber": 2
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "هُوَ الَّذِى نَفْسِى وَدِيعَةٌ لَّهُ ۞ فِى أَبَدٍ مَّعَ الَّذِى فَضَّلَهُ",
+        "translations": {
+          "it.karamati": "Egli è Colui presso il Quale la mia anima è un deposito, per sempre, insieme a colui che Egli ha reso eccellente.",
+          "en.karamati": "He is the One with Whom my soul is a trust, forever, together with him whom He made excellent.",
+          "fr.karamati": "Il est Celui auprès de qui mon âme est un dépôt, à jamais, avec celui qu'Il a rendu excellent."
+        },
+        "appNumber": 3
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "وَجَّهْةُ وَجْهِىَ لَهُ وَنِيَّتِى ۞ إِرْضَاءَهُ وَهْوَ أَجَلُّ مُنْيَتِى",
+        "translations": {
+          "it.karamati": "Ho volto a Lui il mio volto, e la mia intenzione è compiacerLo: Egli è il più alto dei miei desideri.",
+          "en.karamati": "I have turned my face to Him, and my intention is to please Him: He is the loftiest of my wishes.",
+          "fr.karamati": "J'ai tourné vers Lui ma face, et mon intention est de Le satisfaire : Il est le plus haut de mes désirs."
+        },
+        "appNumber": 4
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "أَسْأَلُهُ جَلَّ بِجَاهِ الْمَاحِى ۞ كَوْنِىَ ذَا رِضًى وَذَا فَلَاحِ",
+        "translations": {
+          "it.karamati": "Gli chiedo — Egli è maestoso — per il prestigio del Cancellatore, di essere uno dotato di compiacimento e di successo.",
+          "en.karamati": "I ask Him — He is majestic — by the rank of the Effacer, to be one possessed of good pleasure and of success.",
+          "fr.karamati": "Je Lui demande — Il est majestueux — par le prestige de l'Effaceur, d'être doué d'agrément et de succès."
+        },
+        "appNumber": 5
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "لَهُ أُمُورِى ظَاهِرًا وَبَاطِنَا ۞ حَيْثُ أَكُونُ رَاحِلًا أَوْقَاطِنَا",
+        "translations": {
+          "it.karamati": "A Lui le mie cose, esteriormente e interiormente, ovunque io sia, in viaggio o residente.",
+          "en.karamati": "His are my affairs, outwardly and inwardly, wherever I am, travelling or settled.",
+          "fr.karamati": "À Lui mes affaires, extérieurement et intérieurement, où que je sois, en voyage ou résident."
+        },
+        "appNumber": 6
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "لَهُ تَقَلُّبِىَ فِى الْمُبَاحِ ۞ بِالشُّكْرِ وَالذِّكْرِ وَبِالرَّبَاحِ",
+        "translations": {
+          "it.karamati": "A Lui il mio muovermi nel lecito, con la gratitudine, il ricordo e il guadagno.",
+          "en.karamati": "His is my moving about in the lawful, with gratitude, remembrance and gain.",
+          "fr.karamati": "À Lui mon mouvement dans le licite, par la gratitude, le rappel et le gain."
+        },
+        "appNumber": 7
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "هُوَ الَّذِى يَعْصِمُنِى مِنَ الْحَرَامْ ۞ وَكُلِّ مَا جَانَسَهُ وَمِنْ حِمَامْ",
+        "translations": {
+          "it.karamati": "Egli è Colui che mi preserva dall'illecito, da tutto ciò che gli somiglia e dalla morte (improvvisa).",
+          "en.karamati": "He is the One Who keeps me from the unlawful, from all that resembles it, and from (sudden) death.",
+          "fr.karamati": "Il est Celui qui me préserve de l'illicite, de tout ce qui lui ressemble et de la mort (subite)."
+        },
+        "appNumber": 8
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "أَيْقَنْتُ بِالظَّفَرِ بِالْإِجَابَهْ ۞ ثُمَّ لَهُ أَتُوبُ بِالْإِنَابَهْ",
+        "translations": {
+          "it.karamati": "Sono certo di ottenere l'esaudimento; poi mi pento verso di Lui con il ritorno (a Lui).",
+          "en.karamati": "I am certain of attaining the answer; then I repent to Him with returning (to Him).",
+          "fr.karamati": "Je suis certain d'obtenir l'exaucement ; puis je me repens envers Lui par le retour (à Lui)."
+        },
+        "appNumber": 9
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "حَتَّى لَهُ أَتُوبُ مِنْ مَّتَابِى ۞ وَمِنْ خَوَاطِرِى وَمِنْ صَوَابِى",
+        "translations": {
+          "it.karamati": "fino a pentirmi verso di Lui del mio stesso pentimento, dei miei pensieri e (perfino) del mio agire retto.",
+          "en.karamati": "until I repent to Him of my very repentance, of my thoughts and (even) of my right action.",
+          "fr.karamati": "jusqu'à me repentir envers Lui de mon repentir même, de mes pensées et (même) de ma rectitude."
+        },
+        "appNumber": 10
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "دَعَوْتُهُ وَهْوَ جَلَّ أَكْرَمُ ۞ مِنْ أَنْ يَّرُدَّ سَآئِلًا يَعْتَصِمُ",
+        "translations": {
+          "it.karamati": "L'ho invocato, ed Egli — è maestoso — è troppo generoso per respingere un supplicante che a Lui si aggrappa:",
+          "en.karamati": "I have called upon Him, and He — He is majestic — is too generous to turn away a petitioner who holds fast to Him:",
+          "fr.karamati": "Je L'ai invoqué, et Il — Il est majestueux — est trop généreux pour repousser un solliciteur qui s'attache à Lui :"
+        },
+        "appNumber": 11
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "الْعِلْمَ وَالْعَمَلَ وَالتَّأَدُبَا ۞ وَالْفَوْزَ بِالْحُسْنَى بِجَاهِ الْمُجْتَبَى",
+        "translations": {
+          "it.karamati": "(gli ho chiesto) la scienza, l'opera e le buone maniere, e il conseguimento della cosa più bella, per il prestigio del Prediletto.",
+          "en.karamati": "(I have asked for) knowledge, deeds and good manners, and the attainment of the fairest (reward), by the rank of the Elect.",
+          "fr.karamati": "(je Lui ai demandé) la science, l'œuvre et le bon comportement, et l'obtention de la plus belle récompense, par le prestige du Préféré."
+        },
+        "appNumber": 12
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "لَهُ صَلَاتُهُ مَعَ سَلامِ ۞ عَنِّىَ مِنْهُ دُونَ لِانْصِرَامِ",
+        "translations": {
+          "it.karamati": "A lui (vada) la Sua benedizione con la pace, da parte mia, da Lui, senza interruzione.",
+          "en.karamati": "To him (be) His blessing with peace, on my behalf, from Him, without interruption.",
+          "fr.karamati": "À lui (aille) Sa bénédiction avec la paix, de ma part, de Lui, sans interruption."
+        },
+        "appNumber": 13
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "لَهُ صَلَاةً مِّنْهُ تَجْلُبُ لِيَا ۞ جُمْلَةَ مَآ أَطْلُبُهُ مِنْ رَّبِّيَا",
+        "translations": {
+          "it.karamati": "A lui (vada) da Lui una benedizione che mi procuri tutto ciò che chiedo al mio Signore.",
+          "en.karamati": "To him (be) from Him a blessing that brings me all that I ask of my Lord.",
+          "fr.karamati": "À lui (aille) de Sa part une bénédiction qui m'apporte tout ce que je demande à mon Seigneur."
+        },
+        "appNumber": 14
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "هَبْ لِىَ يَاوَهَّابُ مَآ أَخْتَارُ ۞ دَأْبًا بِمَنْ سُمَاتُهُ الْمُخْتَارُ",
+        "translations": {
+          "it.karamati": "Concedimi, o Donatore (Al-Wahhāb), ciò che scelgo, costantemente, per colui il cui nome è il Prescelto.",
+          "en.karamati": "Grant me, O Bestower (Al-Wahhāb), what I choose, constantly, through him whose name is the Chosen One.",
+          "fr.karamati": "Accorde-moi, ô Donateur (Al-Wahhāb), ce que je choisis, constamment, par celui dont le nom est l'Élu."
+        },
+        "appNumber": 15
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "قَوْلِىَ لَآ إِلَاهَ إِلَّا اللَّهُ ۞ مُحَمَّدٌ أَرْسَلَهُ الْإِلَاهُ",
+        "translations": {
+          "it.karamati": "La mia parola è: «Non vi è dio se non Allah; Muḥammad, lo ha inviato Dio».",
+          "en.karamati": "My word is: \"There is no god but Allah; Muḥammad, God has sent him\".",
+          "fr.karamati": "Ma parole est : « Il n'y a de dieu qu'Allah ; Muḥammad, Dieu l'a envoyé »."
+        },
+        "appNumber": 16
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "لَهُ صَلَاةٌ بِسَلَامٍ مِّنْهُ ۞ تَرْزُقُنِى أَخْذًا وَفَهْمًا عَنْهُ",
+        "translations": {
+          "it.karamati": "A lui una benedizione con la pace da parte Sua, che mi procuri (la capacità di) apprendere e comprendere da lui.",
+          "en.karamati": "To him a blessing with peace from Him, that grants me to learn and understand from him.",
+          "fr.karamati": "À lui une bénédiction avec la paix de Sa part, qui m'accorde d'apprendre et de comprendre de lui."
+        },
+        "appNumber": 17
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "هُدَى الْإِلَاهِ حَاجَتِى وَسَنَدِى ۞ سَيِّدُنَا مُحَمَّدٌ فِى أَبَدِ",
+        "translations": {
+          "it.karamati": "La guida di Dio è il mio bisogno, e mio sostegno è il nostro signore Muḥammad, per sempre.",
+          "en.karamati": "The guidance of God is my need, and my support is our master Muḥammad, forever.",
+          "fr.karamati": "La guidance de Dieu est mon besoin, et mon appui est notre maître Muḥammad, à jamais."
+        },
+        "appNumber": 18
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "وَثِقْتُ بِاللَّهِ مَعَ الْمُخْتَارِ ۞ مُحَمَّدٌ وَسِيلَتِى لِلْبَارِى",
+        "translations": {
+          "it.karamati": "Ho riposto fiducia in Allah con il Prescelto: Muḥammad è il mio mezzo (d'accesso) al Creatore.",
+          "en.karamati": "I have put my trust in Allah with the Chosen One: Muḥammad is my means (of access) to the Creator.",
+          "fr.karamati": "J'ai placé ma confiance en Allah avec l'Élu : Muḥammad est mon moyen (d'accès) vers le Créateur."
+        },
+        "appNumber": 19
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "الْحَمْدُ لِلَّهِ عَلَى اعْتِصَامِى ۞ بِهِ مُصَلِيًا عَلَى الْحِمَامِ",
+        "translations": {
+          "it.karamati": "La lode appartiene ad Allah per il mio aggrapparmi a Lui, invocando benedizione sul Protettore (Muḥammad).",
+          "en.karamati": "Praise belongs to Allah for my holding fast to Him, invoking blessing upon the Protector (Muḥammad).",
+          "fr.karamati": "La louange appartient à Allah pour mon attachement à Lui, en invoquant la bénédiction sur le Protecteur (Muḥammad)."
+        },
+        "appNumber": 20
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "لِلَّهِ ذِى الْجَلَالِ وَالْحِكْرَامِ ۞ فَوَّضْتُ أَمْرِىَ بِذَا النِّظَامِ",
+        "translations": {
+          "it.karamati": "Ad Allah, Signore della Maestà e della Generosità, ho affidato la mia causa con questo poema.",
+          "en.karamati": "To Allah, Lord of Majesty and Generosity, I have committed my cause with this poem.",
+          "fr.karamati": "À Allah, Maître de la Majesté et de la Générosité, j'ai remis ma cause par ce poème."
+        },
+        "appNumber": 21
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "لَهُ الْبَرَايَا يَغْفِرُ الْخَطَايَا ۞ مِنْهُ الْهَدَايَا لِذَوِى الْمَزَايَا",
+        "translations": {
+          "it.karamati": "A Lui le creature; Egli perdona le colpe; da Lui i doni per coloro che hanno dei meriti.",
+          "en.karamati": "His are the creatures; He forgives faults; from Him are gifts for those of merit.",
+          "fr.karamati": "À Lui les créatures ; Il pardonne les fautes ; de Lui les dons pour ceux qui ont des mérites."
+        },
+        "appNumber": 22
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "هُوَ الَّذِى يَزَحْزِحُ الرَّزَايَا ۞ عَنِّىَ فِى الدَّارَيْنِ وَالْبَلَايَا",
+        "translations": {
+          "it.karamati": "Egli è Colui che allontana da me le disgrazie, nelle due Dimore, e le calamità.",
+          "en.karamati": "He is the One Who removes misfortunes from me, in the two Abodes, and calamities.",
+          "fr.karamati": "Il est Celui qui écarte de moi les malheurs, dans les deux Demeures, et les calamités."
+        },
+        "appNumber": 23
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "أَعْطَيْتُهُ جَلَّ وَعَزَّ ظَاهِرِى ۞ وَبَاطِنِى وَتُبْتُ مِنْ خَوَاطِرِى",
+        "translations": {
+          "it.karamati": "Gli ho dato — Egli è maestoso e potente — il mio esteriore e il mio interiore, e mi sono pentito dei miei pensieri,",
+          "en.karamati": "I have given Him — He is majestic and mighty — my outward and my inward, and I have repented of my thoughts,",
+          "fr.karamati": "Je Lui ai donné — Il est majestueux et puissant — mon extérieur et mon intérieur, et je me suis repenti de mes pensées,"
+        },
+        "appNumber": 24
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "حَتَّى إِلَيْهِ تُبْتُ مِمَّا فِى الصِّغَرْ ۞ جَنَيْتُهُ لَاسِيَّمَا مَا فِى الْكِبَرْ",
+        "translations": {
+          "it.karamati": "fino a pentirmi verso di Lui di ciò che ho commesso nella giovinezza, e soprattutto di ciò che (ho commesso) nell'età adulta.",
+          "en.karamati": "until I repented to Him of what I committed in youth, and above all of what (I committed) in maturity.",
+          "fr.karamati": "jusqu'à me repentir envers Lui de ce que j'ai commis dans la jeunesse, et surtout de ce que (j'ai commis) dans l'âge mûr."
+        },
+        "appNumber": 25
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "دَعَوْتُهُ وَالْقَلْبُ مِنِّى أَيْقَنَا ۞ بِأَنْ يُّجِيبَ دَعَوَاتِى زَمَنَا",
+        "translations": {
+          "it.karamati": "L'ho invocato, e il mio cuore era certo che avrebbe esaudito le mie invocazioni a suo tempo.",
+          "en.karamati": "I called upon Him, and my heart was certain that He would answer my supplications in due time.",
+          "fr.karamati": "Je L'ai invoqué, et mon cœur était certain qu'Il exaucerait mes invocations en son temps."
+        },
+        "appNumber": 26
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "أَصَحَّنِى يَوْمَ الثُّلَاثَآءِ الْأَحَدْ ۞ مُغْتَرِبًا بِقُلْ هُوَ اللَّهُ أَحَدْ",
+        "translations": {
+          "it.karamati": "L'Uno (Al-Aḥad) mi ha risanato il martedì, (mentre ero) esule, per mezzo di «Di': Egli è Allah, Uno» (Corano 112:1).",
+          "en.karamati": "The One (Al-Aḥad) healed me on Tuesday, (while I was) an exile, through \"Say: He is Allah, One\" (Qurʾān 112:1).",
+          "fr.karamati": "L'Un (Al-Aḥad) m'a guéri le mardi, (alors que j'étais) exilé, par « Dis : Il est Allah, Un » (Coran 112:1)."
+        },
+        "appNumber": 27
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "لَهُ السَّمَاوَاتُ وَالْأَرْضُونَ وَمَا ۞ بَيْنَهُمَا مِمَّا بَدَآ أَوْ كُتِمَا",
+        "translations": {
+          "it.karamati": "A Lui i cieli, le terre e ciò che vi è fra di essi, di ciò che è apparso o è stato nascosto.",
+          "en.karamati": "His are the heavens, the earths and what is between them, of what has appeared or been hidden.",
+          "fr.karamati": "À Lui les cieux, les terres et ce qui est entre eux, de ce qui est apparu ou a été caché."
+        },
+        "appNumber": 28
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "لَهُ تَعَالَى الْعَرْشُ وَالْكُرْسِىُّ ۞ وَالشَّمْسُ وَالْقَمَرُ وَالدُّرِىُّ",
+        "translations": {
+          "it.karamati": "A Lui — Egli è l'Altissimo — il Trono e lo Sgabello, il sole, la luna e le stelle splendenti.",
+          "en.karamati": "His — He is the Most High — are the Throne and the Footstool, the sun, the moon and the shining stars.",
+          "fr.karamati": "À Lui — Il est le Très-Haut — le Trône et le Piédestal, le soleil, la lune et les astres brillants."
+        },
+        "appNumber": 29
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "هُوَ الَّذِى خَلَقَنَا وَأَرْسَلَا ۞ بِوَحْيِهِ إِلَى الْجَمِيعِ الرُّسُلَا",
+        "translations": {
+          "it.karamati": "Egli è Colui che ci ha creati e ha inviato con la Sua rivelazione gli Inviati a tutti.",
+          "en.karamati": "He is the One Who created us and sent the Messengers with His revelation to all.",
+          "fr.karamati": "Il est Celui qui nous a créés et a envoyé avec Sa révélation les Envoyés à tous."
+        },
+        "appNumber": 30
+      }
+    ]
+  }
+}

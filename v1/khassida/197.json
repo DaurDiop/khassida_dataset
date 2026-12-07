@@ -1,0 +1,152 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 197,
+    "name": "Al Barakah",
+    "transliterationName": "Al Barakah",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "الْحَمْدُ لِلَّهِ عَلَى لُهَاءِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "مُذْ ذَبَّ إِبْلِيسَ بِلَا انْتِهَآءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "لِلَّهِ ذِى الْأَرْضِينَ وَالسَّمَآءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "كُلِّى وَلِى قَدْ جَادَ بِالنَّمَآءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "بَارَكَ لِى فِى الْحَرَكَاتِ وَالسُّكُونْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "رَبِّى الَّذِى قَدْ قَادَلِى كُنْ فَيَكُونْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "رَبِحْتُ فِى الْبَيْعِ وَفِى الْمُجَاهَدَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "وَعِنْدَ حِزْبِ اللَّهِ كُلٌّ شَاهَدَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "كِتَابَتِى تَدُورُ تَحْتَ الْعَرْشِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "بَيْنَ الْكِرَامِ عَابِدِى ذِى الْفَرْشِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "هَرَبَ إِبْلِيسُ بِلَا انْتِهَآءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "لِغَيْرِ ذَاتِى وَنَمَا لُهَآءِۦ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "الْحَمْدُ لِلَّهِ عَلَى لُهَاءِۦ ۞ مُذْ ذَبَّ إِبْلِيسَ بِلَا انْتِهَآءِ",
+        "translations": {
+          "it.karamati": "La lode appartiene ad Allah per i Suoi doni, da quando ha respinto Iblīs, senza fine,",
+          "en.karamati": "Praise belongs to Allah for His gifts, ever since He repelled Iblīs, without end,",
+          "fr.karamati": "La louange appartient à Allah pour Ses dons, depuis qu'Il a repoussé Iblīs, sans fin,"
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "لِلَّهِ ذِى الْأَرْضِينَ وَالسَّمَآءِ ۞ كُلِّى وَلِى قَدْ جَادَ بِالنَّمَآءِ",
+        "translations": {
+          "it.karamati": "ad Allah, Signore delle terre e del cielo, appartengo tutto intero, e per me Egli ha elargito la crescita.",
+          "en.karamati": "to Allah, Lord of the earths and the heaven, I belong entirely, and for me He has bestowed increase.",
+          "fr.karamati": "à Allah, Seigneur des terres et du ciel, j'appartiens tout entier, et pour moi Il a prodigué la croissance."
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "بَارَكَ لِى فِى الْحَرَكَاتِ وَالسُّكُونْ ۞ رَبِّى الَّذِى قَدْ قَادَلِى كُنْ فَيَكُونْ",
+        "translations": {
+          "it.karamati": "Ha benedetto per me il movimento e la quiete il mio Signore, che mi ha condotto il «Sii, ed è» (Corano 36:82).",
+          "en.karamati": "My Lord has blessed for me movement and stillness, He Who has brought me the \"Be, and it is\" (Qurʾān 36:82).",
+          "fr.karamati": "Mon Seigneur a béni pour moi le mouvement et le repos, Lui qui m'a apporté le « Sois, et c'est » (Coran 36:82)."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "رَبِحْتُ فِى الْبَيْعِ وَفِى الْمُجَاهَدَهْ ۞ وَعِنْدَ حِزْبِ اللَّهِ كُلٌّ شَاهَدَهْ",
+        "translations": {
+          "it.karamati": "Ho guadagnato nella vendita e nello sforzo (sulla via di Allah), e presso la schiera di Allah ciascuno lo ha visto.",
+          "en.karamati": "I have profited in the sale and in the striving (in the way of Allah), and among the party of Allah everyone has witnessed it.",
+          "fr.karamati": "J'ai gagné dans la vente et dans l'effort (sur la voie d'Allah), et auprès du parti d'Allah chacun l'a vu."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "كِتَابَتِى تَدُورُ تَحْتَ الْعَرْشِ ۞ بَيْنَ الْكِرَامِ عَابِدِى ذِى الْفَرْشِ",
+        "translations": {
+          "it.karamati": "La mia scrittura gira sotto il Trono, fra i nobili (angeli), adoratori del Signore della terra distesa.",
+          "en.karamati": "My writing circles beneath the Throne, among the noble (angels), worshippers of the Lord of the outspread earth.",
+          "fr.karamati": "Mon écriture circule sous le Trône, parmi les nobles (anges), adorateurs du Seigneur de la terre étendue."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "هَرَبَ إِبْلِيسُ بِلَا انْتِهَآءِ ۞ لِغَيْرِ ذَاتِى وَنَمَا لُهَآءِۦ",
+        "translations": {
+          "it.karamati": "Iblīs è fuggito, senza fine, verso altri che me, e sono cresciuti i Suoi doni.",
+          "en.karamati": "Iblīs has fled, without end, to others than me, and His gifts have increased.",
+          "fr.karamati": "Iblīs s'est enfui, sans fin, vers d'autres que moi, et Ses dons ont grandi."
+        }
+      }
+    ]
+  }
+}

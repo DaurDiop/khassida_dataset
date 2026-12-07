@@ -15,7 +15,7 @@ https://cdn.jsdelivr.net/gh/DaurDiop/khassida_dataset@main/v1
 | Endpoint | Contenuto |
 |---|---|
 | `/editions.json` | Edizioni disponibili (testo arabo, trascrizione, traduzioni) |
-| `/khassidas.json` | Elenco delle 193 khassida con metadati ed edizioni disponibili |
+| `/khassidas.json` | Elenco delle 247 khassida con metadati ed edizioni disponibili |
 | `/khassida/{number}.json` | Khassida completa con tutte le edizioni |
 | `/khassida/{number}/{edition}.json` | Khassida con una sola edizione (es. `/khassida/9/it.karamati.json`) |
 
@@ -37,21 +37,23 @@ Per fissare una versione stabile sostituisci `@main` con un tag o un commit (es.
 
 ## Edizioni
 
-| Identificatore | Lingua | Unità | Copertura |
-|---|---|---|---|
-| `khassida-uthmani` | ar | verso | tutte |
-| `transliteration` | — | verso | tutte |
-| `fr.translation` | fr | verso | quasi tutte |
-| `en.translation` | en | verso | parziale |
-| `it.karamati` | it | bayt | tutte (111 khassida dell'app Karamati Khatou Yadi) |
-| `en.karamati` | en | bayt | tutte (111 khassida dell'app Karamati Khatou Yadi) |
-| `fr.karamati` | fr | bayt | tutte (111 khassida dell'app Karamati Khatou Yadi) |
+| Identificatore | Lingua | Unità | Khassida | Copertura |
+|---|---|---|---|---|
+| `khassida-uthmani` | ar | verso | 247 | completa |
+| `it.karamati` | it | bayt | 247 | completa (154 opere dell'app Karamati Khatou Yadi) |
+| `en.karamati` | en | bayt | 247 | completa |
+| `fr.karamati` | fr | bayt | 247 | completa |
+| `transliteration` | — | verso | 193 | 13.755 segmenti su 17.143 (80%): manca nelle 54 khassida aggiunte dall'app e nei versi aggiunti a Alaa Inani, Bismil Ilaahil Lazi e Huqqal Bukaa 2 |
+| `fr.translation` | fr | verso | 49 | 3.648 segmenti (21%): 48 khassida complete, Huqqal Bukaa 2 parziale (82 su 102) |
+| `en.translation` | en | verso | 1 | solo Sindidi, 50 segmenti su 100 |
 
-Il campo `editions` in `/khassidas.json` indica quali edizioni sono disponibili per ciascuna khassida.
+Per una traduzione completa usa le edizioni `*.karamati` (per bayt).
+
+Il campo `editions` in `/khassidas.json` indica quali edizioni sono disponibili per ciascuna khassida: un'edizione è elencata solo se ha almeno un testo non vuoto. Negli endpoint a edizione singola (`/khassida/{number}/{edition}.json`) i versi o bayt senza testo vengono omessi, quindi i `number` possono avere dei salti; in `/khassida/{number}.json` i campi vuoti restano come stringa vuota.
 
 ## Struttura dei dati
 
-Ogni elemento di `verses` è un **segmento** di verso (emistichio). Le traduzioni dell'app [Karamati Khatou Yadi](https://github.com/DaurDiop/karamati-khatou-yadi) traducono invece il **verso intero** (*bayt*, di solito 2 segmenti, 4 in Tawbatun Nasuuh), quindi stanno in un array separato, `bayts`, che indica quali segmenti copre.
+Ogni elemento di `verses` è un **segmento** di verso (emistichio). Le traduzioni dell'app [Karamati Khatou Yadi](https://github.com/DaurDiop/karamati-khatou-yadi) traducono invece il **verso intero** (*bayt*: di solito 2 segmenti, 4 nelle quartine di Tawbatun Nasuuh, Ajabani Rabbus Sama e Fuzti, 5 nel Takhmiisi, 1 in un verso di Ashaabul Jannati), quindi stanno in un array separato, `bayts`, che indica quali segmenti copre.
 
 ```json
 {
@@ -107,7 +109,12 @@ python3 scripts/import_karamati.py ../karamati-khatou-yadi
 python3 scripts/build_api.py
 ```
 
-Il testo dell'app è curato a mano, quindi ha la precedenza: se il testo arabo di una khassida importata differisce da quello del dataset, `import_karamati.py` lo sostituisce con quello dell'app e segnala la correzione.
+Il testo dell'app (`traduzioni/ar/`) è curato a mano, quindi ha la precedenza. `import_karamati.py`:
+
+- abbina ogni parte dell'app alla khassida del dataset con lo stesso testo iniziale (non per nome) e le dà il nome dell'app;
+- sostituisce il testo arabo con quello dell'app, conservando trascrizione e traduzioni dei segmenti già presenti, e segnala correzioni e segmenti aggiunti;
+- aggiunge in fondo al dataset, come nuove khassida, le parti dell'app che non ha (senza trascrizione e con `meter: null`);
+- ignora i file ausiliari `-tarjuman`, `-khatima` e `-sections`.
 
 La CI esegue `python3 scripts/build_api.py --check` a ogni push e fallisce se il dataset non è valido o se `v1/` non è stato rigenerato.
 

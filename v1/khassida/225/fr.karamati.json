@@ -1,0 +1,43 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 225,
+    "name": "Muhammad",
+    "transliterationName": "Muhammad",
+    "meter": null,
+    "edition": "fr.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "J'ai loué pendant des années le Généreux, l'Élu, l'Océan (de munificence), et dans sa louange j'ai surpassé, dans le mètre (poétique), des peuples entiers."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Mon Dieu m'a gratifié de ce que j'espérais, pour ma louange de celui qui a renversé quiconque rejetait l'Islam."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Mon but est la gratitude perpétuelle envers Allah par le Prophète : sur lui les deux saluts de paix de Celui pour qui j'ai mené les calames."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Mon encre et mes calames se sont tournés vers mon Seigneur, (moi étant) serviteur de celui dans la louange de qui j'ai surpassé les hommes illustres."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "Ce qui m'a appelé à la louange du Prophète Muḥammad, c'est ma sortie (du pays) de ceux qui m'ont fait souffrir pendant des années."
+      }
+    ]
+  }
+}

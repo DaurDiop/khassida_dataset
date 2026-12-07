@@ -17,7 +17,7 @@
       },
       {
         "number": 2,
-        "text": "يَاذَا الْفَلَاحِ يَاذَا الْغِنَآءِ",
+        "text": "يَاذَا الْفَلَاحِ يَاذَا الْغَنَآءِ",
         "transcription": "yaa zal falaahi yaa zal ghinaa-i",
         "translations": {
           "fr": "et de la Félicité ! Ô Toi le Riche!"
@@ -89,7 +89,7 @@
       },
       {
         "number": 11,
-        "text": "يَاخَيْرَ مَاحِ  مَحَا جُنَاحِى",
+        "text": "يَاخَيْرَ مَاحِ مَحَا جُنَاحِى",
         "transcription": "yaa khayra maahi mahaa junaahii",
         "translations": {
           "fr": "Ô Toi qui effaces comme nul autre les errements ! Tu as effacé de mon coeur tout penchant [vers autre chose que le bien]"
@@ -121,7 +121,7 @@
       },
       {
         "number": 15,
-        "text": "يَاخَيْرَ وَاعِ  يَاخَيْرَ رَاعِ",
+        "text": "يَاخَيْرَ وَاعِ يَاخَيْرَ رَاعِ",
         "transcription": "yaa khayra waahi yaa khayra raahi",
         "translations": {
           "fr": "Ô le Plus Vigilant des Pîtres!"
@@ -153,7 +153,7 @@
       },
       {
         "number": 19,
-        "text": "عَلَيْكَ سَلَّمْ دأْبً وَكَرَّمْ",
+        "text": "عَلَيْكَ سَلَّمْ دَأْبًا وَكَرَّمْ",
         "transcription": "halayka sallam da-ban wa karram",
         "translations": {
           "fr": "Puisse le SEIGNEUR qui honora, grâce à Toi, l'Auguste Assemblée des élus,"
@@ -193,7 +193,7 @@
       },
       {
         "number": 24,
-        "text": "مَاحِى الْغُفُولِ  مَاحِى الْخَفَآءِ",
+        "text": "مَاحِى الْغُفُولِ مَاحِى الْخَفَآءِ",
         "transcription": "maahil ghufuuli maahil khafaa-i",
         "translations": {
           "fr": "Celui qui guérit de la négligence et estompe les ténèbres."
@@ -345,7 +345,7 @@
       },
       {
         "number": 43,
-        "text": "مَاحِى الْخَطَايَا بَادِ الْعَطَايَا",
+        "text": "مَاحِى الْخَطَايَا بَادِى الْعَطَايَا",
         "transcription": "maahil khataayaa baadil hataayaa",
         "translations": {
           "fr": "Lui qui réhabilite les fautes, qui est pourvu en Dons Insignes"
@@ -369,7 +369,7 @@
       },
       {
         "number": 46,
-        "text": "لَهُ الْجَمَاعَهْ حَاوِى ارْتِقَآءِ",
+        "text": "لَهُ جَمَاعَهْ حَاوِى ارْتِقَآءِ",
         "transcription": "lahul jamaahah haawir tiqaa-i",
         "translations": {
           "fr": "Lui à qui l'on doit les assemblées cultuelles et qui bénéficie de la Prééminence."
@@ -473,7 +473,7 @@
       },
       {
         "number": 59,
-        "text": "غُنْمُ فَقِيرَ جَبْرُ كَسِيرَ",
+        "text": "غُنْمُ فَقِيرِ جَبْرُ كَسِيرِ",
         "transcription": "ghunmu faqiira jabru kasiira",
         "translations": {
           "fr": "Fortune du pauvre, Consolateur des êtres faibles et brisés,"
@@ -481,7 +481,7 @@
       },
       {
         "number": 60,
-        "text": "صِيتُ حَقِيرَ بَاغِى وِقَآءِ",
+        "text": "صِيتُ حَقِيرِ بَاغِى وِقَآءِ",
         "transcription": "siitu haqiira baaghii wiqaa-i",
         "translations": {
           "fr": "c'est le Recours des miséreux en quête d'asile."
@@ -537,7 +537,7 @@
       },
       {
         "number": 67,
-        "text": "لَهُ الْخِطَابِى بَعْدَ مَتَابِى",
+        "text": "لَهُ خِطَابِى بَعْدَ مَتَابِى",
         "transcription": "lahul khitaabii bahda mataabii",
         "translations": {
           "fr": "A Lui je m'adresse en ce jour"
@@ -681,7 +681,7 @@
       },
       {
         "number": 85,
-        "text": "فَكَيْفَ أَحْوِى مَدْحًا لِمُحْيِى",
+        "text": "فَكَيْفَ أَحْوِى مَدْحًا لِمُحْيِ",
         "transcription": "fakayfa ahwii madhan limuh-yii",
         "translations": {
           "fr": "Comment arriverai-je d'ailleurs à chanter assez bien ce Vivificateur"
@@ -729,7 +729,7 @@
       },
       {
         "number": 91,
-        "text": "مَاحِى عُيُوبِى مُبْدِى غُيُوبِى",
+        "text": "مَاحِى الْعُيُوبِ مُبْدِى الْغُيُوبِ",
         "transcription": "maahii huyuubii mubdii ghuyuubii",
         "translations": {
           "fr": "Lui qui a effacé mes carences, m'a enseigné les Mystères Occultés"
@@ -737,7 +737,7 @@
       },
       {
         "number": 92,
-        "text": "مُنْقِى جُيُوبِى مِنَ الطَّخَآءِ",
+        "text": "مُنْقِى الْجُيُوبِ مِنَ الطَّخَآءِ",
         "transcription": "munqii juyuubii minat takhaa-i",
         "translations": {
           "fr": "et a purifié mon coeur de toute ternissure."
@@ -745,7 +745,7 @@
       },
       {
         "number": 93,
-        "text": "مُسْدِى أَيَادِى مُرْدِى أَعَادِى",
+        "text": "مُسْدِى الْأَيَادِى مُرْدِى الْأَعَادِى",
         "transcription": "musdii ayaadii murdii ahaadii",
         "translations": {
           "fr": "Lui qui a dirigé les Bienfaits vers moi, a décimé le camp ennemi"
@@ -753,7 +753,7 @@
       },
       {
         "number": 94,
-        "text": "مُعْطِى مُرَادِى مَعَ الرَّخَآءِ",
+        "text": "مُعْطِى الْمُرَادِ مَعَ الرَّخَآءِ",
         "transcription": "muhtii muraadii mahar rakhaa-i",
         "translations": {
           "fr": "et réalisé mes voeux en m'assurant la prospérité."
@@ -881,7 +881,7 @@
       },
       {
         "number": 110,
-        "text": "بَادِى النُّصُورِ  بَادِى الْبَهَآءِ",
+        "text": "بَادِى النُّصُورِ بَادِى الْبَهَآءِ",
         "transcription": "baadin nusuuri baadil bahaa-i",
         "translations": {
           "fr": "Lui dont le Soutien en mon endroit s'avère manifeste à l'instar de la Splendeur."
@@ -893,7 +893,7 @@
         "number": 1,
         "verseFrom": 1,
         "verseTo": 2,
-        "text": "لَكَ امْتِدَاحِى يَاذَا الصَّلَاحِ ۞ يَاذَا الْفَلَاحِ يَاذَا الْغِنَآءِ",
+        "text": "لَكَ امْتِدَاحِى يَاذَا الصَّلَاحِ ۞ يَاذَا الْفَلَاحِ يَاذَا الْغَنَآءِ",
         "translations": {
           "it.karamati": "A te il mio elogio, o tu che possiedi la rettitudine, o tu che possiedi la riuscita, o tu che possiedi l'abbondanza.",
           "en.karamati": "Yours my eulogy, O possessor of righteousness, O possessor of success, O possessor of abundance.",
@@ -953,7 +953,7 @@
         "number": 6,
         "verseFrom": 11,
         "verseTo": 12,
-        "text": "يَاخَيْرَ مَاحِ  مَحَا جُنَاحِى ۞ مَعَ الْمِزَاحِ وَقْتَ الصَّبَآءِ",
+        "text": "يَاخَيْرَ مَاحِ مَحَا جُنَاحِى ۞ مَعَ الْمِزَاحِ وَقْتَ الصَّبَآءِ",
         "translations": {
           "it.karamati": "O migliore di chi cancella (Al-Māḥī), che hai cancellato la mia colpa, insieme agli scherzi del tempo della giovinezza.",
           "en.karamati": "O best of effacers (Al-Māḥī), who erased my fault, together with the jesting of the days of youth.",
@@ -977,7 +977,7 @@
         "number": 8,
         "verseFrom": 15,
         "verseTo": 16,
-        "text": "يَاخَيْرَ وَاعِ  يَاخَيْرَ رَاعِ ۞ يَاخَيْرَ دَاعِ لِذِى السَّمَآءِ",
+        "text": "يَاخَيْرَ وَاعِ يَاخَيْرَ رَاعِ ۞ يَاخَيْرَ دَاعِ لِذِى السَّمَآءِ",
         "translations": {
           "it.karamati": "O migliore di chi custodisce nel cuore, o migliore dei pastori, o migliore di chi chiama al Signore del cielo!",
           "en.karamati": "O best of those who heed, O best of shepherds, O best of those who call to the Lord of heaven!",
@@ -1001,7 +1001,7 @@
         "number": 10,
         "verseFrom": 19,
         "verseTo": 20,
-        "text": "عَلَيْكَ سَلَّمْ دأْبً وَكَرَّمْ ۞ مَنْ بِكَ عَظَّمْ أَهْلَ اعْتِمَآءِ",
+        "text": "عَلَيْكَ سَلَّمْ دَأْبًا وَكَرَّمْ ۞ مَنْ بِكَ عَظَّمْ أَهْلَ اعْتِمَآءِ",
         "translations": {
           "it.karamati": "Su di te effonda senza sosta la pace e l'onore Colui (Allah) che per mezzo tuo ha magnificato la gente del turbante.",
           "en.karamati": "May He (Allah) who through you exalted the people of the turban pour upon you unceasingly peace and honour.",
@@ -1025,7 +1025,7 @@
         "number": 12,
         "verseFrom": 23,
         "verseTo": 24,
-        "text": "ذَوِى الْعُقُولِ نَهْجَ الرَّسُولِ ۞ مَاحِى الْغُفُولِ  مَاحِى الْخَفَآءِ",
+        "text": "ذَوِى الْعُقُولِ نَهْجَ الرَّسُولِ ۞ مَاحِى الْغُفُولِ مَاحِى الْخَفَآءِ",
         "translations": {
           "it.karamati": "(sulla) gente dell'intelletto, sulla via del Messaggero, che cancella la distrazione, che cancella l'occultamento,",
           "en.karamati": "(over) the people of intellect, on the path of the Messenger, effacer of heedlessness, effacer of concealment,",
@@ -1145,7 +1145,7 @@
         "number": 22,
         "verseFrom": 43,
         "verseTo": 44,
-        "text": "مَاحِى الْخَطَايَا بَادِ الْعَطَايَا ۞ هَادِى الْبَرَايَا بِلَا غَلَاءِ",
+        "text": "مَاحِى الْخَطَايَا بَادِى الْعَطَايَا ۞ هَادِى الْبَرَايَا بِلَا غَلَاءِ",
         "translations": {
           "it.karamati": "Egli cancella le colpe, manifesta i doni, guida le creature, senza eccesso.",
           "en.karamati": "He erases sins, makes gifts manifest, guides the creatures, without excess.",
@@ -1157,11 +1157,11 @@
         "number": 23,
         "verseFrom": 45,
         "verseTo": 46,
-        "text": "لَهُ الْبَرَاعَهْ لَهُ الشَّفَاعَهْ ۞ لَهُ الْجَمَاعَهْ حَاوِى ارْتِقَآءِ",
+        "text": "لَهُ الْبَرَاعَهْ لَهُ الشَّفَاعَهْ ۞ لَهُ جَمَاعَهْ حَاوِى ارْتِقَآءِ",
         "translations": {
-          "it.karamati": "A lui l'eccellenza, a lui l'Intercessione (ash-shafāʿa), a lui la Comunità; egli racchiude ogni ascesa.",
-          "en.karamati": "His is excellence, his the Intercession (ash-shafāʿa), his the Community; he encompasses every ascent.",
-          "fr.karamati": "À lui l'excellence, à lui l'Intercession (ash-shafāʿa), à lui la Communauté ; il réunit toute ascension."
+          "it.karamati": "A lui l'eccellenza, a lui l'Intercessione (ash-shafāʿa), a lui una Comunità; egli racchiude ogni ascesa.",
+          "en.karamati": "His is excellence, his the Intercession (ash-shafāʿa), his a Community; he encompasses every ascent.",
+          "fr.karamati": "À lui l'excellence, à lui l'Intercession (ash-shafāʿa), à lui une Communauté ; il réunit toute ascension."
         },
         "appNumber": 79
       },
@@ -1241,7 +1241,7 @@
         "number": 30,
         "verseFrom": 59,
         "verseTo": 60,
-        "text": "غُنْمُ فَقِيرَ جَبْرُ كَسِيرَ ۞ صِيتُ حَقِيرَ بَاغِى وِقَآءِ",
+        "text": "غُنْمُ فَقِيرِ جَبْرُ كَسِيرِ ۞ صِيتُ حَقِيرِ بَاغِى وِقَآءِ",
         "translations": {
           "it.karamati": "Bottino del povero, sostegno di chi è spezzato, fama dell'umile, per chi cerca protezione.",
           "en.karamati": "Spoil of the poor, mender of the broken, renown of the lowly, for whoever seeks protection.",
@@ -1289,7 +1289,7 @@
         "number": 34,
         "verseFrom": 67,
         "verseTo": 68,
-        "text": "لَهُ الْخِطَابِى بَعْدَ مَتَابِى ۞ مِنْ كُلِّ عَابِ مَعَ الْمَضَآءِ",
+        "text": "لَهُ خِطَابِى بَعْدَ مَتَابِى ۞ مِنْ كُلِّ عَابِ مَعَ الْمَضَآءِ",
         "translations": {
           "it.karamati": "A lui si rivolge la mia parola, dopo il mio pentimento da ogni difetto, con ferma risolutezza.",
           "en.karamati": "To him my words are addressed, after my repentance from every fault, with firm resolve.",
@@ -1397,7 +1397,7 @@
         "number": 43,
         "verseFrom": 85,
         "verseTo": 86,
-        "text": "فَكَيْفَ أَحْوِى مَدْحًا لِمُحْيِى ۞ وَالْمَدْحُ مُعْىِ لِلْعُقَلَآءِ",
+        "text": "فَكَيْفَ أَحْوِى مَدْحًا لِمُحْيِ ۞ وَالْمَدْحُ مُعْىِ لِلْعُقَلَآءِ",
         "translations": {
           "it.karamati": "Come potrei dunque abbracciare la lode di colui (Muḥammad) che dà vita (ai cuori), quando la sua lode estenua perfino i saggi?",
           "en.karamati": "How then could I encompass the praise of him (Muḥammad) who gives life (to hearts), when his praise exhausts even the wise?",
@@ -1433,11 +1433,11 @@
         "number": 46,
         "verseFrom": 91,
         "verseTo": 92,
-        "text": "مَاحِى عُيُوبِى مُبْدِى غُيُوبِى ۞ مُنْقِى جُيُوبِى مِنَ الطَّخَآءِ",
+        "text": "مَاحِى الْعُيُوبِ مُبْدِى الْغُيُوبِ ۞ مُنْقِى الْجُيُوبِ مِنَ الطَّخَآءِ",
         "translations": {
-          "it.karamati": "Egli cancella i miei difetti, svela i misteri a me celati, purifica il mio intimo dall'oscurità.",
-          "en.karamati": "He erases my faults, unveils the mysteries hidden from me, cleanses my inmost being of darkness.",
-          "fr.karamati": "Il efface mes défauts, dévoile les mystères qui me sont cachés, purifie mon intime de l'obscurité."
+          "it.karamati": "Egli cancella i difetti, svela i misteri celati, purifica gli animi dall'oscurità.",
+          "en.karamati": "He erases faults, unveils hidden mysteries, cleanses hearts of darkness.",
+          "fr.karamati": "Il efface les défauts, dévoile les mystères cachés, purifie les cœurs de l'obscurité."
         },
         "appNumber": 102
       },
@@ -1445,11 +1445,11 @@
         "number": 47,
         "verseFrom": 93,
         "verseTo": 94,
-        "text": "مُسْدِى أَيَادِى مُرْدِى أَعَادِى ۞ مُعْطِى مُرَادِى مَعَ الرَّخَآءِ",
+        "text": "مُسْدِى الْأَيَادِى مُرْدِى الْأَعَادِى ۞ مُعْطِى الْمُرَادِ مَعَ الرَّخَآءِ",
         "translations": {
-          "it.karamati": "Egli dispensa benefici, abbatte i miei nemici, concede ciò che desidero, nell'agiatezza.",
-          "en.karamati": "He bestows benefits, fells my enemies, grants what I desire, in ease.",
-          "fr.karamati": "Il dispense les bienfaits, terrasse mes ennemis, accorde ce que je désire, dans l'aisance."
+          "it.karamati": "Egli dispensa i benefici, abbatte i nemici, concede ciò che si desidera, nell'agiatezza.",
+          "en.karamati": "He bestows benefits, fells enemies, grants what is desired, in ease.",
+          "fr.karamati": "Il dispense les bienfaits, terrasse les ennemis, accorde ce que l'on désire, dans l'aisance."
         },
         "appNumber": 103
       },
@@ -1541,7 +1541,7 @@
         "number": 55,
         "verseFrom": 109,
         "verseTo": 110,
-        "text": "مُسْدِى الْخُيُورِ إِلَى الْقُصُورِ ۞ بَادِى النُّصُورِ  بَادِى الْبَهَآءِ",
+        "text": "مُسْدِى الْخُيُورِ إِلَى الْقُصُورِ ۞ بَادِى النُّصُورِ بَادِى الْبَهَآءِ",
         "translations": {
           "it.karamati": "Egli dispensa i beni fin nei palazzi, è manifesto nelle vittorie, è manifesto nello splendore.",
           "en.karamati": "He bestows good things even upon the palaces, he is manifest in victories, he is manifest in splendour.",

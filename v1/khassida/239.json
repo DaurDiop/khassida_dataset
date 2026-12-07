@@ -1,0 +1,566 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 239,
+    "name": "Tanwiirus Suduur",
+    "transliterationName": "Tanwiirus Suduur",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "رَبَّ الْوَرَى لَكَ الْمَحَامِدُ فَصَلّْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "عَلَى الَّذِى مَنِ اكْتَفَى بِهِ وَصَلْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "بُغْيَةِ هِمَّتِى وَأَقْصَى مَطْلَبِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "مُحَمَّدٍ وَسِيلَتِى لِأَرَبِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "بِئَالِهِ وَالصَّحْبِ أَهْلِ الْقَدْرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "وَالتَّابِعِينَ وَاشْرَحَنْ لِّى صَدْرِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "أَمْرِىَ يَسِّرْ لِى وَزِدْنِى عِلْمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "حَتَّى أَرَى عَلَامَةً خِضَمَّا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "شَكَوْتُ كَوْنِىَ بَلِدًا نَّاسِيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "إِلَيْكَ يَابَرُّ فَكُنْ لِّى هَادِيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "رَقِّ حِجَاىَ لِدَقَآئِقِ الْعُلُومْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "وَلِلْغَوَامِضِ وَصَيِّرْنِى فَهِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "حَتَّى أُشَاهِدَ الَّذِى قَدْ كَمُنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "مِنْ عِلْمِكَ النَّافِعِ ذَالِكَ الْمُنَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "لِىَ افْتَحَنْ أَبْوَابَ حِكْمَتِكَ يَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "فَتَّاحُ فَتْحًا قَدْ يُقِلُّ مِثْلِيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "يَابَرُّ يَاعَلِيمُ يَامُنَوِّرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "قَلْبِىَ نُورٌ أَوْأُرَى مَا يُبْصِرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "صَفِّ فُؤَادِىَ لِكَىْ يَّفَظَ مَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "نَزَّلْتَهُ عَلَى إِمَامِ الْكُرَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "دَعَوْتُكَ اللَّهُمَّ أَنْ تُصَلِّيَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "عَلَيْهِ فِى الْغُرِّ الصِّحَابِ الْأَصْفِيَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "رَبِّ أَجِبْ وَلَا تَرُدَّ دَعْوَتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "بِجَاهِ خَيْرِ الْمُرْسَلِينَ قُدْوَتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "يَسِّرْ لِىَ الْعُزْلَةَ وَالتَّعَلُّمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "وَالْحِفْظَ وَالتَّرْتِيلَ وَالتَّفَهُّمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "وَثِقْتُ فِى السِّرِّ وَفِى الْأَعْلَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "بِكَ وَبِالْمَاحِى وَبِالْقُرْءَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "يَسِّرْ لِىَ الْعَسِيرَ وَالْيَسِيرَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "وَرُضْ لِىَ الصِّعَابَ يَاقَدِيرَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "سُقْنِى لِمَا يَسُوقُنِى إِلَيْكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "وَلِىَ هَبْ تَوَكُّلًا عَلَيْكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "سُقْنِى إِلَى الْعُلُومِ وَالْعِبَادَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "وَلِلْعُبُودِيَّةِ وَالسَّعَادَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "رَقِّ إِلَى أَعْلَى الْمَعَالِى هِمَّتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "تَفَضُّلًا وَعَظِّمَنَّ قِسْمَتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "لَكَ إِلَاهِى ظَاهِرِى وَبَاطِنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "فَأَصْلِحِ الْجَمِيعَ بِالْمَحَاسِنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "يَامَنْ يُّلَيِّنُ الْحَدِيدَ لَيِّنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "قَلْبِى وَكُفَّ عَنْهُ كُلَّ دَرَنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "أَجِبْ بِّجَاهِ الْمُصْطَفَى الْمُنْتَخَبِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "سَيِّدِ كُلِّ عَجَمٍ وَعَرَبِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "مُحَمَّدٍ سَلِيلِ عَبْدِ اللَّهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "سِرَاجِ كُلِّ عَابِدٍ أَوَّاهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "رَبِّ عَلَيْهِ صَلِّ ثُمَّ سَلِّمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "وَءَالِهِ وَصَحْبِهِ وَكَرِّمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "يَامَنْ مَّتِى تَقُلْ لِّأَمْرٍ كُنْ يَّكُنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "خَاطِبْ قَضَآءَ حَاجَتِى بِلَفْظِ كُنِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "رَبَّ الْوَرَى لَكَ الْمَحَامِدُ فَصَلّْ ۞ عَلَى الَّذِى مَنِ اكْتَفَى بِهِ وَصَلْ",
+        "translations": {
+          "it.karamati": "O Signore delle creature, a Te le lodi: benedici dunque colui per mezzo del quale chi se ne accontenta giunge (alla meta),",
+          "en.karamati": "O Lord of creatures, Yours are the praises: so bless him through whom whoever is content with him arrives (at the goal),",
+          "fr.karamati": "Ô Seigneur des créatures, à Toi les louanges : bénis donc celui par qui quiconque s'en contente parvient (au but),"
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "بُغْيَةِ هِمَّتِى وَأَقْصَى مَطْلَبِى ۞ مُحَمَّدٍ وَسِيلَتِى لِأَرَبِى",
+        "translations": {
+          "it.karamati": "oggetto della mia aspirazione e mia richiesta estrema, Muḥammad, mio mezzo (d'accesso) al mio bisogno,",
+          "en.karamati": "the aim of my aspiration and my utmost request, Muḥammad, my means (of access) to my need,",
+          "fr.karamati": "objet de mon aspiration et ma requête ultime, Muḥammad, mon moyen (d'accès) à mon besoin,"
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "بِئَالِهِ وَالصَّحْبِ أَهْلِ الْقَدْرِ ۞ وَالتَّابِعِينَ وَاشْرَحَنْ لِّى صَدْرِى",
+        "translations": {
+          "it.karamati": "con la sua Famiglia e i Compagni, gente di alto rango, e i Successori (Tābiʿūn); e apri il mio petto (Corano 20:25),",
+          "en.karamati": "with his Family and the Companions, people of high rank, and the Successors (Tābiʿūn); and expand my breast (Qurʾān 20:25),",
+          "fr.karamati": "avec sa Famille et les Compagnons, gens de haut rang, et les Successeurs (Tābiʿūn) ; et ouvre ma poitrine (Coran 20:25),"
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "أَمْرِىَ يَسِّرْ لِى وَزِدْنِى عِلْمَا ۞ حَتَّى أَرَى عَلَامَةً خِضَمَّا",
+        "translations": {
+          "it.karamati": "rendimi facile la mia causa (Corano 20:26) e accrescimi in scienza (Corano 20:114), finché io sia visto dottissimo, (un mare) immenso.",
+          "en.karamati": "ease my affair for me (Qurʾān 20:26) and increase me in knowledge (Qurʾān 20:114), until I am seen most learned, (an ocean) vast.",
+          "fr.karamati": "facilite-moi mon affaire (Coran 20:26) et accrois-moi en science (Coran 20:114), jusqu'à ce que je sois vu très savant, (une mer) immense."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "شَكَوْتُ كَوْنِىَ بَلِدًا نَّاسِيَا ۞ إِلَيْكَ يَابَرُّ فَكُنْ لِّى هَادِيَا",
+        "translations": {
+          "it.karamati": "Mi sono lamentato di essere tardo e smemorato presso di Te, o Benefico (Al-Barr): sii dunque per me guida.",
+          "en.karamati": "I have complained of being dull and forgetful to You, O Kind One (Al-Barr): so be for me a guide.",
+          "fr.karamati": "Je me suis plaint d'être lent d'esprit et oublieux auprès de Toi, ô Bienfaisant (Al-Barr) : sois donc pour moi un guide."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "رَقِّ حِجَاىَ لِدَقَآئِقِ الْعُلُومْ ۞ وَلِلْغَوَامِضِ وَصَيِّرْنِى فَهِيمْ",
+        "translations": {
+          "it.karamati": "Eleva il mio intelletto alle sottigliezze delle scienze e ai (loro) misteri, e rendimi perspicace,",
+          "en.karamati": "Raise my intellect to the subtleties of the sciences and to (their) mysteries, and make me discerning,",
+          "fr.karamati": "Élève mon intelligence aux subtilités des sciences et à (leurs) mystères, et rends-moi perspicace,"
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "حَتَّى أُشَاهِدَ الَّذِى قَدْ كَمُنَا ۞ مِنْ عِلْمِكَ النَّافِعِ ذَالِكَ الْمُنَى",
+        "translations": {
+          "it.karamati": "finché io contempli ciò che è celato della Tua scienza giovevole: questo è il (mio) desiderio.",
+          "en.karamati": "until I behold what is hidden of Your beneficial knowledge: that is (my) wish.",
+          "fr.karamati": "jusqu'à ce que je contemple ce qui est caché de Ta science profitable : tel est (mon) désir."
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "لِىَ افْتَحَنْ أَبْوَابَ حِكْمَتِكَ يَا ۞ فَتَّاحُ فَتْحًا قَدْ يُقِلُّ مِثْلِيَا",
+        "translations": {
+          "it.karamati": "Aprimi le porte della Tua saggezza, o Colui che apre (Al-Fattāḥ), con un'apertura che sollevi uno come me.",
+          "en.karamati": "Open for me the doors of Your wisdom, O Opener (Al-Fattāḥ), with an opening that lifts up one like me.",
+          "fr.karamati": "Ouvre-moi les portes de Ta sagesse, ô Celui qui ouvre (Al-Fattāḥ), d'une ouverture qui élève quelqu'un comme moi."
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "يَابَرُّ يَاعَلِيمُ يَامُنَوِّرُ ۞ قَلْبِىَ نُورٌ أَوْأُرَى مَا يُبْصِرُ",
+        "translations": {
+          "it.karamati": "O Benefico, o Sapiente (Al-ʿAlīm), o Illuminatore: il mio cuore sia luce, oppure mi sia mostrato ciò che esso scorge.",
+          "en.karamati": "O Kind One, O All-Knowing (Al-ʿAlīm), O Illuminator: let my heart be light, or let me be shown what it discerns.",
+          "fr.karamati": "Ô Bienfaisant, ô Omniscient (Al-ʿAlīm), ô Illuminateur : que mon cœur soit lumière, ou qu'il me soit montré ce qu'il discerne."
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "صَفِّ فُؤَادِىَ لِكَىْ يَّفَظَ مَا ۞ نَزَّلْتَهُ عَلَى إِمَامِ الْكُرَمَا",
+        "translations": {
+          "it.karamati": "Rendi limpido il mio cuore affinché custodisca (a memoria) ciò che hai fatto discendere sulla guida (Imām) dei nobili.",
+          "en.karamati": "Make my heart pure so that it may preserve (by heart) what You sent down upon the leader (Imām) of the noble.",
+          "fr.karamati": "Rends limpide mon cœur afin qu'il garde (en mémoire) ce que Tu as fait descendre sur le guide (Imām) des nobles."
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "دَعَوْتُكَ اللَّهُمَّ أَنْ تُصَلِّيَا ۞ عَلَيْهِ فِى الْغُرِّ الصِّحَابِ الْأَصْفِيَآ",
+        "translations": {
+          "it.karamati": "Ti ho invocato, o Allah, perché Tu lo benedica, insieme ai luminosi Compagni, i puri.",
+          "en.karamati": "I have called upon You, O Allah, that You bless him, among the radiant Companions, the pure.",
+          "fr.karamati": "Je T'ai invoqué, ô Allah, afin que Tu le bénisses, avec les lumineux Compagnons, les purs."
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "رَبِّ أَجِبْ وَلَا تَرُدَّ دَعْوَتِى ۞ بِجَاهِ خَيْرِ الْمُرْسَلِينَ قُدْوَتِى",
+        "translations": {
+          "it.karamati": "Signore, esaudisci e non respingere la mia invocazione, per il prestigio del migliore degli Inviati, mio modello.",
+          "en.karamati": "Lord, answer and do not reject my supplication, by the rank of the best of Messengers, my model.",
+          "fr.karamati": "Seigneur, exauce et ne repousse pas mon invocation, par le prestige du meilleur des Envoyés, mon modèle."
+        }
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "يَسِّرْ لِىَ الْعُزْلَةَ وَالتَّعَلُّمَا ۞ وَالْحِفْظَ وَالتَّرْتِيلَ وَالتَّفَهُّمَا",
+        "translations": {
+          "it.karamati": "Rendimi facili il ritiro e l'apprendimento, la memorizzazione, la recitazione salmodiata e la comprensione.",
+          "en.karamati": "Make easy for me seclusion and learning, memorisation, measured recitation and understanding.",
+          "fr.karamati": "Facilite-moi la retraite et l'apprentissage, la mémorisation, la récitation psalmodiée et la compréhension."
+        }
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "وَثِقْتُ فِى السِّرِّ وَفِى الْأَعْلَانِ ۞ بِكَ وَبِالْمَاحِى وَبِالْقُرْءَانِ",
+        "translations": {
+          "it.karamati": "Ho riposto fiducia, nel segreto e nel palese, in Te, nel Cancellatore e nel Corano.",
+          "en.karamati": "I have put my trust, in secret and in public, in You, in the Effacer and in the Qurʾān.",
+          "fr.karamati": "J'ai placé ma confiance, dans le secret et dans le public, en Toi, en l'Effaceur et dans le Coran."
+        }
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "يَسِّرْ لِىَ الْعَسِيرَ وَالْيَسِيرَا ۞ وَرُضْ لِىَ الصِّعَابَ يَاقَدِيرَا",
+        "translations": {
+          "it.karamati": "Rendimi facile il difficile e il facile, e doma per me le asperità, o Potente (Al-Qadīr).",
+          "en.karamati": "Make easy for me the hard and the easy, and tame hardships for me, O All-Powerful (Al-Qadīr).",
+          "fr.karamati": "Facilite-moi le difficile et le facile, et dompte pour moi les difficultés, ô Puissant (Al-Qadīr)."
+        }
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "سُقْنِى لِمَا يَسُوقُنِى إِلَيْكَا ۞ وَلِىَ هَبْ تَوَكُّلًا عَلَيْكَا",
+        "translations": {
+          "it.karamati": "Conducimi a ciò che mi conduce a Te, e donami la fiducia in Te.",
+          "en.karamati": "Lead me to what leads me to You, and grant me trust in You.",
+          "fr.karamati": "Conduis-moi vers ce qui me conduit à Toi, et donne-moi la confiance en Toi."
+        }
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "سُقْنِى إِلَى الْعُلُومِ وَالْعِبَادَهْ ۞ وَلِلْعُبُودِيَّةِ وَالسَّعَادَهْ",
+        "translations": {
+          "it.karamati": "Conducimi alle scienze e all'adorazione, alla servitù (verso di Te) e alla felicità.",
+          "en.karamati": "Lead me to the sciences and to worship, to servanthood (towards You) and to happiness.",
+          "fr.karamati": "Conduis-moi aux sciences et à l'adoration, à la servitude (envers Toi) et au bonheur."
+        }
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "رَقِّ إِلَى أَعْلَى الْمَعَالِى هِمَّتِى ۞ تَفَضُّلًا وَعَظِّمَنَّ قِسْمَتِى",
+        "translations": {
+          "it.karamati": "Eleva alle più alte sommità la mia aspirazione, per (Tua) grazia, e rendi grande la mia parte.",
+          "en.karamati": "Raise my aspiration to the highest summits, by (Your) grace, and make my portion great.",
+          "fr.karamati": "Élève vers les plus hauts sommets mon aspiration, par (Ta) grâce, et rends grande ma part."
+        }
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "لَكَ إِلَاهِى ظَاهِرِى وَبَاطِنِى ۞ فَأَصْلِحِ الْجَمِيعَ بِالْمَحَاسِنِ",
+        "translations": {
+          "it.karamati": "A Te, mio Dio, (appartengono) il mio esteriore e il mio interiore: risana dunque l'insieme con le virtù.",
+          "en.karamati": "To You, my God, (belong) my outward and my inward: so set the whole right with virtues.",
+          "fr.karamati": "À Toi, mon Dieu, (appartiennent) mon extérieur et mon intérieur : amende donc le tout par les vertus."
+        }
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "يَامَنْ يُّلَيِّنُ الْحَدِيدَ لَيِّنِ ۞ قَلْبِى وَكُفَّ عَنْهُ كُلَّ دَرَنِ",
+        "translations": {
+          "it.karamati": "O Tu che rendi malleabile il ferro (cf. Corano 34:10), rendi malleabile il mio cuore e allontana da esso ogni sozzura.",
+          "en.karamati": "O You Who make iron soft (cf. Qurʾān 34:10), make my heart soft and keep every stain away from it.",
+          "fr.karamati": "Ô Toi qui rends malléable le fer (cf. Coran 34:10), rends malléable mon cœur et écarte de lui toute souillure."
+        }
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "أَجِبْ بِّجَاهِ الْمُصْطَفَى الْمُنْتَخَبِ ۞ سَيِّدِ كُلِّ عَجَمٍ وَعَرَبِ",
+        "translations": {
+          "it.karamati": "Esaudisci, per il prestigio dell'Eletto, il Prescelto, signore di ogni non arabo e arabo,",
+          "en.karamati": "Answer, by the rank of the Chosen One, the Elect, master of every non-Arab and Arab,",
+          "fr.karamati": "Exauce, par le prestige de l'Élu, le Choisi, maître de tout non-Arabe et Arabe,"
+        }
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "مُحَمَّدٍ سَلِيلِ عَبْدِ اللَّهِ ۞ سِرَاجِ كُلِّ عَابِدٍ أَوَّاهِ",
+        "translations": {
+          "it.karamati": "Muḥammad, figlio di ʿAbd Allāh, lampada di ogni adoratore che geme (di contrizione).",
+          "en.karamati": "Muḥammad, son of ʿAbd Allāh, lamp of every worshipper who sighs (in contrition).",
+          "fr.karamati": "Muḥammad, fils de ʿAbd Allāh, lampe de tout adorateur qui gémit (de contrition)."
+        }
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "رَبِّ عَلَيْهِ صَلِّ ثُمَّ سَلِّمَا ۞ وَءَالِهِ وَصَحْبِهِ وَكَرِّمَا",
+        "translations": {
+          "it.karamati": "Signore, benedicilo e poi salutalo con pace, lui, la sua Famiglia e i suoi Compagni, e onorali.",
+          "en.karamati": "Lord, bless him and then greet him with peace, him, his Family and his Companions, and honour them.",
+          "fr.karamati": "Seigneur, bénis-le puis salue-le de paix, lui, sa Famille et ses Compagnons, et honore-les."
+        }
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "يَامَنْ مَّتِى تَقُلْ لِّأَمْرٍ كُنْ يَّكُنْ ۞ خَاطِبْ قَضَآءَ حَاجَتِى بِلَفْظِ كُنِ",
+        "translations": {
+          "it.karamati": "O Tu che, quando dici a una cosa «Sii», essa è: rivolgiti al compimento del mio bisogno con la parola «Sii».",
+          "en.karamati": "O You Who, when You say to a thing \"Be\", it is: address the fulfilment of my need with the word \"Be\".",
+          "fr.karamati": "Ô Toi qui, lorsque Tu dis à une chose « Sois », elle est : adresse-Toi à l'accomplissement de mon besoin par la parole « Sois »."
+        }
+      }
+    ]
+  }
+}

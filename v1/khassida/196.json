@@ -1,0 +1,998 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 196,
+    "name": "Akhiru Zaman 2",
+    "transliterationName": "Akhiru Zaman 2",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "رُدُّواْ الْمَظَالِمَ إِلَى الْأَرْبَابِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "قَبْلَ حُضُورِكُمْ لَدَى الْحِسَابِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "كُونُواْ عَلَى الْبَلَآءِ صَابِرِينَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "وَنِعْمَةَ الْإِلَاهِ شَاكِرِينَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "وَجْتَنِبُواْ الْحَسَدَ وَالْبَغْضَآءَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "سُخْرِيَّةً وَالْفَخْرَ وَالشَّحْنَآءَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "وَأَوْقِعُواْ الصَّلَاةَ فِى الْجَمَاعَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "نِلْتُمْ كَرَامَةً مَّعَ الشَّفَاعَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "دُومُواْ عَلَى قَوَاعِدِ الْإِسْلَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "نِلْتُمْ سَلَامَةً لَّدَى الْقِيَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "أَوَّلُهَا التَّوْحِيدُ وَالصَّلَاةُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "وَالْحَجُّ وَالصِّيَامُ وَالزَّكَاةُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "لَا تَنْظُرُواْ إِلَى عُيُوبِ النَّاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "لِأَنَّهُ عَلَامَةُ الْإِفْلَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "نَقُّواْ ثِيَابَكُمْ عَنِ الْأَدْنَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "لِأَنَّهُ مِنْ فِعْلَةِ الْأَكْيَاسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "دُومُواْ أَيَاقَوْمِى عَلَى الطَّهَارَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "وَالرِّجْزَ فَاهْجُورُواْ مَعَ الْغَذَارَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "دُومُواْ أَيَاقَوْمِى عَلَى الْبُرُورِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "لِلْوَالِدَيْنِ جُمْلَةَ الدُّهُورِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "فَلْتَلَمُواْ يَاجُمْلَةَ الْإِخْوَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "بِأَنَّكُمْ فِى ءَاخِرِ الزَّمَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "قَدْ ظَهَرَتْ عَلَامَةُ الْقِيَامَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "لِكُلِّ عَاقِلٍ فَعِ الْعَلَامَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "هَاذَا الزَّمَانُ أَقْبَحُ الزَّمَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "لِكَشْرَةِ الْعِصْيَانِ فِى الْبُلْدَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "وَكَشْرَةِ الْأَمْرَاضِ وَالْأَسْقَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "وَكَشْرَةِ الْمَوْتِ عَلَى الْأَقْوَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "وَكَشْرَةِ الْجَهْلِ مَعَ الْخِيَانَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "وَقِلَّةِ الْوَفَآءِ لِلْأَمَانَهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "وَقِلَّةِ الْحَيَآءِ فِى النِّسْوَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "وَقِلَّةِ الْحَيَآءِ فِى الصِّبْيَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "وَقِلَّةِ الْأَخْيَارِ وَالْأَبْرَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "وَكَشْرَةِ النِّفَاقِ وَالْفُجَّارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "تَعْظِيمُ ذِى مَالٍ وَتَحْقِيرُ الْعَلِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "تَقْدِيمُ جَاهِلٍ وَتَاخِيرُ الْعَلِيمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "هَاذَ الزَّمَانُ زَمَنُ السُّكُوتِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "وَزَمَنُ اللَّزُومِ لِلْبُيُوتِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "وَزَمَنُ الرِّضَا بِدُونِ الْغُوتِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "وَزَمَنُ الزُّهْدِ مَعَ الصُّمُوتِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "وَزَمَنُ الْعُزْلَةِ وَالْفِرَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "إِلَى الْجِبَالِ وَإِلَى الصَّحَارِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "وَمَيْلُ جُلِّ النَّاسِ لِلنَّصْرَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "وَيْلٌ لِّمَنْ مَّالَ إِلَى النَّصْرَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "لَعْنَةُ رَبِّنَا عَلَى النَّصَارَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "بِجَاهِ مَنْ حَجَّ وَمَنْ قَدْ زَارَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "لَعْنَةُ رَبِّنَا عَلَى الْيَهُودِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "بِجَاهِ نُوحٍ صَالِحٍ وَهُودِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "لَعْنَةُ رَبِّنَا عَلَى الْمَجُوسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "بِجَاهِ جَدِّ شَيْخِنَا السَّنُوسِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "لَعْنَةُ رَبِّنَا عَلَى الْكُفَّارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "بِحُرْمَةِ الرَّسُولِ ذِى الْأَنْوَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "وَيْلٌ لِّمَنْ مَّالَ إِلَى الْكُفَّارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "لِكَوْنِهِ صَارَ إِلَى الْبَوَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "وَيْلٌ لِّمَنْ مَّاجَ إِلَى الْأَعْدَآءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "لِكَوْنِهِ صَارَ إِلَى الْبَلَآءِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "الْوَيْلُ كُلُّ الْوَيْلِ لِلنَّصَارَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "مَسْكَنُهُمْ إِلَى الْجَحِيمِ صَارَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "إِنَّ الَّذِى قَدْ سَارَ لِلْكُفَّارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "وَلَمْ يَكُونْ ذَاكَ بِالْإِضْطِرَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "لِطَلَبِ الْجَاهِ أَوِ الْأَمْوَالِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "أَوْ طَلَبِ النُّصْرَةِ وَالنَّوَالِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "فَذَاكَ مُذْمُومٌ لَّدَى الْإَلَاهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "مَعَ رَسُولِهِ بِلَا اشْتِبَاهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 65,
+        "text": "فَلْتَحْذَرُواْ الْكُفَّارَ وَالْأَعْدَاءَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 66,
+        "text": "النَّفْسَ وَالشَّيْطَانَ وَالْهَوَآءَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 67,
+        "text": "وَاجْتَنِبُواْ جِدًّا عَلَى ابْتِدَاعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 68,
+        "text": "دُومُواْ مَدَى الدُّهُورِ بِاتِّبَاعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 69,
+        "text": "وَبِاتِّبَاعِ سُنَّةِ الرَّسُولِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 70,
+        "text": "وَبِابْتِدَاعِ سُنَّةِ الْجَهُولِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 71,
+        "text": "فَلْتُمْسِكُواْ بِسُنَّةِ الْمُخْتَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 72,
+        "text": "وَسُنَّةِ الصَّحَابَةِ الْأَخْيَارِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 73,
+        "text": "وَهَاهُنَا قَدْ تَّمَّتِ الْوَصِيَّهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 74,
+        "text": "شَامِحَةً جَمِيلَةً سَنِيَّهْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 75,
+        "text": "فَسْتَعْمِلُواْ بِهَا أَيَا إِخْوَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 76,
+        "text": "نِلْتُمْ سَلَامَةَ مَعَ الرِّضْوَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 77,
+        "text": "وَالْحَمْدُ لِلَّهِ عَلَى التَّمَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 78,
+        "text": "ثُمَّ السَّلَامَانِ مَدَى الْأَيَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 79,
+        "text": "عَلَى الرَّسُولِ صَاحِبِ الْغَمَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 80,
+        "text": "وَءَالِهِۦ وَصَحْبِهِۦ الْأَعْلَامِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 81,
+        "text": "وَالْمُقْتَدِ بِهِمْ مِنَ الْإِخْوَانِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 82,
+        "text": "مَادَامَتِ الْوَرْقُ مِنَ الْأَغْصَانِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "رُدُّواْ الْمَظَالِمَ إِلَى الْأَرْبَابِ ۞ قَبْلَ حُضُورِكُمْ لَدَى الْحِسَابِ",
+        "translations": {
+          "it.karamati": "Restituite i torti ai loro proprietari prima di presentarvi al rendiconto.",
+          "en.karamati": "Return wrongfully taken things to their owners before you appear at the reckoning.",
+          "fr.karamati": "Restituez les biens injustement pris à leurs propriétaires avant de vous présenter au jugement."
+        },
+        "appNumber": 41
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "كُونُواْ عَلَى الْبَلَآءِ صَابِرِينَا ۞ وَنِعْمَةَ الْإِلَاهِ شَاكِرِينَا",
+        "translations": {
+          "it.karamati": "Siate pazienti nella prova e riconoscenti per la grazia di Dio.",
+          "en.karamati": "Be patient in trial and grateful for the grace of God.",
+          "fr.karamati": "Soyez patients dans l'épreuve et reconnaissants pour la grâce de Dieu."
+        },
+        "appNumber": 42
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "وَجْتَنِبُواْ الْحَسَدَ وَالْبَغْضَآءَا ۞ سُخْرِيَّةً وَالْفَخْرَ وَالشَّحْنَآءَا",
+        "translations": {
+          "it.karamati": "Evitate l'invidia e l'odio, lo scherno, la vanagloria e il rancore.",
+          "en.karamati": "Avoid envy and hatred, mockery, boasting and rancour.",
+          "fr.karamati": "Évitez l'envie et la haine, la moquerie, la vantardise et la rancune."
+        },
+        "appNumber": 43
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "وَأَوْقِعُواْ الصَّلَاةَ فِى الْجَمَاعَهْ ۞ نِلْتُمْ كَرَامَةً مَّعَ الشَّفَاعَهْ",
+        "translations": {
+          "it.karamati": "Compite la preghiera in comunità: otterrete l'onore insieme all'intercessione.",
+          "en.karamati": "Perform the prayer in congregation: you will attain honour together with intercession.",
+          "fr.karamati": "Accomplissez la prière en commun : vous obtiendrez l'honneur avec l'intercession."
+        },
+        "appNumber": 44
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "دُومُواْ عَلَى قَوَاعِدِ الْإِسْلَامِ ۞ نِلْتُمْ سَلَامَةً لَّدَى الْقِيَامِ",
+        "translations": {
+          "it.karamati": "Perseverate nei pilastri dell'Islam: otterrete la salvezza alla Resurrezione.",
+          "en.karamati": "Persist in the pillars of Islam: you will attain safety at the Resurrection.",
+          "fr.karamati": "Persévérez dans les piliers de l'Islam : vous obtiendrez le salut à la Résurrection."
+        },
+        "appNumber": 45
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "أَوَّلُهَا التَّوْحِيدُ وَالصَّلَاةُ ۞ وَالْحَجُّ وَالصِّيَامُ وَالزَّكَاةُ",
+        "translations": {
+          "it.karamati": "Il primo di essi è l'Unicità divina, poi la preghiera, il pellegrinaggio, il digiuno e l'elemosina legale.",
+          "en.karamati": "The first of them is divine Oneness, then prayer, pilgrimage, fasting and the alms-tax.",
+          "fr.karamati": "Le premier d'entre eux est l'Unicité divine, puis la prière, le pèlerinage, le jeûne et l'aumône légale."
+        },
+        "appNumber": 46
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "لَا تَنْظُرُواْ إِلَى عُيُوبِ النَّاسِ ۞ لِأَنَّهُ عَلَامَةُ الْإِفْلَاسِ",
+        "translations": {
+          "it.karamati": "Non guardate ai difetti della gente, poiché ciò è segno di fallimento (spirituale).",
+          "en.karamati": "Do not look at people's faults, for that is a sign of (spiritual) bankruptcy.",
+          "fr.karamati": "Ne regardez pas les défauts des gens, car c'est un signe de faillite (spirituelle)."
+        },
+        "appNumber": 47
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "نَقُّواْ ثِيَابَكُمْ عَنِ الْأَدْنَاسِ ۞ لِأَنَّهُ مِنْ فِعْلَةِ الْأَكْيَاسِ",
+        "translations": {
+          "it.karamati": "Pulite le vostre vesti dalle sozzure, poiché ciò è opera dei sagaci.",
+          "en.karamati": "Cleanse your garments of filth, for that is the act of the discerning.",
+          "fr.karamati": "Nettoyez vos vêtements des souillures, car c'est l'œuvre des sagaces."
+        },
+        "appNumber": 48
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "دُومُواْ أَيَاقَوْمِى عَلَى الطَّهَارَهْ ۞ وَالرِّجْزَ فَاهْجُورُواْ مَعَ الْغَذَارَهْ",
+        "translations": {
+          "it.karamati": "Perseverate, o mio popolo, nella purità, e fuggite l'impurità (cf. Corano 74:5) insieme alla sporcizia.",
+          "en.karamati": "Persist, O my people, in purity, and shun defilement (cf. Qurʾān 74:5) together with filth.",
+          "fr.karamati": "Persévérez, ô mon peuple, dans la pureté, et fuyez l'impureté (cf. Coran 74:5) ainsi que la saleté."
+        },
+        "appNumber": 49
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "دُومُواْ أَيَاقَوْمِى عَلَى الْبُرُورِ ۞ لِلْوَالِدَيْنِ جُمْلَةَ الدُّهُورِ",
+        "translations": {
+          "it.karamati": "Perseverate, o mio popolo, nella pietà filiale verso i genitori, per tutti i tempi.",
+          "en.karamati": "Persist, O my people, in dutifulness to parents, for all time.",
+          "fr.karamati": "Persévérez, ô mon peuple, dans la piété filiale envers les parents, pour tous les temps."
+        },
+        "appNumber": 50
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "فَلْتَلَمُواْ يَاجُمْلَةَ الْإِخْوَانِ ۞ بِأَنَّكُمْ فِى ءَاخِرِ الزَّمَانِ",
+        "translations": {
+          "it.karamati": "Sappiate, o voi tutti fratelli, che siete alla fine dei tempi.",
+          "en.karamati": "Know, O all you brethren, that you are at the end of time.",
+          "fr.karamati": "Sachez, ô vous tous frères, que vous êtes à la fin des temps."
+        },
+        "appNumber": 51
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "قَدْ ظَهَرَتْ عَلَامَةُ الْقِيَامَهْ ۞ لِكُلِّ عَاقِلٍ فَعِ الْعَلَامَهْ",
+        "translations": {
+          "it.karamati": "Il segno della Resurrezione è apparso a ogni uomo assennato: comprendi dunque il segno!",
+          "en.karamati": "The sign of the Resurrection has appeared to every man of sense: so heed the sign!",
+          "fr.karamati": "Le signe de la Résurrection est apparu à tout homme sensé : comprends donc le signe !"
+        },
+        "appNumber": 52
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "هَاذَا الزَّمَانُ أَقْبَحُ الزَّمَانِ ۞ لِكَشْرَةِ الْعِصْيَانِ فِى الْبُلْدَانِ",
+        "translations": {
+          "it.karamati": "Questo tempo è il più brutto dei tempi, per l'abbondanza della disobbedienza nei paesi,",
+          "en.karamati": "This age is the ugliest of ages, for the abundance of disobedience in the lands,",
+          "fr.karamati": "Ce temps est le plus laid des temps, par l'abondance de la désobéissance dans les pays,"
+        },
+        "appNumber": 53
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "وَكَشْرَةِ الْأَمْرَاضِ وَالْأَسْقَامِ ۞ وَكَشْرَةِ الْمَوْتِ عَلَى الْأَقْوَامِ",
+        "translations": {
+          "it.karamati": "per l'abbondanza delle malattie e dei mali, e per l'abbondanza della morte fra le genti,",
+          "en.karamati": "for the abundance of diseases and ailments, and the abundance of death among the peoples,",
+          "fr.karamati": "par l'abondance des maladies et des maux, et par l'abondance de la mort parmi les peuples,"
+        },
+        "appNumber": 54
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "وَكَشْرَةِ الْجَهْلِ مَعَ الْخِيَانَهْ ۞ وَقِلَّةِ الْوَفَآءِ لِلْأَمَانَهْ",
+        "translations": {
+          "it.karamati": "per l'abbondanza dell'ignoranza e del tradimento, e per la scarsità della fedeltà al deposito affidato,",
+          "en.karamati": "for the abundance of ignorance with betrayal, and the scarcity of faithfulness to trusts,",
+          "fr.karamati": "par l'abondance de l'ignorance avec la trahison, et le peu de fidélité au dépôt confié,"
+        },
+        "appNumber": 55
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "وَقِلَّةِ الْحَيَآءِ فِى النِّسْوَانِ ۞ وَقِلَّةِ الْحَيَآءِ فِى الصِّبْيَانِ",
+        "translations": {
+          "it.karamati": "per la scarsità del pudore nelle donne e per la scarsità del pudore nei giovani,",
+          "en.karamati": "for the scarcity of modesty in women and the scarcity of modesty in the young,",
+          "fr.karamati": "par le peu de pudeur chez les femmes et le peu de pudeur chez les jeunes,"
+        },
+        "appNumber": 56
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "وَقِلَّةِ الْأَخْيَارِ وَالْأَبْرَارِ ۞ وَكَشْرَةِ النِّفَاقِ وَالْفُجَّارِ",
+        "translations": {
+          "it.karamati": "per la scarsità dei buoni e dei pii, e per l'abbondanza dell'ipocrisia e dei dissoluti:",
+          "en.karamati": "for the scarcity of the good and the righteous, and the abundance of hypocrisy and the wicked:",
+          "fr.karamati": "par le peu de gens de bien et de pieux, et par l'abondance de l'hypocrisie et des débauchés :"
+        },
+        "appNumber": 57
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "تَعْظِيمُ ذِى مَالٍ وَتَحْقِيرُ الْعَلِيمْ ۞ تَقْدِيمُ جَاهِلٍ وَتَاخِيرُ الْعَلِيمْ",
+        "translations": {
+          "it.karamati": "si onora chi ha ricchezze e si disprezza il sapiente, si pone innanzi l'ignorante e si pone indietro il sapiente.",
+          "en.karamati": "the wealthy are honoured and the learned despised, the ignorant put forward and the learned put back.",
+          "fr.karamati": "on honore celui qui a des richesses et on méprise le savant, on place en avant l'ignorant et en arrière le savant."
+        },
+        "appNumber": 58
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "هَاذَ الزَّمَانُ زَمَنُ السُّكُوتِ ۞ وَزَمَنُ اللَّزُومِ لِلْبُيُوتِ",
+        "translations": {
+          "it.karamati": "Questo tempo è tempo di silenzio, tempo di restare nelle (proprie) case,",
+          "en.karamati": "This age is an age of silence, an age of keeping to one's house,",
+          "fr.karamati": "Ce temps est le temps du silence, le temps de demeurer dans les maisons,"
+        },
+        "appNumber": 59
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "وَزَمَنُ الرِّضَا بِدُونِ الْغُوتِ ۞ وَزَمَنُ الزُّهْدِ مَعَ الصُّمُوتِ",
+        "translations": {
+          "it.karamati": "tempo di accontentarsi di meno del sostentamento, tempo di distacco e di silenzio,",
+          "en.karamati": "an age of being content with less than sustenance, an age of detachment and silence,",
+          "fr.karamati": "le temps de se contenter de moins que la subsistance, le temps du détachement et du silence,"
+        },
+        "appNumber": 60
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "وَزَمَنُ الْعُزْلَةِ وَالْفِرَارِ ۞ إِلَى الْجِبَالِ وَإِلَى الصَّحَارِى",
+        "translations": {
+          "it.karamati": "tempo di ritiro e di fuga verso i monti e verso i deserti.",
+          "en.karamati": "an age of seclusion and flight to the mountains and to the deserts.",
+          "fr.karamati": "le temps de la retraite et de la fuite vers les montagnes et vers les déserts."
+        },
+        "appNumber": 61
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "وَمَيْلُ جُلِّ النَّاسِ لِلنَّصْرَانِ ۞ وَيْلٌ لِّمَنْ مَّالَ إِلَى النَّصْرَانِ",
+        "translations": {
+          "it.karamati": "La maggior parte della gente inclina verso i Cristiani: guai a chi inclina verso i Cristiani!",
+          "en.karamati": "Most people incline towards the Christians: woe to whoever inclines towards the Christians!",
+          "fr.karamati": "La plupart des gens penchent vers les Chrétiens : malheur à qui penche vers les Chrétiens !"
+        },
+        "appNumber": 62
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "لَعْنَةُ رَبِّنَا عَلَى النَّصَارَى ۞ بِجَاهِ مَنْ حَجَّ وَمَنْ قَدْ زَارَا",
+        "translations": {
+          "it.karamati": "La maledizione del nostro Signore sia sui Cristiani, per il prestigio di chi ha compiuto il pellegrinaggio e di chi ha visitato (la Tomba del Profeta).",
+          "en.karamati": "The curse of our Lord be upon the Christians, by the rank of whoever has made the pilgrimage and whoever has visited (the Prophet's Tomb).",
+          "fr.karamati": "La malédiction de notre Seigneur soit sur les Chrétiens, par le prestige de celui qui a accompli le pèlerinage et de celui qui a visité (la Tombe du Prophète)."
+        },
+        "appNumber": 63
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "لَعْنَةُ رَبِّنَا عَلَى الْيَهُودِ ۞ بِجَاهِ نُوحٍ صَالِحٍ وَهُودِ",
+        "translations": {
+          "it.karamati": "La maledizione del nostro Signore sia sugli Ebrei, per il prestigio di Noè, di Ṣāliḥ e di Hūd.",
+          "en.karamati": "The curse of our Lord be upon the Jews, by the rank of Noah, Ṣāliḥ and Hūd.",
+          "fr.karamati": "La malédiction de notre Seigneur soit sur les Juifs, par le prestige de Noé, de Ṣāliḥ et de Hūd."
+        },
+        "appNumber": 64
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "لَعْنَةُ رَبِّنَا عَلَى الْمَجُوسِ ۞ بِجَاهِ جَدِّ شَيْخِنَا السَّنُوسِى",
+        "translations": {
+          "it.karamati": "La maledizione del nostro Signore sia sui Magi, per il prestigio dell'avo del nostro shaykh, as-Sanūsī.",
+          "en.karamati": "The curse of our Lord be upon the Magians, by the rank of the forefather of our shaykh, as-Sanūsī.",
+          "fr.karamati": "La malédiction de notre Seigneur soit sur les Mages, par le prestige de l'aïeul de notre shaykh, as-Sanūsī."
+        },
+        "appNumber": 65
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "لَعْنَةُ رَبِّنَا عَلَى الْكُفَّارِ ۞ بِحُرْمَةِ الرَّسُولِ ذِى الْأَنْوَارِ",
+        "translations": {
+          "it.karamati": "La maledizione del nostro Signore sia sui miscredenti, per la sacralità dell'Inviato, dotato delle luci.",
+          "en.karamati": "The curse of our Lord be upon the unbelievers, by the sanctity of the Messenger, possessed of lights.",
+          "fr.karamati": "La malédiction de notre Seigneur soit sur les mécréants, par la sacralité de l'Envoyé, doté des lumières."
+        },
+        "appNumber": 66
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "وَيْلٌ لِّمَنْ مَّالَ إِلَى الْكُفَّارِ ۞ لِكَوْنِهِ صَارَ إِلَى الْبَوَارِ",
+        "translations": {
+          "it.karamati": "Guai a chi inclina verso i miscredenti, poiché è andato verso la perdizione.",
+          "en.karamati": "Woe to whoever inclines towards the unbelievers, for he has gone towards perdition.",
+          "fr.karamati": "Malheur à qui penche vers les mécréants, car il est allé vers la perdition."
+        },
+        "appNumber": 67
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "وَيْلٌ لِّمَنْ مَّاجَ إِلَى الْأَعْدَآءِ ۞ لِكَوْنِهِ صَارَ إِلَى الْبَلَآءِ",
+        "translations": {
+          "it.karamati": "Guai a chi si è riversato verso i nemici, poiché è andato verso la sventura.",
+          "en.karamati": "Woe to whoever has surged towards the enemies, for he has gone towards affliction.",
+          "fr.karamati": "Malheur à qui s'est porté vers les ennemis, car il est allé vers le malheur."
+        },
+        "appNumber": 68
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "الْوَيْلُ كُلُّ الْوَيْلِ لِلنَّصَارَى ۞ مَسْكَنُهُمْ إِلَى الْجَحِيمِ صَارَا",
+        "translations": {
+          "it.karamati": "Guai, ogni guaio, ai Cristiani: la loro dimora è divenuta l'Inferno.",
+          "en.karamati": "Woe, all woe, to the Christians: their dwelling has become Hell.",
+          "fr.karamati": "Malheur, tout le malheur, aux Chrétiens : leur demeure est devenue l'Enfer."
+        },
+        "appNumber": 69
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "إِنَّ الَّذِى قَدْ سَارَ لِلْكُفَّارِ ۞ وَلَمْ يَكُونْ ذَاكَ بِالْإِضْطِرَارِ",
+        "translations": {
+          "it.karamati": "In verità colui che è andato verso i miscredenti, e ciò non per costrizione,",
+          "en.karamati": "Truly, whoever has gone to the unbelievers, and that not under compulsion,",
+          "fr.karamati": "En vérité celui qui est allé vers les mécréants, et cela non par contrainte,"
+        },
+        "appNumber": 70
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "لِطَلَبِ الْجَاهِ أَوِ الْأَمْوَالِ ۞ أَوْ طَلَبِ النُّصْرَةِ وَالنَّوَالِ",
+        "translations": {
+          "it.karamati": "per cercare prestigio o ricchezze, o per cercare appoggio e doni,",
+          "en.karamati": "seeking rank or wealth, or seeking support and gifts,",
+          "fr.karamati": "pour rechercher le prestige ou les richesses, ou rechercher l'appui et les dons,"
+        },
+        "appNumber": 71
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "فَذَاكَ مُذْمُومٌ لَّدَى الْإَلَاهِ ۞ مَعَ رَسُولِهِ بِلَا اشْتِبَاهِ",
+        "translations": {
+          "it.karamati": "costui è biasimato presso Dio e presso il Suo Inviato, senza dubbio.",
+          "en.karamati": "that one is blameworthy with God and His Messenger, without doubt.",
+          "fr.karamati": "celui-là est blâmé auprès de Dieu et de Son Envoyé, sans doute."
+        },
+        "appNumber": 72
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "فَلْتَحْذَرُواْ الْكُفَّارَ وَالْأَعْدَاءَا ۞ النَّفْسَ وَالشَّيْطَانَ وَالْهَوَآءَا",
+        "translations": {
+          "it.karamati": "Guardatevi dunque dai miscredenti e dai nemici: l'anima (concupiscente), Satana e la passione.",
+          "en.karamati": "Beware, then, of the unbelievers and the enemies: the (lower) soul, Satan and passion.",
+          "fr.karamati": "Gardez-vous donc des mécréants et des ennemis : l'âme (concupiscente), Satan et la passion."
+        },
+        "appNumber": 73
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "وَاجْتَنِبُواْ جِدًّا عَلَى ابْتِدَاعِ ۞ دُومُواْ مَدَى الدُّهُورِ بِاتِّبَاعِ",
+        "translations": {
+          "it.karamati": "Evitate con ogni cura l'innovazione; perseverate, per tutti i tempi, nel seguire (la Sunna),",
+          "en.karamati": "Diligently avoid innovation; persist, for all time, in following (the Sunna),",
+          "fr.karamati": "Évitez avec soin l'innovation ; persévérez, en tout temps, à suivre (la Sunna),"
+        },
+        "appNumber": 74
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "وَبِاتِّبَاعِ سُنَّةِ الرَّسُولِ ۞ وَبِابْتِدَاعِ سُنَّةِ الْجَهُولِ",
+        "translations": {
+          "it.karamati": "con il seguire la Sunna dell'Inviato; e l'innovare è la consuetudine dell'ignorante.",
+          "en.karamati": "following the Sunna of the Messenger; and innovating is the custom of the ignorant.",
+          "fr.karamati": "en suivant la Sunna de l'Envoyé ; et innover est la coutume de l'ignorant."
+        },
+        "appNumber": 75
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "فَلْتُمْسِكُواْ بِسُنَّةِ الْمُخْتَارِ ۞ وَسُنَّةِ الصَّحَابَةِ الْأَخْيَارِ",
+        "translations": {
+          "it.karamati": "Attenetevi dunque alla Sunna del Prescelto e alla Sunna dei Compagni eletti.",
+          "en.karamati": "Hold fast, then, to the Sunna of the Chosen One and the Sunna of the elect Companions.",
+          "fr.karamati": "Attachez-vous donc à la Sunna de l'Élu et à la Sunna des Compagnons élus."
+        },
+        "appNumber": 76
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "وَهَاهُنَا قَدْ تَّمَّتِ الْوَصِيَّهْ ۞ شَامِحَةً جَمِيلَةً سَنِيَّهْ",
+        "translations": {
+          "it.karamati": "E qui si è compiuto il testamento, elevato, bello, sublime.",
+          "en.karamati": "And here the testament is complete, lofty, beautiful, sublime.",
+          "fr.karamati": "Et ici s'est achevé le testament, élevé, beau, sublime."
+        },
+        "appNumber": 77
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "text": "فَسْتَعْمِلُواْ بِهَا أَيَا إِخْوَانِ ۞ نِلْتُمْ سَلَامَةَ مَعَ الرِّضْوَانِ",
+        "translations": {
+          "it.karamati": "Mettetelo dunque in pratica, o fratelli: otterrete la salvezza insieme al compiacimento (divino).",
+          "en.karamati": "So put it into practice, O brethren: you will attain safety together with (divine) good pleasure.",
+          "fr.karamati": "Mettez-le donc en pratique, ô frères : vous obtiendrez le salut avec l'agrément (divin)."
+        },
+        "appNumber": 78
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "text": "وَالْحَمْدُ لِلَّهِ عَلَى التَّمَامِ ۞ ثُمَّ السَّلَامَانِ مَدَى الْأَيَامِ",
+        "translations": {
+          "it.karamati": "La lode appartiene ad Allah per il compimento, poi i due saluti di pace, per tutti i giorni,",
+          "en.karamati": "Praise belongs to Allah for the completion, then the two greetings of peace, for all days,",
+          "fr.karamati": "La louange appartient à Allah pour l'achèvement, puis les deux saluts de paix, pour tous les jours,"
+        },
+        "appNumber": 79
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "text": "عَلَى الرَّسُولِ صَاحِبِ الْغَمَامِ ۞ وَءَالِهِۦ وَصَحْبِهِۦ الْأَعْلَامِ",
+        "translations": {
+          "it.karamati": "sull'Inviato, il compagno della nube, e sulla sua Famiglia e i suoi Compagni illustri,",
+          "en.karamati": "upon the Messenger, the companion of the cloud, and upon his Family and his illustrious Companions,",
+          "fr.karamati": "sur l'Envoyé, le compagnon du nuage, et sur sa Famille et ses Compagnons illustres,"
+        },
+        "appNumber": 80
+      },
+      {
+        "number": 41,
+        "verseFrom": 81,
+        "verseTo": 82,
+        "text": "وَالْمُقْتَدِ بِهِمْ مِنَ الْإِخْوَانِ ۞ مَادَامَتِ الْوَرْقُ مِنَ الْأَغْصَانِ",
+        "translations": {
+          "it.karamati": "e su chi, tra i fratelli, segue il loro esempio, finché le colombe (canteranno) sui rami.",
+          "en.karamati": "and upon whoever among the brethren follows their example, as long as the doves (coo) upon the branches.",
+          "fr.karamati": "et sur celui qui, parmi les frères, suit leur exemple, tant que les colombes (chanteront) sur les branches."
+        },
+        "appNumber": 81
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 210,
+    "name": "Kufiitu",
+    "transliterationName": "Kufiitu",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Sono stato preservato da ogni danno, o Allah, per il segreto di «Non vi è dio se non Allah»."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Concedimi il mio intento come io lo desidero, per il segreto di «Non vi è dio se non Allah»."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Rendimi facile il difficile come io lo desidero, per il segreto di «Non vi è dio se non Allah»."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Sul Profeta, l'Eletto, o Allah, invia la benedizione con «Non vi è dio se non Allah»."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "(Sia) la benedizione dell'Arricchente (Al-Mughnī), con la pace di Allah, per il segreto di «Non vi è dio se non Allah»."
+      }
+    ]
+  }
+}
