@@ -1,0 +1,43 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 212,
+    "name": "Laa Takhaf",
+    "transliterationName": "Laa Takhaf",
+    "meter": null,
+    "edition": "fr.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "À l'Élu j'ai conduit des louanges qui renferment la rectitude ; que le bénisse Celui qui par lui a donné le secours."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Allah l'a rendu excellent par l'aspect et l'a rendu grand par le caractère ; par lui Il a détourné vers d'autres que nous celui qui nous enviait."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Le salut de paix de Celui qui m'a préservé de toute corruption (soit) sur l'intercesseur qui m'a préservé de tout ce qui s'est corrompu."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Les biens de mon Seigneur se sont dirigés vers moi, pour les Jardins, par lui ; et Allah a rendu limpides pour moi les subsistances et le pays."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "Ma vie a triomphé parce qu'Allah est pour moi à jamais : Il a protégé ma famille et préservé le corps et l'âme."
+      }
+    ]
+  }
+}

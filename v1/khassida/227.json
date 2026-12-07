@@ -1,0 +1,83 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 227,
+    "name": "Nafahani",
+    "transliterationName": "Nafahani",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "نَفَعَنِى مَنْ لَّمْ يَكُنْ بِوَلَدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "وَلَا بِوَالِدٍ فَطَابَ خَلَدِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "عَلَى الَّذِى وُلِدَ خَيْرَ وَلَدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "وَخَيْرَ وَالِدِ بِخَيْرِ بَلَدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "بِئَالِهِۦ وَصَحْبِهِۦ وَالْحُمَّدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "صَلَاةُ ذِى الْعَرْشِ الْعَظِيمِ الصَّمَدِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "نَفَعَنِى مَنْ لَّمْ يَكُنْ بِوَلَدِ ۞ وَلَا بِوَالِدٍ فَطَابَ خَلَدِى",
+        "translations": {
+          "it.karamati": "Mi ha giovato Colui che non è figlio né padre (cf. Corano 112:3), e così il mio animo si è rasserenato.",
+          "en.karamati": "He has benefited me Who is neither son nor father (cf. Qurʾān 112:3), and so my soul has found peace.",
+          "fr.karamati": "M'a été profitable Celui qui n'est ni fils ni père (cf. Coran 112:3), et ainsi mon âme s'est apaisée."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "عَلَى الَّذِى وُلِدَ خَيْرَ وَلَدِ ۞ وَخَيْرَ وَالِدِ بِخَيْرِ بَلَدِ",
+        "translations": {
+          "it.karamati": "Su colui che è nato come il migliore dei figli e il migliore dei padri, nel migliore dei paesi (Mecca),",
+          "en.karamati": "Upon him who was born the best of sons and the best of fathers, in the best of lands (Mecca),",
+          "fr.karamati": "Sur celui qui est né le meilleur des fils et le meilleur des pères, dans le meilleur des pays (La Mecque),"
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "بِئَالِهِۦ وَصَحْبِهِۦ وَالْحُمَّدِ ۞ صَلَاةُ ذِى الْعَرْشِ الْعَظِيمِ الصَّمَدِ",
+        "translations": {
+          "it.karamati": "con la sua Famiglia, i suoi Compagni e coloro che lodano, (sia) la benedizione del Signore del Trono immenso, l'Assoluto (Aṣ-Ṣamad).",
+          "en.karamati": "with his Family, his Companions and those who praise, (be) the blessing of the Lord of the mighty Throne, the Self-Sufficient (Aṣ-Ṣamad).",
+          "fr.karamati": "avec sa Famille, ses Compagnons et ceux qui louent, (soit) la bénédiction du Seigneur du Trône immense, l'Absolu (Aṣ-Ṣamad)."
+        }
+      }
+    ]
+  }
+}

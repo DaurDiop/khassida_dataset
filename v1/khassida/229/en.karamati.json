@@ -1,0 +1,237 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 229,
+    "name": "Qul Huwa Laahu 2",
+    "transliterationName": "Qul Huwa Laahu 2",
+    "meter": null,
+    "edition": "en.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "appNumber": 31,
+        "text": "He sent us His Messengers and left no excuse: I ask Him — glory be to Him — to forgive"
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "appNumber": 32,
+        "text": "me, and to expiate from me what I owe Him; and I have hoped for His grace."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "appNumber": 33,
+        "text": "I have turned my heart and turned my body to Him, as a trust with Him, forever."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "appNumber": 34,
+        "text": "I have held fast to the Book, establishing, for His Face, the prayer with uprightness."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "appNumber": 35,
+        "text": "I have entered, in the two Abodes, into the Ṣād of aṣ-Ṣamad (the Self-Sufficient), veiled (in shelter) in the keeping of my Lord, the One."
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "appNumber": 36,
+        "text": "Towards the Self-Sufficient, the Single, Who has not begotten and is not begotten, I turn my aim."
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "appNumber": 37,
+        "text": "From me to Him (go) longing, gratitude and contentment, invoking blessing upon my means (of access), the well-pleasing."
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "appNumber": 38,
+        "text": "The Qurʾān and divine Oneness lead me, and from the way of Allah I do not swerve."
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "appNumber": 39,
+        "text": "To Allah (goes) my repentance with desisting, following the example of the Select One, the obeyed."
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "appNumber": 40,
+        "text": "My religion is the religion of the Chosen One, Muḥammad: may Allah bless him throughout eternity."
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "appNumber": 41,
+        "text": "I have put my trust in Allah and in the Messenger, repenting to Him of excess."
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "appNumber": 42,
+        "text": "To Him my discourse, already before, in my exile; and He has been for me with joy in my land."
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "appNumber": 43,
+        "text": "From me a repentance to the Forgiver (Al-Ghaffār), with the Sura of Sincerity (al-Ikhlāṣ), openly."
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "appNumber": 44,
+        "text": "O Lord, I have surrendered myself to You, on Sunday, here, with \"Say: He is Allah, One\"."
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "appNumber": 45,
+        "text": "I have turned my face to Allah, the Generous, the One, to give thanks with poems."
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "appNumber": 46,
+        "text": "His is my tongue, His is my heart, and my body, in persevering gratitude."
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "appNumber": 47,
+        "text": "I have called upon Him, and He is the Bestower (Al-Wahhāb); I have repented to Him, and He is the Accepter of repentance (At-Tawwāb)."
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "appNumber": 48,
+        "text": "The Protector (Al-Wāqī) has guarded me, Who defends me in the two Abodes: how excellent a Benefactor!"
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "appNumber": 49,
+        "text": "I fear none but my Lord, nor hope in any but Him: He suffices me as refuge."
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "appNumber": 50,
+        "text": "Whoever thinks that other than Allah enriches or harms, that one shall have, in the two Abodes, toil and harm."
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "appNumber": 51,
+        "text": "Certainty guards me from associating anything with Him: every associator has not (yet) awakened."
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "appNumber": 52,
+        "text": "The Sufficient (Al-Kāfī) has spared me, by the rank of the one who suffices (Muḥammad), inclining to other than Him: and that suffices."
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "appNumber": 53,
+        "text": "My Lord has kept me free from doubts that He is the One Who gives kingship to kings."
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "appNumber": 54,
+        "text": "His are the kings and His the followers: before Him the follower and the obeyed have humbled themselves."
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "appNumber": 55,
+        "text": "He is God, the One, the Subduer (Al-Qahhār), the King of kings, the Compeller (Al-Jabbār)."
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "appNumber": 56,
+        "text": "I have written, grateful, for what He has bestowed on me here, out of (His) generosity."
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "appNumber": 57,
+        "text": "I have attained, by the grace of Allah, Islam, and I thank Allah for my Islam."
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "appNumber": 58,
+        "text": "Praise belongs to Allah for faith, and then for Islam and excellence (iḥsān)."
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "appNumber": 59,
+        "text": "I worship Him and never cease to thank Him, and I abandon inclination towards whoever denies Him."
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "appNumber": 60,
+        "text": "The purest of His blessings, with the greeting of peace, upon the Prophet, the Chosen One, the Generous,"
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "appNumber": 61,
+        "text": "His Beloved, my means (of access) to Him, Muḥammad, the best of creatures in His sight."
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "appNumber": 62,
+        "text": "I have called upon Him, by his rank, (asking) the attainment of the aim and a protection accompanied by a good end."
+      }
+    ]
+  }
+}

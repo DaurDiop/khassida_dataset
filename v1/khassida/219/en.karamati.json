@@ -1,0 +1,363 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 219,
+    "name": "Mimiya 2",
+    "transliterationName": "Mimiya 2",
+    "meter": null,
+    "edition": "en.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "appNumber": 51,
+        "text": "He (Muḥammad) is the Noble one through whom my King (Allah) led to me a secret that sufficed my directions against every plot firmly woven."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "appNumber": 52,
+        "text": "He (Muḥammad) is the Noble one who led his service to me, and led to me from him a secret that silences the scholars."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "appNumber": 53,
+        "text": "Allah has led to me, through the Eraser (Muḥammad), His spiritual paths; may He (Allah) bless him as long as He preserves what He knows."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "appNumber": 54,
+        "text": "Upon him (Muḥammad) be the peace of Him (Allah) Who hides and reveals eternally among creation whatever He wills, as a secret kept concealed."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "appNumber": 55,
+        "text": "Upon the Family and the Companions, as long as a man ever attains triumph through good expectation (of Allah), without denial that brings remorse."
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "appNumber": 56,
+        "text": "And as long as the Benefactor (Al-Mufīd) benefits the seeker of benefit through him (Muḥammad), and as long as He leads blessings to whoever attained good pleasure."
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "appNumber": 57,
+        "text": "He (Muḥammad) is the Sincere Counselor by whose rank the Enricher (Al-Mughnī) honors me and has shown me part of what was hidden."
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "appNumber": 58,
+        "text": "He (Muḥammad) is the Uniter through whom the Bestower (Al-Wahhāb) brought me to Himself, increasing through me some of those who know."
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "appNumber": 59,
+        "text": "He (Muḥammad) is the Valiant one through whom the All-Merciful (Ar-Raḥmān) protects me from all mankind, so that harm has been cut off."
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "appNumber": 60,
+        "text": "He (Muḥammad) is the Trustee through whom the Munificent (Al-Mannān) makes me blessed, and has driven away my former doubt and sorrows."
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "appNumber": 61,
+        "text": "He (Muḥammad) is the Exalted one by whose rank the Most Compassionate (Al-Ḥannān) brings me forth, and has removed straitness and weariness."
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "appNumber": 62,
+        "text": "He (Muḥammad) is the Strong one through whom the Guide (Al-Hādī) makes me steadfast, and has driven the whole host of adversaries toward others than me."
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "appNumber": 63,
+        "text": "He (Muḥammad) is the Impregnable one through whom the Sufficer (Al-Kāfī) intervenes between me and whoever has broken away from His goodness."
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "appNumber": 64,
+        "text": "He (Muḥammad) is the Bringer of Glad Tidings by whose rank the Guide (Al-Hādī) gives me glad tidings, and has shielded me from heedlessness and delusion."
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "appNumber": 65,
+        "text": "He (Muḥammad) is the one by whose rank the Benign (Al-Barr) protects and watches over me, and the joy of the noble has turned toward me."
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "appNumber": 66,
+        "text": "He (Muḥammad) is the Great one by whose rank the Everlasting (Al-Bāqī) magnifies me, since He sufficed me against all that had piled up."
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "appNumber": 67,
+        "text": "He (Muḥammad) is the one by whose rank Allah softened the people of hatred toward me, since He sufficed me against everyone who does wrong."
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "appNumber": 68,
+        "text": "He (Muḥammad) is the one by whose rank the Everlasting (Al-Bāqī) led His glad tidings to me, since He unveiled to me the best of what was obscure."
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "appNumber": 69,
+        "text": "He (Muḥammad) is the one by whose rank the Guide (Al-Hādī) led His right guidance to me, increasing through me everyone who knows."
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "appNumber": 70,
+        "text": "He (Muḥammad) is the one through whom my Lord generously favored me with my wishes, and through my writing He enlivens the scholars."
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "appNumber": 71,
+        "text": "He (Muḥammad) is the one through whom Allah generously bestowed spiritual unveiling upon me, purchasing from me what had remained hidden without appearing."
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "appNumber": 72,
+        "text": "May He (Allah) bless him Who led him to the heights, until he rose surpassing all creation as a towering banner."
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "appNumber": 73,
+        "text": "May He (Allah) send peace upon him Who led his service to me, in secret and openly, until He increased the noble through me."
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "appNumber": 74,
+        "text": "He (Muḥammad) is the Imām, the leader of all the Messengers and Prophets together, who shields them in anguish from sorrows."
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "appNumber": 75,
+        "text": "On the Day of Resurrection all the Messengers without exception and the Prophets will come to him (Muḥammad), every one of them bowed in distress."
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "appNumber": 76,
+        "text": "Each of them will say: \"My own soul!\", while our Aḥmad (Muḥammad) will say: \"My community! Have mercy, O Best of those who show mercy!\"."
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "appNumber": 77,
+        "text": "He led them in prayer on the night of the Night Journey (al-Isrāʾ) and passed beyond them, until he drew near ascending from heaven to heaven."
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "appNumber": 78,
+        "text": "Did they not place him ahead and become his followers, even though each of them led chosen ones of immense rank?"
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "appNumber": 79,
+        "text": "Indeed yes, for the sun ever hides the stars along with the moon whenever it drives away the darkness!"
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "appNumber": 80,
+        "text": "He (Muḥammad) is the Noble one with whom the noble sought refuge, when they knew that he surpassed all creation in nobility."
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "appNumber": 81,
+        "text": "And no chief of old ever attained an exalted rank without taking refuge in him (Muḥammad) so as not to see pain."
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "appNumber": 82,
+        "text": "His noble forefathers took refuge in him (Muḥammad) and attained through him the spiritual stations, nearness (to Allah), and blessings."
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "appNumber": 83,
+        "text": "Before his light the angels of Him Who sent him (Allah) prostrated to the forefather Adam (cf. Qurʾān 2:34), for a light concealed within him."
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "appNumber": 84,
+        "text": "To the Chosen One (Al-Muṣṭafā, Muḥammad), the best of all Allah's creation without exception, belongs what no chief of magnificent rank ever possessed."
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "appNumber": 85,
+        "text": "He holds with Allah what neither human nor jinn nor angel knows: a secret that remained unfathomable."
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "appNumber": 86,
+        "text": "The Prophets and all the Messengers together attained through him (Muḥammad) what they sought, while he was still guarded in concealment."
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "appNumber": 87,
+        "text": "They all attained through him, even before his birth, what brought upon others than them a reproach that puts the noble to shame."
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "appNumber": 88,
+        "text": "He (Muḥammad) is the Noble one who never ceased being chosen from among lords, every chieftain among whom was vested with grandeur."
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "appNumber": 89,
+        "text": "A gallant noble one, sprung from the chosen and the generous, radiant illustrious chiefs whose virtue is immense."
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "appNumber": 90,
+        "text": "He was chosen from among select ones, not one of whom ever committed anything that puts the chosen and the great to shame."
+      },
+      {
+        "number": 41,
+        "verseFrom": 81,
+        "verseTo": 82,
+        "appNumber": 91,
+        "text": "By his rank Adam did not incline to sin when the Accursed (Iblīs) summoned him to it, and was preserved from it."
+      },
+      {
+        "number": 42,
+        "verseFrom": 83,
+        "verseTo": 84,
+        "appNumber": 92,
+        "text": "Through him (Muḥammad) Allah rescued Noah (Nūḥ) in his Ark (cf. Qurʾān 29:15), and Jacob (Yaʿqūb) was guarded from what they recorded as blindness (cf. Qurʾān 12:84, 96)."
+      },
+      {
+        "number": 43,
+        "verseFrom": 85,
+        "verseTo": 86,
+        "appNumber": 93,
+        "text": "Through the Selected One (Al-Muntaqā, Muḥammad), the Munificent (Al-Mannān) brought Joseph (Yūsuf) forth from the well (cf. Qurʾān 12:19) and from the plot of her from whom he faced a snare (cf. Qurʾān 12:33)."
+      },
+      {
+        "number": 44,
+        "verseFrom": 87,
+        "verseTo": 88,
+        "appNumber": 94,
+        "text": "And the Man of the Fish (Jonah / Yūnus), through the Eraser (Muḥammad), attained relief from his Lord after having been swallowed (cf. Qurʾān 21:87, 37:142)."
+      },
+      {
+        "number": 45,
+        "verseFrom": 89,
+        "verseTo": 90,
+        "appNumber": 95,
+        "text": "Through him (Muḥammad) the fire of Abraham (Ibrāhīm) became coolness with peace (Qurʾān 21:69), and he was delivered from the plots of the foes."
+      },
+      {
+        "number": 46,
+        "verseFrom": 91,
+        "verseTo": 92,
+        "appNumber": 96,
+        "text": "Job (Ayyūb) attained well-being through the Eraser (Muḥammad), after being tried with a harm that afflicted him with pain (cf. Qurʾān 21:83)."
+      },
+      {
+        "number": 47,
+        "verseFrom": 93,
+        "verseTo": 94,
+        "appNumber": 97,
+        "text": "Through the Chosen One (Al-Muṣṭafā, Muḥammad) the sea of Moses (Mūsā) parted (cf. Qurʾān 26:63), just as through him the Spirit Jesus (ʿĪsā) ascended to heaven (cf. Qurʾān 4:158)."
+      },
+      {
+        "number": 48,
+        "verseFrom": 95,
+        "verseTo": 96,
+        "appNumber": 98,
+        "text": "Through him (Muḥammad) iron was softened for David (Dāwūd, Qurʾān 34:10), and through him Solomon (Sulaymān) attained subjugation (of creation, cf. Qurʾān 21:81-82), as is well understood."
+      },
+      {
+        "number": 49,
+        "verseFrom": 97,
+        "verseTo": 98,
+        "appNumber": 99,
+        "text": "By his rank (of Muḥammad) all the noble Messengers together, like all the Prophets, attained what is known to belong to them."
+      },
+      {
+        "number": 50,
+        "verseFrom": 99,
+        "verseTo": 100,
+        "appNumber": 100,
+        "text": "He (Muḥammad) is the Interlocutor whom God (Allah) caused to journey by night to the heavens (cf. Qurʾān 17:1), dispelling darkness."
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 199,
+    "name": "Allaahu Hayyun Samadun",
+    "transliterationName": "Allaahu Hayyun Samadun",
+    "meter": null,
+    "edition": "khassida-uthmani",
+    "verses": [
+      {
+        "number": 1,
+        "text": "اللَّهُ حَىٌّ صَمَدٌ وَبَاقِ"
+      },
+      {
+        "number": 2,
+        "text": "سُبْحَانَهُ ذُو كَنَفٍ وَوَاقِ"
+      },
+      {
+        "number": 3,
+        "text": "وَنَحْنُ فِى كَنَفِهِ الْمَنِيعِ"
+      },
+      {
+        "number": 4,
+        "text": "مِنْ كُلِّ شَرٍّ وَأَذًى شَنِيعِ"
+      },
+      {
+        "number": 5,
+        "text": "مُسْتَمْسِكِينَ بِالْغِيَاثِ أَحْمَدَا"
+      },
+      {
+        "number": 6,
+        "text": "خَيْرِ الْأَنَامِ مُنْتَهًى وَمُبْتَدَا"
+      },
+      {
+        "number": 7,
+        "text": "مَنْ قَالَهَا فِى زَمَنِ الْوَبَآءِ"
+      },
+      {
+        "number": 8,
+        "text": "أَمَنَّهُ اللَّهُ مِنَ الْبَلَآءِ"
+      }
+    ]
+  }
+}

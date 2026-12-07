@@ -1,0 +1,293 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 195,
+    "name": "Akhiru Zaman 1",
+    "transliterationName": "Akhiru Zaman 1",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "appNumber": 1,
+        "text": "Lode al Signore della Maestà e della Generosità, poi la Sua benedizione con la pace"
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "appNumber": 2,
+        "text": "sull'Inviato, per tutta la durata dell'Islam, e sulla sua Famiglia e i suoi Compagni illustri."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "appNumber": 3,
+        "text": "E dopo ciò: questo è un testamento (spirituale) giovevole, bello, sufi,"
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "appNumber": 4,
+        "text": "poiché riunisce i comandi del Compassionevole (Ar-Raḥmān) e la Sunna dell'Inviato, latore del Discrimine (al-Furqān),"
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "appNumber": 5,
+        "text": "ed è ricca di significati, pur essendo breve di estensione,"
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "appNumber": 6,
+        "text": "e salva dai fuochi (dell'Inferno), e conduce ai Giardini,"
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "appNumber": 7,
+        "text": "e respinge la perdizione, e attira le luci;"
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "appNumber": 8,
+        "text": "poiché tutte le questioni che contiene, e anche le prove che le sostengono,"
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "appNumber": 9,
+        "text": "le ho riportate dai libri dei dotti che percorrono il cammino dei pii."
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "appNumber": 10,
+        "text": "Il suo contenuto sono i comandi del Compassionevole e la Sunna dell'Inviato, dotato della prova evidente,"
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "appNumber": 11,
+        "text": "e attira l'intento verso chi, fra le genti, ad essa si volge."
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "appNumber": 12,
+        "text": "Attenetevi all'obbedienza al Compassionevole, o voi tutti, studenti e fratelli,"
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "appNumber": 13,
+        "text": "dopo l'apprendimento, e alle buone maniere: tutto ciò salva dal castigo;"
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "appNumber": 14,
+        "text": "e al seguire la Sunna dell'Inviato e la Sunna dei Compagni probi,"
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "appNumber": 15,
+        "text": "e all'osservare il comando del Signore della Maestà e al lasciare ciò che Egli proibisce, fino alla fine."
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "appNumber": 16,
+        "text": "Non associate (nulla) ad Allah, o miei fratelli, poiché ciò conduce ai fuochi (dell'Inferno)."
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "appNumber": 17,
+        "text": "Non uccidete un'anima se non per un'anima (cf. Corano 5:32), poiché il suo divieto è apparso senza ambiguità."
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "appNumber": 18,
+        "text": "Non avvicinatevi alla fornicazione (cf. Corano 17:32) né alla tracotanza, né ai beni altrui con cupidigia."
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "appNumber": 19,
+        "text": "Evitate la maldicenza e l'ostentazione, il male, il riprovevole e la turpitudine,"
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "appNumber": 20,
+        "text": "la delazione, la menzogna e la superbia, l'ostentazione, il tradimento e così pure la disputa sterile,"
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "appNumber": 21,
+        "text": "il ritenersi superiori agli altri, e la compagnia del dissoluto senza necessità."
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "appNumber": 22,
+        "text": "Pentitevi subito, quando peccate; perseverate nel silenzio, se vi adirate."
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "appNumber": 23,
+        "text": "Perseverate nelle nobili virtù del carattere, ed evitate con ogni cura l'ipocrisia."
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "appNumber": 24,
+        "text": "Siate silenziosi (astenendovi) dal parlare (vano), siate solleciti verso le opere buone."
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "appNumber": 25,
+        "text": "Siate pronti ad alzarvi per la preghiera, affrettandovi al primo dei suoi tempi."
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "appNumber": 26,
+        "text": "Custodite la testa e ciò che essa contiene, e così pure il ventre e ciò che gli è vicino,"
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "appNumber": 27,
+        "text": "intendo con ciò gli occhi e le orecchie, il sesso, la lingua e i piedi."
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "appNumber": 28,
+        "text": "Invocate benedizione sull'Inviato, colui che la nube ombreggiava, e salutatelo con pace per tutti i giorni."
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "appNumber": 29,
+        "text": "Perseverate nelle litanie e nelle invocazioni, in ogni notte e nel giorno."
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "appNumber": 30,
+        "text": "Digiunate tre giorni di ogni mese, costantemente."
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "appNumber": 31,
+        "text": "Pentitevi verso il vostro Creatore prima che vi giunga la morte, al termine del tempo (assegnato)."
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "appNumber": 32,
+        "text": "Onorate l'ospite quando viene da voi, e onorate il nobile quando vi giunge."
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "appNumber": 33,
+        "text": "Visitate il malato musulmano per Allah; preservate la vostra vita dai divertimenti (vani)."
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "appNumber": 34,
+        "text": "Distoglietevi dallo scherzo e dal superfluo, (volgendovi) al ricordo, alla glorificazione e al tahlīl («Non vi è dio se non Allah»)."
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "appNumber": 35,
+        "text": "Pregate di notte, date da mangiare, diffondete il saluto di pace e mantenete i legami di parentela."
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "appNumber": 36,
+        "text": "Non siate di quelli che ostentano languore, né di quelli che si rinfacciano i difetti."
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "appNumber": 37,
+        "text": "Non combattetevi, non voltatevi le spalle, non odiatevi, non allontanatevi gli uni dagli altri."
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "appNumber": 38,
+        "text": "Non siate denigratori né adulatori; non insultatevi, né siate maledicenti."
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "appNumber": 39,
+        "text": "Riverite gli anziani e i grandi, e abbiate misericordia degli orfani e dei piccoli."
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "appNumber": 40,
+        "text": "Date con larghezza al povero e al bisognoso, e soccorrete l'indigente e il debitore."
+      }
+    ]
+  }
+}

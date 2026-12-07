@@ -1,0 +1,152 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 245,
+    "name": "Yaa Man Bi Amdaahihi",
+    "transliterationName": "Yaa Man Bi Amdaahihi",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "يَامَنْ بِأَمْدَاحِهِۦ تَاتِنِىَ الْبُشَرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "يَامُصْطَفَى يَارَسُولَ اللَّهِ يَابَشَرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "صَلَّى عَلَيْكَ بِتَسْلِيمٍ بِلَا عَدَدٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "بَاقٍ خَدِيمٌ لَّهُ الْأَشْيَآءُ وَالْقَدَرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "يَامُنْتَقَى يَارَئِيسَ الْأَكْرَمِينَ مَعًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "يَامَنْ بِأَمْدَاحِهِۦ عَنِّى انْتَفَى الْكَدَرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "صَلَّى عَلَيْكَ بِتَسْلِيمٍ بِلَا نَقَدٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "مَنْ لَّاشَرِيكَ لَهُ وَالْإِسْمُ مُخْتَدِرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "يَامُجْتَبَى يَآإِمَامَ الْمُرْسَلِينَ مَعًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "يَامَنْ لِّخِدْمَتِهِۦ مَاعِشْتُ أَبْتَدِرُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "صَلَّى عَلَيْكَ بِتَسْلِيمٍ بِلَا كَدَرٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "مَنْ جَادَ لِى بِكَ فِى الدَّارَيْنِ يَابَشَرُ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "يَامَنْ بِأَمْدَاحِهِۦ تَاتِنِىَ الْبُشَرُ ۞ يَامُصْطَفَى يَارَسُولَ اللَّهِ يَابَشَرُ",
+        "translations": {
+          "it.karamati": "O tu per le cui lodi mi giungono le buone novelle, o Eletto, o Inviato di Allah, o Uomo (perfetto)!",
+          "en.karamati": "O you through whose praises glad tidings come to me, O Chosen One, O Messenger of Allah, O (perfect) Man!",
+          "fr.karamati": "Ô toi par les louanges de qui me parviennent les bonnes nouvelles, ô Élu, ô Envoyé d'Allah, ô Homme (parfait) !"
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "صَلَّى عَلَيْكَ بِتَسْلِيمٍ بِلَا عَدَدٍ ۞ بَاقٍ خَدِيمٌ لَّهُ الْأَشْيَآءُ وَالْقَدَرُ",
+        "translations": {
+          "it.karamati": "Ti benedica, con un saluto di pace senza numero, il Permanente, al Quale sono a servizio le cose e il Destino.",
+          "en.karamati": "May the Everlasting bless you, with a greeting of peace beyond number, He in Whose service are all things and Destiny.",
+          "fr.karamati": "Que te bénisse, d'un salut de paix sans nombre, le Permanent, au service de qui sont les choses et le Destin."
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "يَامُنْتَقَى يَارَئِيسَ الْأَكْرَمِينَ مَعًا ۞ يَامَنْ بِأَمْدَاحِهِۦ عَنِّى انْتَفَى الْكَدَرُ",
+        "translations": {
+          "it.karamati": "O Scelto, o capo dei più generosi tutti insieme, o tu per le cui lodi da me è svanito il torbido!",
+          "en.karamati": "O Select One, O chief of the most generous all together, O you through whose praises turbidity has vanished from me!",
+          "fr.karamati": "Ô Élu, ô chef des plus généreux tous ensemble, ô toi par les louanges de qui le trouble s'est dissipé de moi !"
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "صَلَّى عَلَيْكَ بِتَسْلِيمٍ بِلَا نَقَدٍ ۞ مَنْ لَّاشَرِيكَ لَهُ وَالْإِسْمُ مُخْتَدِرُ",
+        "translations": {
+          "it.karamati": "Ti benedica, con un saluto di pace inesauribile, Colui che non ha associati, il cui Nome è custodito (come dietro un velo).",
+          "en.karamati": "May He bless you, with an inexhaustible greeting of peace, Who has no partner, Whose Name is guarded (as behind a veil).",
+          "fr.karamati": "Que te bénisse, d'un salut de paix inépuisable, Celui qui n'a pas d'associé, dont le Nom est gardé (comme derrière un voile)."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "يَامُجْتَبَى يَآإِمَامَ الْمُرْسَلِينَ مَعًا ۞ يَامَنْ لِّخِدْمَتِهِۦ مَاعِشْتُ أَبْتَدِرُ",
+        "translations": {
+          "it.karamati": "O Prediletto, o guida (Imām) di tutti gli Inviati insieme, o tu al cui servizio, finché vivo, mi affretto!",
+          "en.karamati": "O Elect One, O leader (Imām) of all the Messengers together, O you to whose service, as long as I live, I hasten!",
+          "fr.karamati": "Ô Préféré, ô guide (Imām) de tous les Envoyés ensemble, ô toi au service de qui, tant que je vis, je m'empresse !"
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "صَلَّى عَلَيْكَ بِتَسْلِيمٍ بِلَا كَدَرٍ ۞ مَنْ جَادَ لِى بِكَ فِى الدَّارَيْنِ يَابَشَرُ",
+        "translations": {
+          "it.karamati": "Ti benedica, con un saluto di pace senza torbido, Colui che mi ha fatto dono di te nelle due Dimore, o Uomo (perfetto)!",
+          "en.karamati": "May He bless you, with an untroubled greeting of peace, Who has made a gift of you to me in the two Abodes, O (perfect) Man!",
+          "fr.karamati": "Que te bénisse, d'un salut de paix sans trouble, Celui qui m'a fait don de toi dans les deux Demeures, ô Homme (parfait) !"
+        }
+      }
+    ]
+  }
+}

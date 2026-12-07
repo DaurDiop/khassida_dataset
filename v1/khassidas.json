@@ -102,8 +102,8 @@
       "number": 7,
       "name": "Alaa Inani",
       "transliterationName": "Alaa Inani",
-      "numberOfVerses": 52,
-      "numberOfBayts": 26,
+      "numberOfVerses": 64,
+      "numberOfBayts": 32,
       "meter": "Rajas",
       "editions": [
         "khassida-uthmani",
@@ -374,8 +374,8 @@
       "number": 24,
       "name": "Bismil Ilaahil Lazi",
       "transliterationName": "Bismil Ilaahil Lazi",
-      "numberOfVerses": 38,
-      "numberOfBayts": 19,
+      "numberOfVerses": 40,
+      "numberOfBayts": 20,
       "meter": "Rajas",
       "editions": [
         "khassida-uthmani",
@@ -662,8 +662,8 @@
       "number": 42,
       "name": "Huqqal Bukaa 2",
       "transliterationName": "Huqqal Bukaa 2",
-      "numberOfVerses": 82,
-      "numberOfBayts": 41,
+      "numberOfVerses": 102,
+      "numberOfBayts": 51,
       "meter": "Rajas",
       "editions": [
         "khassida-uthmani",
@@ -2196,8 +2196,8 @@
     },
     {
       "number": 138,
-      "name": "Nuuru Daarayni 27",
-      "transliterationName": "Nuuru Daarayni 27",
+      "name": "Ahmadu Mughniyan 1",
+      "transliterationName": "Ahmadu Mughniyan 1",
       "numberOfVerses": 66,
       "numberOfBayts": 33,
       "meter": "Rajas",
@@ -2212,8 +2212,8 @@
     },
     {
       "number": 139,
-      "name": "Nuuru Daarayni 28",
-      "transliterationName": "Nuuru Daarayni 28",
+      "name": "Ahmadu Mughniyan 2",
+      "transliterationName": "Ahmadu Mughniyan 2",
       "numberOfVerses": 66,
       "numberOfBayts": 33,
       "meter": "Rajas",
@@ -2228,8 +2228,8 @@
     },
     {
       "number": 140,
-      "name": "Nuuru Daarayni 29",
-      "transliterationName": "Nuuru Daarayni 29",
+      "name": "Ahmadu Mughniyan 3",
+      "transliterationName": "Ahmadu Mughniyan 3",
       "numberOfVerses": 66,
       "numberOfBayts": 33,
       "meter": "Rajas",
@@ -2260,8 +2260,8 @@
     },
     {
       "number": 142,
-      "name": "Nuuru Daarayni 30",
-      "transliterationName": "Nuuru Daarayni 30",
+      "name": "Nuuru Daarayni 27",
+      "transliterationName": "Nuuru Daarayni 27",
       "numberOfVerses": 98,
       "numberOfBayts": 49,
       "meter": "Rajas",
@@ -3086,6 +3086,762 @@
         "khassida-uthmani",
         "transliteration",
         "fr.translation",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 194,
+      "name": "Aghnaniyal Laahu",
+      "transliterationName": "Aghnaniyal Laahu",
+      "numberOfVerses": 40,
+      "numberOfBayts": 20,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 195,
+      "name": "Akhiru Zaman 1",
+      "transliterationName": "Akhiru Zaman 1",
+      "numberOfVerses": 80,
+      "numberOfBayts": 40,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 196,
+      "name": "Akhiru Zaman 2",
+      "transliterationName": "Akhiru Zaman 2",
+      "numberOfVerses": 82,
+      "numberOfBayts": 41,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 197,
+      "name": "Al Barakah",
+      "transliterationName": "Al Barakah",
+      "numberOfVerses": 12,
+      "numberOfBayts": 6,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 198,
+      "name": "Ala Inani Arju",
+      "transliterationName": "Ala Inani Arju",
+      "numberOfVerses": 38,
+      "numberOfBayts": 19,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 199,
+      "name": "Allaahu Hayyun Samadun",
+      "transliterationName": "Allaahu Hayyun Samadun",
+      "numberOfVerses": 8,
+      "numberOfBayts": 4,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 200,
+      "name": "Allaahu Kun Fayakun",
+      "transliterationName": "Allaahu Kun Fayakun",
+      "numberOfVerses": 22,
+      "numberOfBayts": 11,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 201,
+      "name": "Allaahu Min Kulli Kariimin",
+      "transliterationName": "Allaahu Min Kulli Kariimin",
+      "numberOfVerses": 6,
+      "numberOfBayts": 3,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 202,
+      "name": "Asmaa Ahli Badrin",
+      "transliterationName": "Asmaa Ahli Badrin",
+      "numberOfVerses": 40,
+      "numberOfBayts": 20,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 203,
+      "name": "Bihaqqi",
+      "transliterationName": "Bihaqqi",
+      "numberOfVerses": 14,
+      "numberOfBayts": 7,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 204,
+      "name": "Bil Lazii Zabba",
+      "transliterationName": "Bil Lazii Zabba",
+      "numberOfVerses": 24,
+      "numberOfBayts": 12,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 205,
+      "name": "Fastajaba Lahum",
+      "transliterationName": "Fastajaba Lahum",
+      "numberOfVerses": 30,
+      "numberOfBayts": 15,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 206,
+      "name": "Hadaanii",
+      "transliterationName": "Hadaanii",
+      "numberOfVerses": 24,
+      "numberOfBayts": 12,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 207,
+      "name": "Iqra Wa Rabbukal Akramu",
+      "transliterationName": "Iqra Wa Rabbukal Akramu",
+      "numberOfVerses": 66,
+      "numberOfBayts": 33,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 208,
+      "name": "Jalibatul Burur",
+      "transliterationName": "Jalibatul Burur",
+      "numberOfVerses": 126,
+      "numberOfBayts": 63,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 209,
+      "name": "Jamsashin",
+      "transliterationName": "Jamsashin",
+      "numberOfVerses": 8,
+      "numberOfBayts": 4,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 210,
+      "name": "Kufiitu",
+      "transliterationName": "Kufiitu",
+      "numberOfVerses": 10,
+      "numberOfBayts": 5,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 211,
+      "name": "Laa Ilaaha Ila Anta",
+      "transliterationName": "Laa Ilaaha Ila Anta",
+      "numberOfVerses": 72,
+      "numberOfBayts": 36,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 212,
+      "name": "Laa Takhaf",
+      "transliterationName": "Laa Takhaf",
+      "numberOfVerses": 10,
+      "numberOfBayts": 5,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 213,
+      "name": "Lil Laahi Rabbil Lazii",
+      "transliterationName": "Lil Laahi Rabbil Lazii",
+      "numberOfVerses": 98,
+      "numberOfBayts": 49,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 214,
+      "name": "Mafatihul Jinan 8",
+      "transliterationName": "Mafatihul Jinan 8",
+      "numberOfVerses": 48,
+      "numberOfBayts": 24,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 215,
+      "name": "Mahaa Huyuubii",
+      "transliterationName": "Mahaa Huyuubii",
+      "numberOfVerses": 24,
+      "numberOfBayts": 12,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 216,
+      "name": "Mashrabu Saafi",
+      "transliterationName": "Mashrabu Saafi",
+      "numberOfVerses": 80,
+      "numberOfBayts": 40,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 217,
+      "name": "Matlabul Maqarri",
+      "transliterationName": "Matlabul Maqarri",
+      "numberOfVerses": 122,
+      "numberOfBayts": 61,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 218,
+      "name": "Mimiya 1",
+      "transliterationName": "Mimiya 1",
+      "numberOfVerses": 100,
+      "numberOfBayts": 50,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 219,
+      "name": "Mimiya 2",
+      "transliterationName": "Mimiya 2",
+      "numberOfVerses": 100,
+      "numberOfBayts": 50,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 220,
+      "name": "Mimiya 3",
+      "transliterationName": "Mimiya 3",
+      "numberOfVerses": 100,
+      "numberOfBayts": 50,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 221,
+      "name": "Mimiya 4",
+      "transliterationName": "Mimiya 4",
+      "numberOfVerses": 100,
+      "numberOfBayts": 50,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 222,
+      "name": "Minal Khadimi 1",
+      "transliterationName": "Minal Khadimi 1",
+      "numberOfVerses": 60,
+      "numberOfBayts": 30,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 223,
+      "name": "Minal Khadimi 2",
+      "transliterationName": "Minal Khadimi 2",
+      "numberOfVerses": 60,
+      "numberOfBayts": 30,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 224,
+      "name": "Minal Khadimi 3",
+      "transliterationName": "Minal Khadimi 3",
+      "numberOfVerses": 60,
+      "numberOfBayts": 30,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 225,
+      "name": "Muhammad",
+      "transliterationName": "Muhammad",
+      "numberOfVerses": 10,
+      "numberOfBayts": 5,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 226,
+      "name": "Mulkul Lazii",
+      "transliterationName": "Mulkul Lazii",
+      "numberOfVerses": 20,
+      "numberOfBayts": 10,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 227,
+      "name": "Nafahani",
+      "transliterationName": "Nafahani",
+      "numberOfVerses": 6,
+      "numberOfBayts": 3,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 228,
+      "name": "Qul Huwa Laahu 1",
+      "transliterationName": "Qul Huwa Laahu 1",
+      "numberOfVerses": 60,
+      "numberOfBayts": 30,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 229,
+      "name": "Qul Huwa Laahu 2",
+      "transliterationName": "Qul Huwa Laahu 2",
+      "numberOfVerses": 64,
+      "numberOfBayts": 32,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 230,
+      "name": "Raa Iya 2",
+      "transliterationName": "Raa Iya 2",
+      "numberOfVerses": 74,
+      "numberOfBayts": 37,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 231,
+      "name": "Raa Iya 3",
+      "transliterationName": "Raa Iya 3",
+      "numberOfVerses": 84,
+      "numberOfBayts": 42,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 232,
+      "name": "Rafahnaa",
+      "transliterationName": "Rafahnaa",
+      "numberOfVerses": 24,
+      "numberOfBayts": 12,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 233,
+      "name": "Salaahi Bifadlil Laahi",
+      "transliterationName": "Salaahi Bifadlil Laahi",
+      "numberOfVerses": 24,
+      "numberOfBayts": 12,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 234,
+      "name": "Salaatu Rahiimin",
+      "transliterationName": "Salaatu Rahiimin",
+      "numberOfVerses": 24,
+      "numberOfBayts": 12,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 235,
+      "name": "Salaatun Wa Tasliimun",
+      "transliterationName": "Salaatun Wa Tasliimun",
+      "numberOfVerses": 44,
+      "numberOfBayts": 22,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 236,
+      "name": "Shahru Ramadana",
+      "transliterationName": "Shahru Ramadana",
+      "numberOfVerses": 48,
+      "numberOfBayts": 24,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 237,
+      "name": "Takhmiisi 1",
+      "transliterationName": "Takhmiisi 1",
+      "numberOfVerses": 90,
+      "numberOfBayts": 18,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 238,
+      "name": "Takhmiisi 2",
+      "transliterationName": "Takhmiisi 2",
+      "numberOfVerses": 80,
+      "numberOfBayts": 16,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 239,
+      "name": "Tanwiirus Suduur",
+      "transliterationName": "Tanwiirus Suduur",
+      "numberOfVerses": 48,
+      "numberOfBayts": 24,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 240,
+      "name": "Waduuhu",
+      "transliterationName": "Waduuhu",
+      "numberOfVerses": 32,
+      "numberOfBayts": 16,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 241,
+      "name": "Wajaba",
+      "transliterationName": "Wajaba",
+      "numberOfVerses": 72,
+      "numberOfBayts": 36,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 242,
+      "name": "Wasilatu Rubuh",
+      "transliterationName": "Wasilatu Rubuh",
+      "numberOfVerses": 618,
+      "numberOfBayts": 309,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 243,
+      "name": "Widaadi Wa Shukri",
+      "transliterationName": "Widaadi Wa Shukri",
+      "numberOfVerses": 34,
+      "numberOfBayts": 17,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 244,
+      "name": "Yaa Jumlatan",
+      "transliterationName": "Yaa Jumlatan",
+      "numberOfVerses": 100,
+      "numberOfBayts": 50,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 245,
+      "name": "Yaa Man Bi Amdaahihi",
+      "transliterationName": "Yaa Man Bi Amdaahihi",
+      "numberOfVerses": 12,
+      "numberOfBayts": 6,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 246,
+      "name": "Yaa Zal Busharati 1",
+      "transliterationName": "Yaa Zal Busharati 1",
+      "numberOfVerses": 60,
+      "numberOfBayts": 30,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
+        "it.karamati",
+        "en.karamati",
+        "fr.karamati"
+      ]
+    },
+    {
+      "number": 247,
+      "name": "Yaa Zal Busharati 2",
+      "transliterationName": "Yaa Zal Busharati 2",
+      "numberOfVerses": 62,
+      "numberOfBayts": 31,
+      "meter": null,
+      "editions": [
+        "khassida-uthmani",
         "it.karamati",
         "en.karamati",
         "fr.karamati"

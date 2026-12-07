@@ -1,0 +1,734 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 222,
+    "name": "Minal Khadimi 1",
+    "transliterationName": "Minal Khadimi 1",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "مِنَ الْخَدِيمِ إِلَى الْمَخْدُومِ مِيزَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "لَايَنْتَحِى أَجْرُهُ كَيْلٌ وَمِيزَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "حُبُّ النَّبِىِّ رَسُولِ اللَّهِ سَيِّدِنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "مُحَمَّدٍ لِّىَ فِى الْإِظْهَارِ أَوْزَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "رَبِّى كَرِيمٌ جَمِيلٌ كَانَ لِى بِرِضًى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "وَمِنْهُ لَايَنْتَحِى مَحْيَاىَ أَحْزَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "رَسُولُنَا أَحْمَدُ الْمُخْتَارُ قَدَّمَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "مُغْنٍ كَرِيمٌ بِمَا لَمْ يَدْرِ إِنْسَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "مَلَّكْتُ أَحْمَدَ أَعْوَامًا بِهِ خِدَمًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "وَلِى انْتَحَى مِنْهُ فِى الدَّارَيْنِ إِحْسَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "صَلَاةٌ بَاقٍ قَدِيمٍ لَّانَظِيرَ لَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "عَلَى الَّذِى انْقَادَ لِلْأَصْحَابِ رِضْوَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "فَرَّتْ صَلَاةٌ بِتَسْلِيمٍ إِلَى سَنَدٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "لَهُ جُنُودُ السَّمَآ وَالْأَرْضِ أَعْوَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "رَدَّ الَّذِى أَمَّ أَعْدَآءُ النَّبِىِّ لَهُمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "مُّغْنٍ عَلَيْهِمْ لَهُ بِالصَّفْوِ مِعْوَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "رَامَ الْخُيُورَ ذَوُو الْخَيْرَاتِ وَهْىَ جِرَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "إِلَى خِيَارِ الْوَرَى وَالْجَرْىُ إِعْلَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "بَآئَتْ ذَوُو السُّوءِ بِالْأَسْوَآءِ جُمْلَتِهَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "وَالْبَعْضُ مَاتُواْ وَبَعْضُ بِالْأَذَى لَانُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "يَنْفِى وَيَجْلُبُ ذَاخُسْرٍ وَذَا أَدَبٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "بِالضُّرِّ وَالنَفْعِ وَالْبَيْضَآءُ مِيدَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "عِلْمٌ وَسَعْىٌ وَءَادَابٌ وَمَكْرُمَةٌ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "عَمَّنْ لَّهُ احْتَاجَ بِيضَانٌ وَسُودَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "إِنِّى لَأَحْمَدُ رَبًّا لَاشَرِيكَ لَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "عَلَى الَّذِى حُبُّهُ نُورٌ وَإِيمَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "لِلَّهِ حَمْدِى عَلَى خَيْرِ الْوَرَى وَعَلَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "أَصْحَابِهِ مَنْ حَوَوْاْ صِدْقًا وَمَا مَانُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "إِنَّ الرَّسُولَ لَسَيْفٌ يُسْتَضَآءُ بِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "وَبُغْضُهُ شِقْوَةٌ قَطْعًا وَحِرْمَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "وَاجَهْتُ رَبِّى بِخَيْرِ الْعَالَمِينَ مَعًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "وَانْقَادَ لِى مِنْهُ تَبْشِيرٌ وَإِيقَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "وَالَيْتُ خَيْرَ الْوَرَى فِى الْبَحْرِ ذَاخِدَمٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "وَالْبَرِّ وَانْقَادَ لِى نَصْرٌ وَإِتْقَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "لَمْ يَخْفَ كَوْنُ رَسُولَ اللَّهِ وَاسِطَتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "وَانْقَادَ لِى مِنْهُ دُونَ الرَّيْبِ بُرْهَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "رَافَقْتُ جُنْدَ الْعَزِيزِ الْبَرِّ فِى سَفَرِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "وَكَوْنَهُ لِىَ لَمْ يَجْحَدْهُ أَذْهَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "بَآءَ الْمُبَارِزُ بِالْعَارَيْنِ مُفْتَضِحًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "بَيْنَ النَّصَارَى وَفِيهِ الْكُلُّ طَهَّانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "يَقِينِىَ اللَّهُ مَا قَلْبِى أَبَى أَبَدًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "وَالْقَلْبُ مِنِّى لَهُ لِلْحَقِّ إِذْعَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "عَلِمْتُ أَنَّ إِلَاهِى لَاشَرِيكَ لَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "فَإِنَّنِى لِلَّذِى اخْتَارَ مِزْعَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "اخْتَارَ لِى اللَّهُ كَوْنِى عَبْدَهُ كَرَمًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "خَدِيمَ مَنْ لِّىَ فِى الْإِخْدَامِ دِيوَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "لِلْمُتَقَى قُدْتُّ إِخْدَامًا بِلَا مَلَلٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "فِى الْبَرِّ وَالْبَحْرِ وَالْأَكْوَانُ أَكْوَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "ثَلَمْتُ أَسْلِحَةَ الْأَعْدَآءِ جُمْلَتِهِمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "وَلَيْسَ يَنْحُو جَنَابِى الدَّهْرَ خَوَّانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "اللَّهُ صَانَ جَنَابِى عَنْ عِدَاهُ مَعًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "وَلَيْسَ يَنْحُو جَنَابِى الدَّهْرَ عُدْوَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "نَفَى الشَّقَآ لِسِوَى جِسْمِى مُعَمِّرُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "بِالْعِلْمِ وَالسَّعْىِ وَالدَّيَّانُ دَيَّانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "يَقُودُ لِى كُلَّ يَوْمٍ مَّالِكِى بُشَرًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "وَلَيْسَ يَنْحُو لِذَاتِى الدَّهْرَ عِصْيَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "جَمِيلُ حَمْدِى وَشُكْرِى لِلْجَمِيلِ بِلَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "نِهَايَةٍ وَالْهُدَى لِى الدَّهْرَ بُسْتَانُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "مَدَّ الْمُنَزِّلُ لِى ذِكْرًا أُرَتِّلُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "وَدُونَ فَيْضٍ سَمَآءُ الْعَقْلِ تَهْتَانُ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "مِنَ الْخَدِيمِ إِلَى الْمَخْدُومِ مِيزَانُ ۞ لَايَنْتَحِى أَجْرُهُ كَيْلٌ وَمِيزَانُ",
+        "translations": {
+          "it.karamati": "Dal Servitore (Khadīm) al Servito (il Profeta) (giunge) un metro (poetico), la cui ricompensa non raggiungono misura né bilancia.",
+          "en.karamati": "From the Servant (Khadīm) to the Served (the Prophet) (comes) a (poetic) metre, whose reward no measure or scale can reach.",
+          "fr.karamati": "Du Serviteur (Khadīm) au Servi (le Prophète) (va) un mètre (poétique), dont la récompense n'est atteinte ni par mesure ni par balance."
+        },
+        "appNumber": 1
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "حُبُّ النَّبِىِّ رَسُولِ اللَّهِ سَيِّدِنَا ۞ مُحَمَّدٍ لِّىَ فِى الْإِظْهَارِ أَوْزَانُ",
+        "translations": {
+          "it.karamati": "L'amore del Profeta, Inviato di Allah, nostro signore Muḥammad, ha per me, nel manifestarsi, (i suoi) metri.",
+          "en.karamati": "The love of the Prophet, Messenger of Allah, our master Muḥammad, has for me, in its showing forth, (its) metres.",
+          "fr.karamati": "L'amour du Prophète, Envoyé d'Allah, notre maître Muḥammad, a pour moi, dans sa manifestation, (ses) mètres."
+        },
+        "appNumber": 2
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "رَبِّى كَرِيمٌ جَمِيلٌ كَانَ لِى بِرِضًى ۞ وَمِنْهُ لَايَنْتَحِى مَحْيَاىَ أَحْزَانُ",
+        "translations": {
+          "it.karamati": "Il mio Signore è generoso, bello: è stato per me con compiacimento, e per Lui le tristezze non raggiungono la mia vita.",
+          "en.karamati": "My Lord is generous, beautiful: He has been for me with good pleasure, and by Him sorrows do not reach my life.",
+          "fr.karamati": "Mon Seigneur est généreux, beau : Il a été pour moi avec agrément, et par Lui les tristesses n'atteignent pas ma vie."
+        },
+        "appNumber": 3
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "رَسُولُنَا أَحْمَدُ الْمُخْتَارُ قَدَّمَهُ ۞ مُغْنٍ كَرِيمٌ بِمَا لَمْ يَدْرِ إِنْسَانُ",
+        "translations": {
+          "it.karamati": "Il nostro Inviato, Aḥmad il Prescelto: lo ha posto innanzi un Arricchente generoso, in un modo che nessun uomo conosce.",
+          "en.karamati": "Our Messenger, Aḥmad the Chosen One: a generous Enricher has set him foremost, in a way no man knows.",
+          "fr.karamati": "Notre Envoyé, Aḥmad l'Élu : l'a placé en avant un Généreux qui enrichit, d'une manière qu'aucun homme ne connaît."
+        },
+        "appNumber": 4
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "مَلَّكْتُ أَحْمَدَ أَعْوَامًا بِهِ خِدَمًا ۞ وَلِى انْتَحَى مِنْهُ فِى الدَّارَيْنِ إِحْسَانُ",
+        "translations": {
+          "it.karamati": "Ho fatto possedere ad Aḥmad, per anni, (i miei) servizi, e verso di me si è diretta da lui, nelle due Dimore, la beneficenza.",
+          "en.karamati": "I have made Aḥmad possess, for years, (my) services, and towards me has come from him, in the two Abodes, kindness.",
+          "fr.karamati": "J'ai fait posséder à Aḥmad, des années durant, (mes) services, et vers moi s'est dirigée de lui, dans les deux Demeures, la bienfaisance."
+        },
+        "appNumber": 5
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "صَلَاةٌ بَاقٍ قَدِيمٍ لَّانَظِيرَ لَهُ ۞ عَلَى الَّذِى انْقَادَ لِلْأَصْحَابِ رِضْوَانُ",
+        "translations": {
+          "it.karamati": "La benedizione del Permanente, l'Eterno senza inizio, senza pari, (sia) su colui per il quale ai Compagni è stato condotto il compiacimento (divino).",
+          "en.karamati": "The blessing of the Everlasting, the Eternal without beginning, without peer, (be) upon him through whom (divine) good pleasure was brought to the Companions.",
+          "fr.karamati": "La bénédiction du Permanent, l'Éternel sans commencement, sans pareil, (soit) sur celui par qui aux Compagnons a été conduit l'agrément (divin)."
+        },
+        "appNumber": 6
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "فَرَّتْ صَلَاةٌ بِتَسْلِيمٍ إِلَى سَنَدٍ ۞ لَهُ جُنُودُ السَّمَآ وَالْأَرْضِ أَعْوَانُ",
+        "translations": {
+          "it.karamati": "È volata una benedizione con il saluto di pace verso un sostegno, che ha per ausiliari le schiere del cielo e della terra.",
+          "en.karamati": "A blessing has flown with the greeting of peace to a support who has the hosts of heaven and earth as helpers.",
+          "fr.karamati": "S'est envolée une bénédiction avec le salut de paix vers un appui, qui a pour auxiliaires les armées du ciel et de la terre."
+        },
+        "appNumber": 7
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "رَدَّ الَّذِى أَمَّ أَعْدَآءُ النَّبِىِّ لَهُمْ ۞ مُّغْنٍ عَلَيْهِمْ لَهُ بِالصَّفْوِ مِعْوَانُ",
+        "translations": {
+          "it.karamati": "Ciò che i nemici del Profeta avevano preso di mira, lo ha ritorto su di loro un Arricchente che è per lui, nella limpidezza, il miglior aiuto.",
+          "en.karamati": "What the enemies of the Prophet had aimed at, an Enricher turned back upon them, Who is for him, in clarity, the greatest helper.",
+          "fr.karamati": "Ce que les ennemis du Prophète avaient visé, l'a retourné contre eux Celui qui enrichit, qui est pour lui, dans la limpidité, le meilleur secours."
+        },
+        "appNumber": 8
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "رَامَ الْخُيُورَ ذَوُو الْخَيْرَاتِ وَهْىَ جِرَتْ ۞ إِلَى خِيَارِ الْوَرَى وَالْجَرْىُ إِعْلَانُ",
+        "translations": {
+          "it.karamati": "Hanno cercato i beni coloro che (già) possiedono beni, ed essi sono scorsi verso gli eletti delle creature: e lo scorrere è palese.",
+          "en.karamati": "Those possessed of good things sought good things, and these have flowed to the elect of creatures: and the flowing is manifest.",
+          "fr.karamati": "Ont recherché les biens ceux qui (déjà) possèdent des biens, et ceux-ci ont coulé vers les élus des créatures : et cet écoulement est manifeste."
+        },
+        "appNumber": 9
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "بَآئَتْ ذَوُو السُّوءِ بِالْأَسْوَآءِ جُمْلَتِهَا ۞ وَالْبَعْضُ مَاتُواْ وَبَعْضُ بِالْأَذَى لَانُواْ",
+        "translations": {
+          "it.karamati": "I malvagi sono tornati con tutti i mali: alcuni sono morti, e altri si sono piegati per il nocumento.",
+          "en.karamati": "The evil ones returned with all evils: some died, and others bent under harm.",
+          "fr.karamati": "Les méchants s'en sont retournés avec tous les maux : certains sont morts, et d'autres ont plié sous le mal."
+        },
+        "appNumber": 10
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "يَنْفِى وَيَجْلُبُ ذَاخُسْرٍ وَذَا أَدَبٍ ۞ بِالضُّرِّ وَالنَفْعِ وَالْبَيْضَآءُ مِيدَانُ",
+        "translations": {
+          "it.karamati": "Egli scaccia il perdente e attira l'educato, con il danno e con il beneficio; e la (via) bianca (limpida) è il campo.",
+          "en.karamati": "He drives away the loser and draws the well-mannered, with harm and with benefit; and the white (clear) path is the field.",
+          "fr.karamati": "Il chasse le perdant et attire le bien-élevé, par le mal et par le bienfait ; et la (voie) blanche (limpide) est le champ."
+        },
+        "appNumber": 11
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "عِلْمٌ وَسَعْىٌ وَءَادَابٌ وَمَكْرُمَةٌ ۞ عَمَّنْ لَّهُ احْتَاجَ بِيضَانٌ وَسُودَانُ",
+        "translations": {
+          "it.karamati": "Scienza, impegno, buone maniere e nobiltà (provengono) da colui del quale hanno avuto bisogno Bianchi e Neri.",
+          "en.karamati": "Knowledge, effort, good manners and nobility (come) from him whom Whites and Blacks have needed.",
+          "fr.karamati": "Science, effort, bonnes manières et noblesse (viennent) de celui dont ont eu besoin Blancs et Noirs."
+        },
+        "appNumber": 12
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "إِنِّى لَأَحْمَدُ رَبًّا لَاشَرِيكَ لَهُ ۞ عَلَى الَّذِى حُبُّهُ نُورٌ وَإِيمَانُ",
+        "translations": {
+          "it.karamati": "In verità io lodo un Signore che non ha associati, per colui il cui amore è luce e fede.",
+          "en.karamati": "Truly I praise a Lord Who has no partner, for him whose love is light and faith.",
+          "fr.karamati": "En vérité je loue un Seigneur qui n'a pas d'associé, pour celui dont l'amour est lumière et foi."
+        },
+        "appNumber": 13
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "لِلَّهِ حَمْدِى عَلَى خَيْرِ الْوَرَى وَعَلَى ۞ أَصْحَابِهِ مَنْ حَوَوْاْ صِدْقًا وَمَا مَانُواْ",
+        "translations": {
+          "it.karamati": "Ad Allah la mia lode per il migliore delle creature e per i suoi Compagni, che hanno posseduto la sincerità e non hanno mentito.",
+          "en.karamati": "To Allah my praise for the best of creatures and for his Companions, who possessed truthfulness and did not lie.",
+          "fr.karamati": "À Allah ma louange pour le meilleur des créatures et pour ses Compagnons, qui ont possédé la sincérité et n'ont pas menti."
+        },
+        "appNumber": 14
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "إِنَّ الرَّسُولَ لَسَيْفٌ يُسْتَضَآءُ بِهِ ۞ وَبُغْضُهُ شِقْوَةٌ قَطْعًا وَحِرْمَانُ",
+        "translations": {
+          "it.karamati": "«In verità l'Inviato è una spada da cui si trae luce» (Kaʿb ibn Zuhayr), e l'odio verso di lui è certamente miseria e privazione.",
+          "en.karamati": "\"Truly the Messenger is a sword from which light is drawn\" (Kaʿb ibn Zuhayr), and hatred of him is surely wretchedness and deprivation.",
+          "fr.karamati": "« En vérité l'Envoyé est une épée dont on tire lumière » (Kaʿb ibn Zuhayr), et la haine envers lui est assurément misère et privation."
+        },
+        "appNumber": 15
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "وَاجَهْتُ رَبِّى بِخَيْرِ الْعَالَمِينَ مَعًا ۞ وَانْقَادَ لِى مِنْهُ تَبْشِيرٌ وَإِيقَانُ",
+        "translations": {
+          "it.karamati": "Mi sono rivolto al mio Signore per mezzo del migliore dei mondi, e mi sono stati condotti da Lui buone novelle e certezza.",
+          "en.karamati": "I turned to my Lord through the best of the worlds, and glad tidings and certainty were brought to me from Him.",
+          "fr.karamati": "Je me suis tourné vers mon Seigneur par le meilleur des mondes, et m'ont été conduites de Lui bonnes nouvelles et certitude."
+        },
+        "appNumber": 16
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "وَالَيْتُ خَيْرَ الْوَرَى فِى الْبَحْرِ ذَاخِدَمٍ ۞ وَالْبَرِّ وَانْقَادَ لِى نَصْرٌ وَإِتْقَانُ",
+        "translations": {
+          "it.karamati": "Mi sono legato al migliore delle creature, sul mare, come servitore, e sulla terra; e mi sono stati condotti soccorso e perfezione.",
+          "en.karamati": "I bound myself to the best of creatures, on the sea, as a servant, and on land; and help and perfection were brought to me.",
+          "fr.karamati": "Je me suis attaché au meilleur des créatures, sur mer, en serviteur, et sur terre ; et m'ont été conduits secours et perfection."
+        },
+        "appNumber": 17
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "لَمْ يَخْفَ كَوْنُ رَسُولَ اللَّهِ وَاسِطَتِى ۞ وَانْقَادَ لِى مِنْهُ دُونَ الرَّيْبِ بُرْهَانُ",
+        "translations": {
+          "it.karamati": "Non è rimasto nascosto che l'Inviato di Allah è il mio intermediario, e mi è stata condotta da lui, senza dubbio, una prova evidente.",
+          "en.karamati": "It has not remained hidden that the Messenger of Allah is my intermediary, and a clear proof was brought to me from him, beyond doubt.",
+          "fr.karamati": "Il n'est pas resté caché que l'Envoyé d'Allah est mon intermédiaire, et m'a été conduite de lui, sans doute, une preuve évidente."
+        },
+        "appNumber": 18
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "رَافَقْتُ جُنْدَ الْعَزِيزِ الْبَرِّ فِى سَفَرِى ۞ وَكَوْنَهُ لِىَ لَمْ يَجْحَدْهُ أَذْهَانُ",
+        "translations": {
+          "it.karamati": "Ho avuto per compagne, nel mio viaggio, le schiere del Potente (Al-ʿAzīz), il Benefico, e il Suo essere per me non lo hanno negato le menti.",
+          "en.karamati": "I had as companions, on my journey, the hosts of the Mighty (Al-ʿAzīz), the Kind, and minds have not denied His being for me.",
+          "fr.karamati": "J'ai eu pour compagnes, dans mon voyage, les armées du Puissant (Al-ʿAzīz), le Bienfaisant, et Son être pour moi, les esprits ne l'ont pas nié."
+        },
+        "appNumber": 19
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "بَآءَ الْمُبَارِزُ بِالْعَارَيْنِ مُفْتَضِحًا ۞ بَيْنَ النَّصَارَى وَفِيهِ الْكُلُّ طَهَّانُ",
+        "translations": {
+          "it.karamati": "Chi mi ha sfidato è tornato con la duplice onta, svergognato fra i Cristiani, e tutti lo denigrano.",
+          "en.karamati": "The one who challenged me returned with double disgrace, shamed among the Christians, and all disparage him.",
+          "fr.karamati": "Celui qui m'a défié s'en est retourné avec la double honte, déshonoré parmi les Chrétiens, et tous le dénigrent."
+        },
+        "appNumber": 20
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "يَقِينِىَ اللَّهُ مَا قَلْبِى أَبَى أَبَدًا ۞ وَالْقَلْبُ مِنِّى لَهُ لِلْحَقِّ إِذْعَانُ",
+        "translations": {
+          "it.karamati": "Allah mi preserva da ciò che il mio cuore ha sempre rifiutato, e il mio cuore ha sottomissione alla verità.",
+          "en.karamati": "Allah guards me from what my heart has always refused, and my heart has submission to the truth.",
+          "fr.karamati": "Allah me préserve de ce que mon cœur a toujours refusé, et mon cœur se soumet à la vérité."
+        },
+        "appNumber": 21
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "عَلِمْتُ أَنَّ إِلَاهِى لَاشَرِيكَ لَهُ ۞ فَإِنَّنِى لِلَّذِى اخْتَارَ مِزْعَانُ",
+        "translations": {
+          "it.karamati": "Ho saputo che il mio Dio non ha associati, e perciò io mi sottometto docilmente a ciò che Egli ha scelto.",
+          "en.karamati": "I have known that my God has no partner, and so I submit docilely to what He has chosen.",
+          "fr.karamati": "J'ai su que mon Dieu n'a pas d'associé, et c'est pourquoi je me soumets docilement à ce qu'Il a choisi."
+        },
+        "appNumber": 22
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "اخْتَارَ لِى اللَّهُ كَوْنِى عَبْدَهُ كَرَمًا ۞ خَدِيمَ مَنْ لِّىَ فِى الْإِخْدَامِ دِيوَانُ",
+        "translations": {
+          "it.karamati": "Allah ha scelto per me, per generosità, che io sia Suo servo e servitore di colui per il quale ho un dīwān (raccolta di poemi) nel servizio.",
+          "en.karamati": "Allah has chosen for me, out of generosity, that I be His servant and servant of him for whom I have a dīwān (collection of poems) in service.",
+          "fr.karamati": "Allah a choisi pour moi, par générosité, que je sois Son serviteur et serviteur de celui pour qui j'ai un dīwān (recueil de poèmes) au service."
+        },
+        "appNumber": 23
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "لِلْمُتَقَى قُدْتُّ إِخْدَامًا بِلَا مَلَلٍ ۞ فِى الْبَرِّ وَالْبَحْرِ وَالْأَكْوَانُ أَكْوَانُ",
+        "translations": {
+          "it.karamati": "Allo Scelto ho condotto servizi senza stanchezza, sulla terra e sul mare: e gli esseri restano esseri.",
+          "en.karamati": "To the Select One I have brought services without weariness, on land and sea: and beings remain beings.",
+          "fr.karamati": "À l'Élu j'ai conduit des services sans lassitude, sur terre et sur mer : et les êtres restent des êtres."
+        },
+        "appNumber": 24
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "ثَلَمْتُ أَسْلِحَةَ الْأَعْدَآءِ جُمْلَتِهِمْ ۞ وَلَيْسَ يَنْحُو جَنَابِى الدَّهْرَ خَوَّانُ",
+        "translations": {
+          "it.karamati": "Ho spuntato le armi di tutti i nemici, e mai un traditore si dirige verso la mia persona.",
+          "en.karamati": "I have blunted the weapons of all the enemies, and never does a traitor make for my person.",
+          "fr.karamati": "J'ai émoussé les armes de tous les ennemis, et jamais un traître ne se dirige vers ma personne."
+        },
+        "appNumber": 25
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "اللَّهُ صَانَ جَنَابِى عَنْ عِدَاهُ مَعًا ۞ وَلَيْسَ يَنْحُو جَنَابِى الدَّهْرَ عُدْوَانُ",
+        "translations": {
+          "it.karamati": "Allah ha custodito la mia persona da tutti i Suoi nemici insieme, e mai un'aggressione si dirige verso la mia persona.",
+          "en.karamati": "Allah has guarded my person from all His enemies together, and never does aggression make for my person.",
+          "fr.karamati": "Allah a gardé ma personne de tous Ses ennemis ensemble, et jamais une agression ne se dirige vers ma personne."
+        },
+        "appNumber": 26
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "نَفَى الشَّقَآ لِسِوَى جِسْمِى مُعَمِّرُهُ ۞ بِالْعِلْمِ وَالسَّعْىِ وَالدَّيَّانُ دَيَّانُ",
+        "translations": {
+          "it.karamati": "Colui che fa vivere il mio corpo ha scacciato la miseria verso altri che il mio corpo, con la scienza e l'impegno: e il Giudice (Ad-Dayyān) è Giudice.",
+          "en.karamati": "The One Who gives my body life has driven wretchedness to other than my body, through knowledge and effort: and the Judge (Ad-Dayyān) is Judge.",
+          "fr.karamati": "Celui qui fait vivre mon corps a chassé la misère vers d'autres que mon corps, par la science et l'effort : et le Juge (Ad-Dayyān) est Juge."
+        },
+        "appNumber": 27
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "يَقُودُ لِى كُلَّ يَوْمٍ مَّالِكِى بُشَرًا ۞ وَلَيْسَ يَنْحُو لِذَاتِى الدَّهْرَ عِصْيَانُ",
+        "translations": {
+          "it.karamati": "Il mio Re mi conduce ogni giorno buone novelle, e mai la disobbedienza si dirige verso di me.",
+          "en.karamati": "My King brings me glad tidings every day, and never does disobedience make for me.",
+          "fr.karamati": "Mon Roi me conduit chaque jour de bonnes nouvelles, et jamais la désobéissance ne se dirige vers moi."
+        },
+        "appNumber": 28
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "جَمِيلُ حَمْدِى وَشُكْرِى لِلْجَمِيلِ بِلَا ۞ نِهَايَةٍ وَالْهُدَى لِى الدَّهْرَ بُسْتَانُ",
+        "translations": {
+          "it.karamati": "La bella lode e la mia gratitudine (vanno) al Bello (Al-Jamīl), senza fine, e la retta guida è per me sempre un giardino.",
+          "en.karamati": "Beautiful praise and my gratitude (go) to the Beautiful (Al-Jamīl), without end, and guidance is for me ever a garden.",
+          "fr.karamati": "La belle louange et ma gratitude (vont) au Beau (Al-Jamīl), sans fin, et la droite guidance est pour moi toujours un jardin."
+        },
+        "appNumber": 29
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "مَدَّ الْمُنَزِّلُ لِى ذِكْرًا أُرَتِّلُهُ ۞ وَدُونَ فَيْضٍ سَمَآءُ الْعَقْلِ تَهْتَانُ",
+        "translations": {
+          "it.karamati": "Colui che fa discendere (la rivelazione) mi ha porto un Ricordo che salmodio, e il cielo dell'intelletto (ne) piove dolcemente, senza inondare.",
+          "en.karamati": "The One Who sends down (revelation) has extended to me a Remembrance that I chant, and the sky of the intellect rains (of it) gently, without flooding.",
+          "fr.karamati": "Celui qui fait descendre (la révélation) m'a tendu un Rappel que je psalmodie, et le ciel de l'intellect (en) pleut doucement, sans inonder."
+        },
+        "appNumber": 30
+      }
+    ]
+  }
+}

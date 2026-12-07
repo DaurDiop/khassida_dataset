@@ -1,0 +1,934 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 216,
+    "name": "Mashrabu Saafi",
+    "transliterationName": "Mashrabu Saafi",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "الْحَمْدُ لِلَّهِ مُولِى الْحِفْظِ وَالظَّفَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "مَنْ كَانَ فِى حَضَرٍ أَوْكَانَ فِى السَّفَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "ثُمَّ الصَّلَاةُ بِتَسْلِيمٍ يُقَارِنُهَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "عَلَى الَّذِى مَدْحُهُ أَعْيَى ذَوِى الْفِكَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "مُحَمَّدٌ سَيِّدُ الْأَتْبَاعِ وَالرُّؤَسَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "الْمُصْطَفَى الْمُجْتَبَى الصَّافِى مِنَ الْكَدَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "ذَاكَ الْكَرِيمُ الَّذِى مَازَالَ مُنْتَخَبًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "مِنْ أَفْضَلِ النَّاسِ مُذْ أَنْشَاهُ ذُو الْقَدَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "نَدْبٌ كَرِيمٌ سَلِيلٌ مِّنْ كَرِيمٍ سَلِيلٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "مِّنْ كِرَامٍ خِيَارٍ سَادَةِ الْعُصُرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "قَدُ اصْطُفِى مِنْ شِرَافٍ مَّآ أَتَى أَحَدٌ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "مِنْهُمْ بِفَاحِشَةٍ تُرْوَى عَنِ الْأَثَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "بَلْ كُلُّهُمْ مِّنْ نِّكَاحٍ لَّا سِفَاحَ كَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "حَكَى ذَوُو الْعِلْمِ وَالْعِرْفَانَ فِى السِّيَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "مُحَمَّدٌ نَّجْلُ عَبْدِ اللَّهِ مَنْ نَّسَبُواْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "لِشَيْبَةِ الْحَمْدِ نَجْلِ هَاشِمَ الْوَزَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "وَهْوَ ابْنُ عَبْدِ مَنَافِ بْنِ قُصَىِّ وَذَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "كَابْنُ كِلَابِ بْنِ مُرَّةٍ أَخِى الْخَفَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "وَهْوَ ابْنُ كَعْبٍ سَلِيلًا لِّلُؤَيِّهِمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "ذَاكَ ابْنُ غَالِبَ نَجْلِ فِهْرٍ الذَّمِرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "وَهْوَ ابْنُ مَالِكِ الْمَعْرُوفِ مُنْتَسِبًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "لِلنَّضْرِ نَجْلِ كِنَانَةٍ أَخِى الْفَجَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "وَذَاكَ نَجْلُ خُزَيْمَةَ ابْنِ مُدْرِكَةٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "سَلَيلٍ إِلْيَاسَ مَنْ يُّنْمَى إِلَى مُضَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "وَذَاكَ نَجْلُ نِزَارِبْنِ مَعَدِّهِمُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "سَلِيلٍ عَدْنَانَ ذَا الْمَحْفُوظِ فِى الْخَبَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "وَهْوَ الْحَبِيبُ الَّذِى مِنْ أَجْلِهِ خُلِقَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "خَلَآئِقُ اللَّهِ كَالْأَمْلَاكِ وَالْبَشَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "وَكَالسَّمَاوَاتِ وَالْأَرْضِينَ قَاطِبَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "وَالْبَرِّ وَالْبَحْرِ مِثْلَ الرِّيحِ وَالشَّجَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "وَهَاكَذَا الْجِنُّ أَيْضًا مَّعْ بَهَآئِمِهَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "وَكَالْجَمَادَاتِ مِثْلَ النَّبْتِ وَالْحَجَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "مِنْ نُّورِهِ كُلُّ نُورٍ سَاطِعٍ بِالسَّنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "نُورُ النُّجُومِ وَنُورُ الشَّمْسِ وَالْقَمَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "وَهْوَ الْغِيَاثُ الَّذِى مِنْ أَجْلِهِ رُحِمَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "خَلَآئِقُ اللَّهِ بِالْإِنْزَالِ لِلْمَطَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى لَوْلَا حِمَايَتَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "لَجَآئَتِ النَّارُ أَهْلَ الْكُفْرِ بِالشَّرَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "وَهْوَ الْحَلِيمُ الَّذِى لَوْلَا تَصَبُّرُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "لَتَبَّ مِنْ دُونِ حَرْبٍ كُلُّ ذِى بَطَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "وَهْوَ الشُّجَاعُ الَّذِى لَوْلَا شَجَاعَتُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "لَمَّا غَدَا الْيَوْمَ أَهْلُ الْخَيْرِ فِى الظَّفَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "وَهْوَ الْمُعِينُ الَّذِى لَوْلَا مَعُونَتُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "لَصَارَ أَهْلُ الْهُدَى فِى الْخُسْرِ وَالْخَوَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "وَهْوَ الَّذِى سَجَدَتْ سَرْحٌ لَّهُ وَشَكَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "لَهُ بَعِيرٌ شَكَا ذِى الْعَقْلِ لِلضَّرَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "وَهْوَ الَّذِى جَآءَهُ ظَيْىٌ يُكَلِّمُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "وَالضَّبُّ كَلَّمَهُ تَكْلِيمَ مُعْتَبِرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "وَهْوَ الَّذِى انْشَقَّ تَصْدِيقًا لَّهُ قَمَرٌ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "وَالْجِذْعُ حَنَّ لَهُ تَصْوِيتَ ذِى حَسَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "وَهْوَ الَّذِى مَجَّ فَوْقَ الْبِيرِ وَارْتَفَعَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "مِيَاهُهُ كَارْتِفَاعِ الْمَوْجِ فِى الْخَبَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "وَهْوَ الَّذِى لَآ أَزَالُ الدَّهْرَ مَادِحَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "حِرْصًا عَلَى ذِكْرٍ مَا قَدْ حَازَ مِنْسِيَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "لَا قَصْدَ عَدِّ الَّذِى قَدْ حَازَ مِنْ شَرَفٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "لِأَنَّ ذَالِكَ أَعْيَى كُلَّ مُفْتَكِرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "فَكَيْفَ يَمْدَحُهُ خَلْقٌ خَالِقُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "أَجْرَى امْتِدَاحًا لَّهُ فِى مُحْكَمِ السُّوَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "وَهْوَ الشَّفِيعِ الَّذِى أَبْغِى شَفَاعَتَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "عِنْدَ الْمَمَاتِ وَيَوْمَ الصَّفْوِ وَالْكَدَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "يَوْمٌ يَفِرُّ مِنَ الْمَوْلُودِ وَالِدِهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "فِيهِ وَعَيْنٌ مِّنَ الْأَتْبَاعِ بِالْحَذَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "يَوْمٌ يَفِرُّ خَلِيلٌ مِّنْ مُّخَالِلِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "يَوْمٌ تُرَامِى بِهِ النِّيرَانُ بِالشَّرَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 65,
+        "text": "وَذَالِكَ الْيَوْمُ لَا يُغْنِى بَنُونَ وَلَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 66,
+        "text": "مَالٌ سِوَى مُخْلِصٍ لِلَّهِ مُزْدَجِرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 67,
+        "text": "وَذَالِكَ الْيَوْمُ لَا يَنْجُو سِوَى وَرِعٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 68,
+        "text": "قَدْ كَانَ ذَا تَوْبَةٍ لِّلَّهِ مُنْزَجِرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 69,
+        "text": "يَوْمٌ تَكُونُ خَفَايَا الْأَمْرِ ظَاهِرَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 70,
+        "text": "لِّكُلِّ ذِى سَفَهٍ مَّعْ كُلِّ ذِى نَظَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 71,
+        "text": "يَوْمٌ بِهِ يَكْشِفُ الرَّحْمَانُ عَوْرَةً ذِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 72,
+        "text": "شِرْكٍ وَعَوْرَةَ ذِى فِسْقٍ وَذِى غَدَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 73,
+        "text": "يَوْمٌ بِهِ يَسْتُرُ الرَّحْمَانُ عَوْرَةَ ذِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 74,
+        "text": "تَوْبٍ وَعَوْرَةَ ذِى صِدْقٍ وَذِى سَهَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 75,
+        "text": "يَوْمٌ يَسِيرُ جَمِيعُ الْخَلْقِ قَاطِبَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 76,
+        "text": "لِّذِى الْجَلَالِ فَيُجْزِ الْكُلَّ فِى الْحَضَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 77,
+        "text": "يَوْمٌ تَقُولُ جَمِيعُ الرُّسْلِ وَالْكُرَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 78,
+        "text": "نَفْسِى سِوَى الْمُنْتَقَى الْمُخْتَارِ مِنْ مُّضَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 79,
+        "text": "عَلَيْهِ مِنْ صَلَوَاتِ اللَّهِ أَفْضَلُهَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 80,
+        "text": "وَالْئَالِ وَالصَّحْبِ مَادَارَتْ ذَوُو سَفَرِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "الْحَمْدُ لِلَّهِ مُولِى الْحِفْظِ وَالظَّفَرِ ۞ مَنْ كَانَ فِى حَضَرٍ أَوْكَانَ فِى السَّفَرِ",
+        "translations": {
+          "it.karamati": "La lode appartiene ad Allah, che concede la custodia e la vittoria a chi è nella dimora stabile o in viaggio.",
+          "en.karamati": "Praise belongs to Allah, Who grants protection and victory to whoever is settled or on a journey.",
+          "fr.karamati": "La louange appartient à Allah, qui accorde la protection et la victoire à celui qui est sédentaire ou en voyage."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "ثُمَّ الصَّلَاةُ بِتَسْلِيمٍ يُقَارِنُهَا ۞ عَلَى الَّذِى مَدْحُهُ أَعْيَى ذَوِى الْفِكَرِ",
+        "translations": {
+          "it.karamati": "Poi la benedizione, accompagnata da un saluto di pace, su colui la cui lode ha sfinito i dotati di pensiero:",
+          "en.karamati": "Then blessing, joined with a greeting of peace, upon him whose praise has wearied the people of thought:",
+          "fr.karamati": "Puis la bénédiction, accompagnée d'un salut de paix, sur celui dont la louange a épuisé les gens de réflexion :"
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "مُحَمَّدٌ سَيِّدُ الْأَتْبَاعِ وَالرُّؤَسَا ۞ الْمُصْطَفَى الْمُجْتَبَى الصَّافِى مِنَ الْكَدَرِ",
+        "translations": {
+          "it.karamati": "Muḥammad, signore dei seguaci e dei capi, l'Eletto, il Prediletto, puro da ogni torbido.",
+          "en.karamati": "Muḥammad, master of followers and leaders, the Chosen One, the Elect, pure of all turbidity.",
+          "fr.karamati": "Muḥammad, maître des suivants et des chefs, l'Élu, le Préféré, pur de tout trouble."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "ذَاكَ الْكَرِيمُ الَّذِى مَازَالَ مُنْتَخَبًا ۞ مِنْ أَفْضَلِ النَّاسِ مُذْ أَنْشَاهُ ذُو الْقَدَرِ",
+        "translations": {
+          "it.karamati": "Egli è il nobile che non ha mai cessato di essere scelto fra i migliori degli uomini, da quando lo ha creato il Signore del Decreto.",
+          "en.karamati": "He is the noble one who has never ceased to be chosen from the best of mankind, since the Lord of Decree brought him into being.",
+          "fr.karamati": "Il est le noble qui n'a jamais cessé d'être choisi parmi les meilleurs des hommes, depuis que l'a créé le Maître du Décret."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "نَدْبٌ كَرِيمٌ سَلِيلٌ مِّنْ كَرِيمٍ سَلِيلٍ ۞ مِّنْ كِرَامٍ خِيَارٍ سَادَةِ الْعُصُرِ",
+        "translations": {
+          "it.karamati": "Generoso e solerte, nobile, discendente di un nobile, discendente di nobili eletti, signori delle epoche.",
+          "en.karamati": "Ready in generosity, noble, scion of a noble one, scion of noble elect ones, masters of the ages.",
+          "fr.karamati": "Généreux et empressé, noble, descendant d'un noble, descendant de nobles élus, maîtres des époques."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "قَدُ اصْطُفِى مِنْ شِرَافٍ مَّآ أَتَى أَحَدٌ ۞ مِنْهُمْ بِفَاحِشَةٍ تُرْوَى عَنِ الْأَثَرِ",
+        "translations": {
+          "it.karamati": "È stato scelto fra nobili, nessuno dei quali ha commesso un'infamia che sia tramandata dalla tradizione.",
+          "en.karamati": "He was chosen from nobles, none of whom committed an indecency transmitted by tradition.",
+          "fr.karamati": "Il a été choisi parmi des nobles dont aucun n'a commis d'infamie rapportée par la tradition."
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "بَلْ كُلُّهُمْ مِّنْ نِّكَاحٍ لَّا سِفَاحَ كَمَا ۞ حَكَى ذَوُو الْعِلْمِ وَالْعِرْفَانَ فِى السِّيَرِ",
+        "translations": {
+          "it.karamati": "Anzi, tutti loro (sono nati) da matrimonio, non da unione illecita, come hanno narrato i dotti e i conoscitori nelle biografie (del Profeta).",
+          "en.karamati": "Nay, all of them (were born) of marriage, not of fornication, as the learned and the knowing have related in the biographies (of the Prophet).",
+          "fr.karamati": "Bien plus, tous (sont nés) d'un mariage, non d'une union illicite, comme l'ont rapporté les savants et les connaisseurs dans les biographies (du Prophète)."
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "مُحَمَّدٌ نَّجْلُ عَبْدِ اللَّهِ مَنْ نَّسَبُواْ ۞ لِشَيْبَةِ الْحَمْدِ نَجْلِ هَاشِمَ الْوَزَرِ",
+        "translations": {
+          "it.karamati": "Muḥammad, figlio di ʿAbd Allāh, che hanno ricondotto a Shaybat al-Ḥamd (ʿAbd al-Muṭṭalib), figlio di Hāshim, il rifugio,",
+          "en.karamati": "Muḥammad, son of ʿAbd Allāh, whom they traced to Shaybat al-Ḥamd (ʿAbd al-Muṭṭalib), son of Hāshim, the refuge,",
+          "fr.karamati": "Muḥammad, fils de ʿAbd Allāh, qu'on a rattaché à Shaybat al-Ḥamd (ʿAbd al-Muṭṭalib), fils de Hāshim, le refuge,"
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "وَهْوَ ابْنُ عَبْدِ مَنَافِ بْنِ قُصَىِّ وَذَا ۞ كَابْنُ كِلَابِ بْنِ مُرَّةٍ أَخِى الْخَفَرِ",
+        "translations": {
+          "it.karamati": "ed egli (Hāshim) è figlio di ʿAbd Manāf, figlio di Quṣayy; e questi (era) figlio di Kilāb, figlio di Murra, dotato di pudore,",
+          "en.karamati": "and he (Hāshim) is son of ʿAbd Manāf, son of Quṣayy; and this one (was) son of Kilāb, son of Murra, possessed of modesty,",
+          "fr.karamati": "et lui (Hāshim) est fils de ʿAbd Manāf, fils de Quṣayy ; et celui-ci (était) fils de Kilāb, fils de Murra, doué de pudeur,"
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "وَهْوَ ابْنُ كَعْبٍ سَلِيلًا لِّلُؤَيِّهِمُ ۞ ذَاكَ ابْنُ غَالِبَ نَجْلِ فِهْرٍ الذَّمِرِ",
+        "translations": {
+          "it.karamati": "ed egli è figlio di Kaʿb, discendente del loro Luʾayy; questi è figlio di Ghālib, figlio di Fihr, il valoroso,",
+          "en.karamati": "and he is son of Kaʿb, scion of their Luʾayy; this one is son of Ghālib, son of Fihr, the valiant,",
+          "fr.karamati": "et il est fils de Kaʿb, descendant de leur Luʾayy ; celui-ci est fils de Ghālib, fils de Fihr, le vaillant,"
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "وَهْوَ ابْنُ مَالِكِ الْمَعْرُوفِ مُنْتَسِبًا ۞ لِلنَّضْرِ نَجْلِ كِنَانَةٍ أَخِى الْفَجَرِ",
+        "translations": {
+          "it.karamati": "ed egli è figlio di Mālik, noto per discendere da an-Naḍr, figlio di Kināna, dotato di generosità,",
+          "en.karamati": "and he is son of Mālik, well known as descended from an-Naḍr, son of Kināna, possessed of generosity,",
+          "fr.karamati": "et il est fils de Mālik, connu pour descendre d'an-Naḍr, fils de Kināna, doué de générosité,"
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "وَذَاكَ نَجْلُ خُزَيْمَةَ ابْنِ مُدْرِكَةٍ ۞ سَلَيلٍ إِلْيَاسَ مَنْ يُّنْمَى إِلَى مُضَرِ",
+        "translations": {
+          "it.karamati": "e questi è figlio di Khuzayma, figlio di Mudrika, discendente di Ilyās, che si riconduce a Muḍar,",
+          "en.karamati": "and this one is son of Khuzayma, son of Mudrika, scion of Ilyās, who is traced back to Muḍar,",
+          "fr.karamati": "et celui-ci est fils de Khuzayma, fils de Mudrika, descendant d'Ilyās, qui se rattache à Muḍar,"
+        }
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "وَذَاكَ نَجْلُ نِزَارِبْنِ مَعَدِّهِمُ ۞ سَلِيلٍ عَدْنَانَ ذَا الْمَحْفُوظِ فِى الْخَبَرِ",
+        "translations": {
+          "it.karamati": "e questi è figlio di Nizār, figlio del loro Maʿadd, discendente di ʿAdnān: questo è ciò che è conservato nella tradizione.",
+          "en.karamati": "and this one is son of Nizār, son of their Maʿadd, scion of ʿAdnān: this is what is preserved in tradition.",
+          "fr.karamati": "et celui-ci est fils de Nizār, fils de leur Maʿadd, descendant de ʿAdnān : voilà ce qui est conservé dans la tradition."
+        }
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "وَهْوَ الْحَبِيبُ الَّذِى مِنْ أَجْلِهِ خُلِقَتْ ۞ خَلَآئِقُ اللَّهِ كَالْأَمْلَاكِ وَالْبَشَرِ",
+        "translations": {
+          "it.karamati": "Egli è l'Amato per il quale sono state create le creature di Allah, come gli angeli e gli uomini,",
+          "en.karamati": "He is the Beloved for whose sake the creatures of Allah were created, such as angels and mankind,",
+          "fr.karamati": "Il est le Bien-Aimé pour qui ont été créées les créatures d'Allah, comme les anges et les hommes,"
+        }
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "وَكَالسَّمَاوَاتِ وَالْأَرْضِينَ قَاطِبَةً ۞ وَالْبَرِّ وَالْبَحْرِ مِثْلَ الرِّيحِ وَالشَّجَرِ",
+        "translations": {
+          "it.karamati": "e come i cieli e le terre tutti quanti, la terraferma e il mare, come il vento e gli alberi,",
+          "en.karamati": "and such as the heavens and the earths, all of them, land and sea, such as the wind and the trees,",
+          "fr.karamati": "et comme les cieux et les terres sans exception, la terre ferme et la mer, comme le vent et les arbres,"
+        }
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "وَهَاكَذَا الْجِنُّ أَيْضًا مَّعْ بَهَآئِمِهَا ۞ وَكَالْجَمَادَاتِ مِثْلَ النَّبْتِ وَالْحَجَرِ",
+        "translations": {
+          "it.karamati": "e così pure i jinn con i loro animali, e come le cose inanimate, quali le piante e la pietra.",
+          "en.karamati": "and likewise the jinn with their beasts, and such as inanimate things, like plants and stone.",
+          "fr.karamati": "et de même les djinns avec leurs bêtes, et comme les choses inanimées, telles les plantes et la pierre."
+        }
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "مِنْ نُّورِهِ كُلُّ نُورٍ سَاطِعٍ بِالسَّنَا ۞ نُورُ النُّجُومِ وَنُورُ الشَّمْسِ وَالْقَمَرِ",
+        "translations": {
+          "it.karamati": "Dalla sua luce (proviene) ogni luce che risplende di fulgore: la luce delle stelle, la luce del sole e della luna.",
+          "en.karamati": "From his light (comes) every light that shines with radiance: the light of the stars, the light of the sun and the moon.",
+          "fr.karamati": "De sa lumière (provient) toute lumière qui resplendit d'éclat : la lumière des étoiles, la lumière du soleil et de la lune."
+        }
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "وَهْوَ الْغِيَاثُ الَّذِى مِنْ أَجْلِهِ رُحِمَتْ ۞ خَلَآئِقُ اللَّهِ بِالْإِنْزَالِ لِلْمَطَرِ",
+        "translations": {
+          "it.karamati": "Egli è il Soccorso per il quale le creature di Allah hanno ricevuto misericordia con la discesa della pioggia.",
+          "en.karamati": "He is the Succour for whose sake the creatures of Allah were shown mercy by the sending down of rain.",
+          "fr.karamati": "Il est le Secours pour qui les créatures d'Allah ont reçu miséricorde par la descente de la pluie."
+        }
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى لَوْلَا حِمَايَتَهُ ۞ لَجَآئَتِ النَّارُ أَهْلَ الْكُفْرِ بِالشَّرَرِ",
+        "translations": {
+          "it.karamati": "Egli è il Generoso senza la cui protezione il Fuoco sarebbe venuto con le sue scintille sulla gente della miscredenza.",
+          "en.karamati": "He is the Generous One but for whose protection the Fire would have come with its sparks upon the people of unbelief.",
+          "fr.karamati": "Il est le Généreux sans la protection de qui le Feu serait venu de ses étincelles sur les gens de la mécréance."
+        }
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "وَهْوَ الْحَلِيمُ الَّذِى لَوْلَا تَصَبُّرُهُ ۞ لَتَبَّ مِنْ دُونِ حَرْبٍ كُلُّ ذِى بَطَرِ",
+        "translations": {
+          "it.karamati": "Egli è il Clemente senza la cui pazienza sarebbe perito, senza guerra, ogni arrogante.",
+          "en.karamati": "He is the Forbearing One but for whose patience every arrogant one would have perished, without war.",
+          "fr.karamati": "Il est le Clément sans la patience de qui aurait péri, sans guerre, tout arrogant."
+        }
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "وَهْوَ الشُّجَاعُ الَّذِى لَوْلَا شَجَاعَتُهُ ۞ لَمَّا غَدَا الْيَوْمَ أَهْلُ الْخَيْرِ فِى الظَّفَرِ",
+        "translations": {
+          "it.karamati": "Egli è il Coraggioso senza il cui coraggio la gente del bene non sarebbe oggi nella vittoria.",
+          "en.karamati": "He is the Brave One but for whose bravery the people of good would not be in victory today.",
+          "fr.karamati": "Il est le Courageux sans le courage de qui les gens du bien ne seraient pas aujourd'hui dans la victoire."
+        }
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "وَهْوَ الْمُعِينُ الَّذِى لَوْلَا مَعُونَتُهُ ۞ لَصَارَ أَهْلُ الْهُدَى فِى الْخُسْرِ وَالْخَوَرِ",
+        "translations": {
+          "it.karamati": "Egli è il Soccorritore senza il cui aiuto la gente della retta guida sarebbe caduta nella perdita e nella debolezza.",
+          "en.karamati": "He is the Helper but for whose help the people of right guidance would have fallen into loss and weakness.",
+          "fr.karamati": "Il est le Secoureur sans l'aide de qui les gens de la droite guidance seraient tombés dans la perte et la faiblesse."
+        }
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "وَهْوَ الَّذِى سَجَدَتْ سَرْحٌ لَّهُ وَشَكَا ۞ لَهُ بَعِيرٌ شَكَا ذِى الْعَقْلِ لِلضَّرَرِ",
+        "translations": {
+          "it.karamati": "Egli è colui davanti al quale si sono prosternati gli alberi, e al quale un cammello si è lamentato del danno (subito), come si lamenta un essere dotato di ragione.",
+          "en.karamati": "He is the one to whom the trees prostrated, and to whom a camel complained of (its) harm, as one endowed with reason complains.",
+          "fr.karamati": "Il est celui devant qui se sont prosternés les arbres, et auprès de qui un chameau s'est plaint du tort (subi), comme se plaint un être doué de raison."
+        }
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "وَهْوَ الَّذِى جَآءَهُ ظَيْىٌ يُكَلِّمُهُ ۞ وَالضَّبُّ كَلَّمَهُ تَكْلِيمَ مُعْتَبِرِ",
+        "translations": {
+          "it.karamati": "Egli è colui al quale venne una gazzella a parlargli, e la lucertola (ḍabb) gli parlò come parla chi trae insegnamento.",
+          "en.karamati": "He is the one to whom a gazelle came to speak to him, and the lizard (ḍabb) spoke to him as one who takes heed speaks.",
+          "fr.karamati": "Il est celui à qui vint une gazelle pour lui parler, et le lézard (ḍabb) lui parla comme parle celui qui tire leçon."
+        }
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "وَهْوَ الَّذِى انْشَقَّ تَصْدِيقًا لَّهُ قَمَرٌ ۞ وَالْجِذْعُ حَنَّ لَهُ تَصْوِيتَ ذِى حَسَرِ",
+        "translations": {
+          "it.karamati": "Egli è colui per il quale la luna si è spaccata, a conferma (della sua missione) (cf. Corano 54:1), e il tronco di palma gemette per lui con la voce di chi è afflitto.",
+          "en.karamati": "He is the one for whom the moon was split, in confirmation (of his mission) (cf. Qurʾān 54:1), and the palm trunk moaned for him with the voice of one grieving.",
+          "fr.karamati": "Il est celui pour qui la lune s'est fendue, en confirmation (de sa mission) (cf. Coran 54:1), et le tronc de palmier gémit pour lui de la voix de l'affligé."
+        }
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "وَهْوَ الَّذِى مَجَّ فَوْقَ الْبِيرِ وَارْتَفَعَتْ ۞ مِيَاهُهُ كَارْتِفَاعِ الْمَوْجِ فِى الْخَبَرِ",
+        "translations": {
+          "it.karamati": "Egli è colui che sputò sopra il pozzo, e le sue acque si sollevarono come si sollevano le onde, secondo la tradizione.",
+          "en.karamati": "He is the one who spat over the well, and its waters rose as the waves rise, according to tradition.",
+          "fr.karamati": "Il est celui qui cracha au-dessus du puits, et ses eaux s'élevèrent comme s'élèvent les vagues, selon la tradition."
+        }
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "وَهْوَ الَّذِى لَآ أَزَالُ الدَّهْرَ مَادِحَهُ ۞ حِرْصًا عَلَى ذِكْرٍ مَا قَدْ حَازَ مِنْسِيَرِ",
+        "translations": {
+          "it.karamati": "Egli è colui che non cesserò mai di lodare, desideroso di ricordare ciò che ha conseguito, (narrato) nelle biografie,",
+          "en.karamati": "He is the one I shall never cease to praise, eager to recall what he attained, (related) in the biographies,",
+          "fr.karamati": "Il est celui que je ne cesserai jamais de louer, désireux de rappeler ce qu'il a obtenu, (rapporté) dans les biographies,"
+        }
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "لَا قَصْدَ عَدِّ الَّذِى قَدْ حَازَ مِنْ شَرَفٍ ۞ لِأَنَّ ذَالِكَ أَعْيَى كُلَّ مُفْتَكِرِ",
+        "translations": {
+          "it.karamati": "non con l'intento di enumerare la nobiltà che ha conseguito, poiché ciò ha sfinito ogni pensatore.",
+          "en.karamati": "not intending to count the nobility he attained, for that has wearied every thinker.",
+          "fr.karamati": "non dans l'intention de dénombrer la noblesse qu'il a obtenue, car cela a épuisé tout penseur."
+        }
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "فَكَيْفَ يَمْدَحُهُ خَلْقٌ خَالِقُهُ ۞ أَجْرَى امْتِدَاحًا لَّهُ فِى مُحْكَمِ السُّوَرِ",
+        "translations": {
+          "it.karamati": "Come potrebbe dunque lodarlo una creatura, quando il suo Creatore ha fatto scorrere la sua lode nelle sure ben salde (del Corano)?",
+          "en.karamati": "How then could a creature praise him, when his Creator has let his praise flow in the firmly established suras (of the Qurʾān)?",
+          "fr.karamati": "Comment donc une créature le louerait-elle, quand son Créateur a fait couler sa louange dans les sourates bien établies (du Coran) ?"
+        }
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "وَهْوَ الشَّفِيعِ الَّذِى أَبْغِى شَفَاعَتَهُ ۞ عِنْدَ الْمَمَاتِ وَيَوْمَ الصَّفْوِ وَالْكَدَرِ",
+        "translations": {
+          "it.karamati": "Egli è l'intercessore di cui desidero l'intercessione al momento della morte e nel Giorno della purezza e del torbido,",
+          "en.karamati": "He is the intercessor whose intercession I seek at the moment of death and on the Day of clarity and turbidity,",
+          "fr.karamati": "Il est l'intercesseur dont je désire l'intercession au moment de la mort et au Jour de la pureté et du trouble,"
+        }
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "يَوْمٌ يَفِرُّ مِنَ الْمَوْلُودِ وَالِدِهُ ۞ فِيهِ وَعَيْنٌ مِّنَ الْأَتْبَاعِ بِالْحَذَرِ",
+        "translations": {
+          "it.karamati": "un giorno in cui il padre fugge dal figlio, e (ogni) occhio dei seguaci è nel timore,",
+          "en.karamati": "a day on which the father flees from the child, and (every) eye of the followers is in dread,",
+          "fr.karamati": "un jour où le père fuit son enfant, et (tout) œil des suivants est dans la crainte,"
+        }
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "يَوْمٌ يَفِرُّ خَلِيلٌ مِّنْ مُّخَالِلِهِ ۞ يَوْمٌ تُرَامِى بِهِ النِّيرَانُ بِالشَّرَرِ",
+        "translations": {
+          "it.karamati": "un giorno in cui l'amico fugge dal suo amico intimo, un giorno in cui i fuochi scagliano scintille,",
+          "en.karamati": "a day on which the friend flees from his intimate friend, a day on which the fires hurl sparks,",
+          "fr.karamati": "un jour où l'ami fuit son ami intime, un jour où les feux lancent des étincelles,"
+        }
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "وَذَالِكَ الْيَوْمُ لَا يُغْنِى بَنُونَ وَلَا ۞ مَالٌ سِوَى مُخْلِصٍ لِلَّهِ مُزْدَجِرِ",
+        "translations": {
+          "it.karamati": "e in quel giorno non giovano figli né ricchezze (cf. Corano 26:88), se non a chi è sincero verso Allah e si astiene (dal male).",
+          "en.karamati": "and on that day neither sons nor wealth avail (cf. Qurʾān 26:88), save one sincere towards Allah who refrains (from evil).",
+          "fr.karamati": "et en ce jour ne servent ni fils ni richesses (cf. Coran 26:88), sauf à celui qui est sincère envers Allah et s'abstient (du mal)."
+        }
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "وَذَالِكَ الْيَوْمُ لَا يَنْجُو سِوَى وَرِعٍ ۞ قَدْ كَانَ ذَا تَوْبَةٍ لِّلَّهِ مُنْزَجِرِ",
+        "translations": {
+          "it.karamati": "e in quel giorno non si salva se non il timorato, che era pentito verso Allah e (dal male) si tratteneva,",
+          "en.karamati": "and on that day none is saved but the scrupulous, who was repentant to Allah and held himself back (from evil),",
+          "fr.karamati": "et en ce jour ne se sauve que le scrupuleux, qui était repentant envers Allah et se retenait (du mal),"
+        }
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "يَوْمٌ تَكُونُ خَفَايَا الْأَمْرِ ظَاهِرَةً ۞ لِّكُلِّ ذِى سَفَهٍ مَّعْ كُلِّ ذِى نَظَرِ",
+        "translations": {
+          "it.karamati": "un giorno in cui le cose nascoste saranno manifeste a ogni stolto come a ogni avveduto,",
+          "en.karamati": "a day on which hidden matters will be manifest to every fool as to every discerning one,",
+          "fr.karamati": "un jour où les choses cachées seront manifestes à tout sot comme à tout clairvoyant,"
+        }
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "يَوْمٌ بِهِ يَكْشِفُ الرَّحْمَانُ عَوْرَةً ذِى ۞ شِرْكٍ وَعَوْرَةَ ذِى فِسْقٍ وَذِى غَدَرِ",
+        "translations": {
+          "it.karamati": "un giorno in cui il Compassionevole (Ar-Raḥmān) scopre le vergogne dell'associatore, le vergogne dell'empio e del traditore,",
+          "en.karamati": "a day on which the All-Merciful (Ar-Raḥmān) uncovers the shame of the associator, the shame of the wicked and the treacherous,",
+          "fr.karamati": "un jour où le Tout-Miséricordieux (Ar-Raḥmān) découvre la nudité de l'associateur, la nudité de l'impie et du traître,"
+        }
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "يَوْمٌ بِهِ يَسْتُرُ الرَّحْمَانُ عَوْرَةَ ذِى ۞ تَوْبٍ وَعَوْرَةَ ذِى صِدْقٍ وَذِى سَهَرِ",
+        "translations": {
+          "it.karamati": "un giorno in cui il Compassionevole copre le vergogne del penitente, le vergogne del sincero e di chi veglia (in preghiera),",
+          "en.karamati": "a day on which the All-Merciful covers the shame of the penitent, the shame of the truthful and of the one who keeps vigil (in prayer),",
+          "fr.karamati": "un jour où le Tout-Miséricordieux couvre la nudité du repentant, la nudité du sincère et de celui qui veille (en prière),"
+        }
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "text": "يَوْمٌ يَسِيرُ جَمِيعُ الْخَلْقِ قَاطِبَةً ۞ لِّذِى الْجَلَالِ فَيُجْزِ الْكُلَّ فِى الْحَضَرِ",
+        "translations": {
+          "it.karamati": "un giorno in cui tutte le creature, senza eccezione, procedono verso il Signore della Maestà, ed Egli ricompensa tutti alla (Sua) presenza,",
+          "en.karamati": "a day on which all creatures, without exception, proceed to the Lord of Majesty, and He requites all in (His) presence,",
+          "fr.karamati": "un jour où toutes les créatures, sans exception, marchent vers le Maître de la Majesté, et Il rétribue chacun en (Sa) présence,"
+        }
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "text": "يَوْمٌ تَقُولُ جَمِيعُ الرُّسْلِ وَالْكُرَمَآ ۞ نَفْسِى سِوَى الْمُنْتَقَى الْمُخْتَارِ مِنْ مُّضَرِ",
+        "translations": {
+          "it.karamati": "un giorno in cui tutti gli Inviati e i nobili diranno: «Me stesso!», tranne lo Scelto, il Prescelto (della tribù) di Muḍar.",
+          "en.karamati": "a day on which all the Messengers and the noble will say: \"Myself!\", except the Select One, the Chosen (of the tribe) of Muḍar.",
+          "fr.karamati": "un jour où tous les Envoyés et les nobles diront : « Moi-même ! », sauf l'Élu, le Choisi (de la tribu) de Muḍar."
+        }
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "text": "عَلَيْهِ مِنْ صَلَوَاتِ اللَّهِ أَفْضَلُهَا ۞ وَالْئَالِ وَالصَّحْبِ مَادَارَتْ ذَوُو سَفَرِ",
+        "translations": {
+          "it.karamati": "Su di lui la più eccellente delle benedizioni di Allah, e sulla Famiglia e i Compagni, finché i viaggiatori percorreranno (le vie).",
+          "en.karamati": "Upon him the most excellent of Allah's blessings, and upon the Family and the Companions, as long as travellers roam (the roads).",
+          "fr.karamati": "Sur lui la plus excellente des bénédictions d'Allah, et sur la Famille et les Compagnons, tant que les voyageurs parcourront (les chemins)."
+        }
+      }
+    ]
+  }
+}

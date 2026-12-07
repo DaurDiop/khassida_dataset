@@ -1,0 +1,770 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 237,
+    "name": "Takhmiisi 1",
+    "transliterationName": "Takhmiisi 1",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "الْحَمْدُ لِلَّهِ ذِى الْغُفْرَانِ وَالْكَرَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "ثُمَّ السَّلَامَانِ عَدَّ الْخَلْقِ كُلِّهِمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "عَلَى الَّذِى سَادَفِى الْعَرْبَآءِ وَالْعَجَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "مُحَمَّدٍ خَيْرِ خَلْقِ اللَّهِ أَلْبِهِمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "مَنْ نَّرْتَجِى عَوْنَهُ فِى الْهَوْلِ وَالنِّقَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "وَبَعْدُ فَالْقَلْبُ مِنِّى الْيَوْمَ ذُو أَلَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "مِنْ كَثْرَةِ الذَّنْبِ وَالْئَافَاتِ وَالْغُمَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "فَقَلْتُ ذَاتَوْبَةٍ لِلَّهِ مِنْ نَّدَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "أَسْتَغْفِرُ اللَّهِ مُجْرِى الْفُلْكِ فِى الظُّلَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "عَلَى عُبَابٍ مِّنَ التَّيَّارِ مُلْتَطِيمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "جِسْمِى ضَعِيفٌ لِّأَسْقَامٍ تَحُلُّ بِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "وَبَانَ ضُرِّى وَقَلْبِى غَيْرُ مُنْتَبِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "فَقُلْتُ مُسْتَغْفِرًا رَّبًّا أَلُوذُ بِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "أَسْتَغْفِرُ اللَّهَ مُنْجِى الْمُسْتَجِيرِ بِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "إِذَآ أَلَمَّ بِهِ ضُرٌّ مِّنْ أَلَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "كَادَتْ تَّرِينُ عَلَى قَلْبِى الذَّنُوبَ وَعَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "خَوْفٍ وَنُورِ الْهُدَى عَاقَتْهُ كُلَّ زَمَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "فَقُلْتُ طَالِبَ غُفْرَانِ الْغَفُورِ إِذَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "أَسْتَغْفِرُ اللَّهَ غَفَّارَ الذُّنُوبِ لِمَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "بِالْإِنْكِسَارِ أَتَى وَالذُّلِّ وَالنَّدَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "عَيْبِى جَلِىٌّ فَلَا يَخْفَى عَلَى الْعُقَلَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "لَاكِنْ رَّبِّىَ سَتَّارَ الْعُيُوبِ فَلَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "أَزَالُ طَالِبَ سِتْرٍ قَآئِلًا وَجِلَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "أَسْتَغْفِرُ اللَّهَ سَتَّارَ الْعُيُوبِ عَلَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "أَهْلِ الْعُيُوبِ وَمُنْجِيهِمْ مِّنَ النِّقَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "نُطْقِى فُضُولٌ وَقَلْبِى النُّورَ لَمْ يَذُقِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "وَدَيْدَنِى غَيْرُ مَمْدُوحٍ فَيَا حُمُوقِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "أَقُولُ مُسْتَغْفِرًا فِى الَّيْلِ ذَآ أَرَقِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ نُّطْقِى وَمِنْ خُلُقِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "وَشَيْنِ شَأْنِى وَمِنْ شَكْلِى وَمِنْ شِيَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "سِرِّى قَبِيحٌ لِّضُعْفِ الْقَلْبِ وَالْبَدَنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "وَقَدْ أَمَاتَ فُؤَادِى الضَّحْكُ مَعْ دَدَنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "أَلَآ أَتُوبُ وَنَيْلُ الْمَوْتِ يَقْصِدُنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ سِرِّ وَمِنْ عَلَنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "وَمِنْ تَقَلُّبِ قَلْبِى وَابْتِسَامِ فَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "أُذْنِى وَعَيْبِى لِمَا يُفْضِى إِلَى ضَرَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "تُصْغِى وَتَنْظُرُ دُونَ الْوَعْظِ وَالْعِبَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "فَتُبْتُ لِلَّهِ لِلْإِصْغَآءِ وَالنَّظَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ سَمْعِى وَمِنْ بَصَرِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "وَمِنْ ضَمِيرِ وَمِنْ فِكْرِ وَمِنْ كَلِمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "وَكَمْ تَجَرَّأْتُ فِى قَوْلِى وَفِى عَلَمِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "عَلَى إِلَاهِى بِئَاثَامٍ غَدَتْ كَبَلِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "مِنْ أَجْلِ ذَا قُلْتُ لَمَّا تُبْتُ مِنْ خَجَلِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ جُرْمِى وَمِنْ زَلَلِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "وَمِنْ كَبَآئِرِ ءَاثَامِى وَمِنْ لَّمَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "يَدِى وَرِجْلِى لِمَا يُخْزِ الْفَتَى بِغَدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "تَجْنِى وَتَمْشِى فَيَا غَمِّى وَيَانَكَدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "لَاكِنْ أَتُوبُ إِلَى رَبِّ الْوَرَى صَمَدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِمَّا قَدْ جَنَتْهُ يَدِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "مِنَ الْخَطَايَا وَمِمَّآ أَقْدَمَتْ قَدَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "قَدْ سَآئَنِى غَفْلَتِى وَغُبْحُ مَاعَمِلَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "كَفِّى وَمَا مِنْ جَمِيعِ السَعْىِ قَدْ تَّرَكَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "فَقُلْتُ لَمَّا الرَّدَى نَفْسِى غَدًا خَشِيَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِمَّا لَمْ تَكُونْ كَسَبَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "كَفِّى وَمَااكْتَسَبَتْ فِى مَبْلَغِ الْحُلُمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "نَفْسِى تَقُودُ حِجَاىَ الدَّهْرَ كَالْفَرَسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "وَلَمْ أَقُلْ فِيهِ شَيْئًا مِثْلَ ذِى الْخَرَسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "أَخْلَيْتُ أَنْفَاسَ نَفْسِى الَّيْلَ فِى الْغَلَسِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ نَّفْسِى وَمِنْ نَّفْسِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "وَخَاطِرِى وَحُضُورِ الْوَهْمِ بِالتُّهَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "طَبْعِى اتِّبَاعُ الْهَوَى وَقِلَّةُ الْوَرَعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "وَالْحِرْصُ وَالْبُخْلُ فِى الْأَمْوَالِ بِالشَّتَعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "لَاكِنَّنِى تُبْتُ لِلْغَفَّارِ ذَا سَرَعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ طَبْعِى وَمِنْ طَمَعِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 65,
+        "text": "وَمِنْ تَحَوُّلِ حَالِى حَالَةَ السَّقَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 66,
+        "text": "أَغْدُو أُحَاوِلُ جَمْعَ الْمَالِ ذَا رَثَعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 67,
+        "text": "وَأُقْسِمُ الدَّهْرَ ظَنًّا أَنَّ لِى وَمَعِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 68,
+        "text": "كَذَا وَعِنْدِى كَذَا لِلْعُجْبِ وَالْجَشَعِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 69,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ قَوْلِى أَنَا وَمَعِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 70,
+        "text": "وَلِى وَعِنْدِى وَمِنْ ظَنِّى وَمِنْ قَسَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 71,
+        "text": "أَصْبَحْتُ مِنْ كَثْرَةِ الْعِصْيَانِ ذَا حَسَنِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 72,
+        "text": "لَاكِنْ رَّجَوْتُ إِلَاهِى أَنْ يُّعَافِيَنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 73,
+        "text": "غَدًا لِقَوْلِىَ لَمَّا الذَّنْبُ خَوَّفِنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 74,
+        "text": "أَسْتَغْفِرُ اللَّهَ غُفْرَانًا يُؤَمِّنُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 75,
+        "text": "مِنَ الْمَخَافَاتِ يَوْمَ الذُّلِّ وَالنَّدَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 76,
+        "text": "قَدْ بَانَ لِى أَنَّ مَا قَدْ كُنْتُ أَكْتُمُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 77,
+        "text": "مِنَ الْمَعَاصِ فَرَبِّى اللَّهُ يَعْلَمُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 78,
+        "text": "فَقُلْتُ ذَاتَوْبَةٍ مِمَّآ أُقَدِّمُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 79,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِمَّا لَسْتُ أَعْلَمُهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 80,
+        "text": "وَمَا عَلِمْتُ وَمَا حَرَّفْتُ بِالْقَلَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 81,
+        "text": "تَنَامُ عَيْنِى وَقَلْبِى كُلَّ أَزْمِنَةٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 82,
+        "text": "وَهِمَّتِى لِلْمَعَالِى غَيْرُ مُرْكَنَةٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 83,
+        "text": "حَتَّى ذُنُوبِى وَنَوْمِى خَفَّفَتْ زِنَتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 84,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ نَّوْمِى وَمِنْ سِنَتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 85,
+        "text": "وَيَقْظَتِى وَبِهِ مَاعِشْتُ مُعْتَصَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 86,
+        "text": "يَوْمِى يُخَوِّفُنِى مِنْ أَجْلِ قِلَّتِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 87,
+        "text": "وَغَفْلَةُ الْعَبْدِ مِنْ أَسْبَابِ ذِلَّتِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 88,
+        "text": "غَدًا لِّذَا قُلْتُ أَوَّابًا لِّمِلَّتِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 89,
+        "text": "أَسْتَغْفِرُ اللَّهَ مِنْ يَّوْمِى وَلَيْلَتِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 90,
+        "text": "وَمِنْ غَدِى قَبْلَ أَنْ يَّبْدُو مِنَ الْعَدَمِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 5,
+        "text": "الْحَمْدُ لِلَّهِ ذِى الْغُفْرَانِ وَالْكَرَمِ ۞ ثُمَّ السَّلَامَانِ عَدَّ الْخَلْقِ كُلِّهِمِ ۞ عَلَى الَّذِى سَادَفِى الْعَرْبَآءِ وَالْعَجَمِ ۞ مُحَمَّدٍ خَيْرِ خَلْقِ اللَّهِ أَلْبِهِمِ ۞ مَنْ نَّرْتَجِى عَوْنَهُ فِى الْهَوْلِ وَالنِّقَمِ",
+        "translations": {
+          "it.karamati": "La lode appartiene ad Allah, Signore del perdono e della generosità; poi i due saluti di pace, quante sono tutte le creature, su colui che ha regnato fra Arabi e non Arabi: Muḥammad, il migliore delle creature di Allah, il più eccellente fra loro, colui del quale speriamo l'aiuto nel terrore e nei castighi.",
+          "en.karamati": "Praise belongs to Allah, Lord of forgiveness and generosity; then the two greetings of peace, as many as all creatures, upon him who was master among Arabs and non-Arabs: Muḥammad, the best of Allah's creatures, the most excellent of them, whose help we hope for in terror and chastisements.",
+          "fr.karamati": "La louange appartient à Allah, Maître du pardon et de la générosité ; puis les deux saluts de paix, autant que toutes les créatures, sur celui qui a régné parmi Arabes et non-Arabes : Muḥammad, le meilleur des créatures d'Allah, le plus excellent d'entre eux, celui dont nous espérons le secours dans la terreur et les châtiments."
+        },
+        "appNumber": 1
+      },
+      {
+        "number": 2,
+        "verseFrom": 6,
+        "verseTo": 10,
+        "text": "وَبَعْدُ فَالْقَلْبُ مِنِّى الْيَوْمَ ذُو أَلَمِ ۞ مِنْ كَثْرَةِ الذَّنْبِ وَالْئَافَاتِ وَالْغُمَمِ ۞ فَقَلْتُ ذَاتَوْبَةٍ لِلَّهِ مِنْ نَّدَمِ ۞ أَسْتَغْفِرُ اللَّهِ مُجْرِى الْفُلْكِ فِى الظُّلَمِ ۞ عَلَى عُبَابٍ مِّنَ التَّيَّارِ مُلْتَطِيمِ",
+        "translations": {
+          "it.karamati": "E dopo ciò: il mio cuore oggi è dolente per l'abbondanza del peccato, delle calamità e delle angosce; e ho detto, pentendomi verso Allah per il rimorso: «Chiedo perdono ad Allah, che fa scorrere le navi nelle tenebre sopra i flutti di una corrente tumultuosa».",
+          "en.karamati": "And after that: my heart today is in pain from the abundance of sin, calamities and sorrows; and I said, repenting to Allah out of remorse: \"I seek forgiveness from Allah, Who makes the ships sail in the darkness upon the billows of a surging current\".",
+          "fr.karamati": "Et ensuite : mon cœur aujourd'hui est endolori par l'abondance du péché, des calamités et des angoisses ; et j'ai dit, me repentant envers Allah par remords : « Je demande pardon à Allah, qui fait voguer les navires dans les ténèbres sur les flots d'un courant tumultueux »."
+        },
+        "appNumber": 2
+      },
+      {
+        "number": 3,
+        "verseFrom": 11,
+        "verseTo": 15,
+        "text": "جِسْمِى ضَعِيفٌ لِّأَسْقَامٍ تَحُلُّ بِهِ ۞ وَبَانَ ضُرِّى وَقَلْبِى غَيْرُ مُنْتَبِهِ ۞ فَقُلْتُ مُسْتَغْفِرًا رَّبًّا أَلُوذُ بِهِ ۞ أَسْتَغْفِرُ اللَّهَ مُنْجِى الْمُسْتَجِيرِ بِهِ ۞ إِذَآ أَلَمَّ بِهِ ضُرٌّ مِّنْ أَلَمِ",
+        "translations": {
+          "it.karamati": "Il mio corpo è debole per le malattie che vi si posano, il mio male è palese e il mio cuore non è vigile; e ho detto, chiedendo perdono a un Signore nel Quale mi rifugio: «Chiedo perdono ad Allah, che salva chi cerca protezione in Lui, quando lo colpisce un male doloroso».",
+          "en.karamati": "My body is weak from the illnesses that settle on it, my harm is manifest and my heart is not watchful; and I said, seeking forgiveness from a Lord in Whom I take refuge: \"I seek forgiveness from Allah, Who saves whoever seeks His protection, when a painful harm befalls him\".",
+          "fr.karamati": "Mon corps est faible par les maladies qui s'y posent, mon mal est manifeste et mon cœur n'est pas vigilant ; et j'ai dit, demandant pardon à un Seigneur en qui je me réfugie : « Je demande pardon à Allah, qui sauve celui qui cherche Sa protection, quand le frappe un mal douloureux »."
+        },
+        "appNumber": 3
+      },
+      {
+        "number": 4,
+        "verseFrom": 16,
+        "verseTo": 20,
+        "text": "كَادَتْ تَّرِينُ عَلَى قَلْبِى الذَّنُوبَ وَعَنْ ۞ خَوْفٍ وَنُورِ الْهُدَى عَاقَتْهُ كُلَّ زَمَنْ ۞ فَقُلْتُ طَالِبَ غُفْرَانِ الْغَفُورِ إِذَنْ ۞ أَسْتَغْفِرُ اللَّهَ غَفَّارَ الذُّنُوبِ لِمَنْ ۞ بِالْإِنْكِسَارِ أَتَى وَالذُّلِّ وَالنَّدَمِ",
+        "translations": {
+          "it.karamati": "I peccati stavano per coprire di ruggine il mio cuore (cf. Corano 83:14), e lo hanno tenuto lontano, in ogni tempo, dal timore e dalla luce della retta guida; allora ho detto, chiedendo il perdono del Perdonatore: «Chiedo perdono ad Allah, che perdona i peccati a chi viene con la contrizione, l'umiliazione e il rimorso».",
+          "en.karamati": "Sins were about to rust over my heart (cf. Qurʾān 83:14), and kept it away, at all times, from fear and from the light of guidance; so I said, seeking the forgiveness of the Forgiving: \"I seek forgiveness from Allah, Who forgives sins to whoever comes with brokenness, humility and remorse\".",
+          "fr.karamati": "Les péchés allaient couvrir de rouille mon cœur (cf. Coran 83:14), et l'ont tenu éloigné, en tout temps, de la crainte et de la lumière de la droite guidance ; alors j'ai dit, demandant le pardon du Pardonneur : « Je demande pardon à Allah, qui pardonne les péchés à celui qui vient avec la contrition, l'humiliation et le remords »."
+        },
+        "appNumber": 4
+      },
+      {
+        "number": 5,
+        "verseFrom": 21,
+        "verseTo": 25,
+        "text": "عَيْبِى جَلِىٌّ فَلَا يَخْفَى عَلَى الْعُقَلَآ ۞ لَاكِنْ رَّبِّىَ سَتَّارَ الْعُيُوبِ فَلَا ۞ أَزَالُ طَالِبَ سِتْرٍ قَآئِلًا وَجِلَا ۞ أَسْتَغْفِرُ اللَّهَ سَتَّارَ الْعُيُوبِ عَلَى ۞ أَهْلِ الْعُيُوبِ وَمُنْجِيهِمْ مِّنَ النِّقَمِ",
+        "translations": {
+          "it.karamati": "Il mio difetto è palese e non è nascosto agli assennati, ma il mio Signore copre i difetti; e io non cesso di chiedere la Sua copertura, dicendo con timore: «Chiedo perdono ad Allah, che copre i difetti di chi ha difetti e li salva dai castighi».",
+          "en.karamati": "My fault is plain and not hidden from the wise, but my Lord is the Coverer of faults; and I do not cease asking for His covering, saying in fear: \"I seek forgiveness from Allah, Who covers the faults of those with faults and saves them from chastisements\".",
+          "fr.karamati": "Mon défaut est manifeste et n'est pas caché aux gens sensés, mais mon Seigneur couvre les défauts ; et je ne cesse de demander Sa couverture, disant avec crainte : « Je demande pardon à Allah, qui couvre les défauts de ceux qui ont des défauts et les sauve des châtiments »."
+        },
+        "appNumber": 5
+      },
+      {
+        "number": 6,
+        "verseFrom": 26,
+        "verseTo": 30,
+        "text": "نُطْقِى فُضُولٌ وَقَلْبِى النُّورَ لَمْ يَذُقِ ۞ وَدَيْدَنِى غَيْرُ مَمْدُوحٍ فَيَا حُمُوقِ ۞ أَقُولُ مُسْتَغْفِرًا فِى الَّيْلِ ذَآ أَرَقِ ۞ أَسْتَغْفِرُ اللَّهَ مِنْ نُّطْقِى وَمِنْ خُلُقِ ۞ وَشَيْنِ شَأْنِى وَمِنْ شَكْلِى وَمِنْ شِيَمِ",
+        "translations": {
+          "it.karamati": "Il mio parlare è superfluo, il mio cuore non ha gustato la luce e la mia abitudine non è lodevole: o mia stoltezza! Dico, chiedendo perdono nella notte, insonne: «Chiedo perdono ad Allah per il mio parlare e per il mio carattere, per la bruttura del mio stato, per il mio aspetto e per le mie indoli».",
+          "en.karamati": "My speech is idle, my heart has not tasted the light and my habit is not praiseworthy: O my folly! I say, seeking forgiveness in the night, sleepless: \"I seek forgiveness from Allah for my speech and my character, for the ugliness of my state, for my bearing and for my traits\".",
+          "fr.karamati": "Ma parole est superflue, mon cœur n'a pas goûté la lumière et mon habitude n'est pas louable : ô ma sottise ! Je dis, demandant pardon dans la nuit, insomniaque : « Je demande pardon à Allah pour ma parole et pour mon caractère, pour la laideur de mon état, pour mon allure et pour mes penchants »."
+        },
+        "appNumber": 6
+      },
+      {
+        "number": 7,
+        "verseFrom": 31,
+        "verseTo": 35,
+        "text": "سِرِّى قَبِيحٌ لِّضُعْفِ الْقَلْبِ وَالْبَدَنِ ۞ وَقَدْ أَمَاتَ فُؤَادِى الضَّحْكُ مَعْ دَدَنِ ۞ أَلَآ أَتُوبُ وَنَيْلُ الْمَوْتِ يَقْصِدُنِ ۞ أَسْتَغْفِرُ اللَّهَ مِنْ سِرِّ وَمِنْ عَلَنِ ۞ وَمِنْ تَقَلُّبِ قَلْبِى وَابْتِسَامِ فَمِ",
+        "translations": {
+          "it.karamati": "Il mio intimo è brutto per la debolezza del cuore e del corpo, e il riso insieme al gioco ha fatto morire il mio cuore: non mi pentirò, mentre la morte mi prende di mira? «Chiedo perdono ad Allah per il segreto e per il palese, per il volgersi del mio cuore e per il sorriso della bocca».",
+          "en.karamati": "My inward is ugly through weakness of heart and body, and laughter with play has killed my heart: shall I not repent, while death takes aim at me? \"I seek forgiveness from Allah for the secret and the open, for the turning of my heart and the smiling of the mouth\".",
+          "fr.karamati": "Mon intime est laid par la faiblesse du cœur et du corps, et le rire avec le jeu a fait mourir mon cœur : ne me repentirai-je pas, alors que la mort me vise ? « Je demande pardon à Allah pour le secret et pour le public, pour le retournement de mon cœur et pour le sourire de la bouche »."
+        },
+        "appNumber": 7
+      },
+      {
+        "number": 8,
+        "verseFrom": 36,
+        "verseTo": 40,
+        "text": "أُذْنِى وَعَيْبِى لِمَا يُفْضِى إِلَى ضَرَرِ ۞ تُصْغِى وَتَنْظُرُ دُونَ الْوَعْظِ وَالْعِبَرِ ۞ فَتُبْتُ لِلَّهِ لِلْإِصْغَآءِ وَالنَّظَرِ ۞ أَسْتَغْفِرُ اللَّهَ مِنْ سَمْعِى وَمِنْ بَصَرِ ۞ وَمِنْ ضَمِيرِ وَمِنْ فِكْرِ وَمِنْ كَلِمِ",
+        "translations": {
+          "it.karamati": "Il mio orecchio e il mio occhio prestano ascolto e guardano ciò che conduce al danno, non all'esortazione e agli insegnamenti; mi sono dunque pentito verso Allah dell'ascoltare e del guardare: «Chiedo perdono ad Allah per il mio udito e per la vista, per l'intimo, per il pensiero e per le parole».",
+          "en.karamati": "My ear and my eye listen and look at what leads to harm, not to admonition and lessons; so I repented to Allah of listening and looking: \"I seek forgiveness from Allah for my hearing and my sight, for the inward, for thought and for words\".",
+          "fr.karamati": "Mon oreille et mon œil écoutent et regardent ce qui mène au mal, non l'exhortation et les leçons ; je me suis donc repenti envers Allah d'écouter et de regarder : « Je demande pardon à Allah pour mon ouïe et pour ma vue, pour l'intime, pour la pensée et pour les paroles »."
+        },
+        "appNumber": 8
+      },
+      {
+        "number": 9,
+        "verseFrom": 41,
+        "verseTo": 45,
+        "text": "وَكَمْ تَجَرَّأْتُ فِى قَوْلِى وَفِى عَلَمِى ۞ عَلَى إِلَاهِى بِئَاثَامٍ غَدَتْ كَبَلِى ۞ مِنْ أَجْلِ ذَا قُلْتُ لَمَّا تُبْتُ مِنْ خَجَلِى ۞ أَسْتَغْفِرُ اللَّهَ مِنْ جُرْمِى وَمِنْ زَلَلِى ۞ وَمِنْ كَبَآئِرِ ءَاثَامِى وَمِنْ لَّمَمِ",
+        "translations": {
+          "it.karamati": "Quante volte, nel mio dire e nel mio agire, ho osato contro il mio Dio con peccati divenuti mie catene! Per questo ho detto, quando mi sono pentito per la mia vergogna: «Chiedo perdono ad Allah per il mio crimine e per il mio errore, per i miei grandi peccati e per le colpe lievi».",
+          "en.karamati": "How often, in my words and my deeds, have I dared against my God with sins that became my chains! For this I said, when I repented in my shame: \"I seek forgiveness from Allah for my crime and my slip, for my great sins and the lesser faults\".",
+          "fr.karamati": "Que de fois, dans ma parole et dans mon agir, j'ai osé contre mon Dieu avec des péchés devenus mes chaînes ! C'est pourquoi j'ai dit, quand je me suis repenti par honte : « Je demande pardon à Allah pour mon crime et pour mon faux pas, pour mes grands péchés et pour les fautes légères »."
+        },
+        "appNumber": 9
+      },
+      {
+        "number": 10,
+        "verseFrom": 46,
+        "verseTo": 50,
+        "text": "يَدِى وَرِجْلِى لِمَا يُخْزِ الْفَتَى بِغَدِ ۞ تَجْنِى وَتَمْشِى فَيَا غَمِّى وَيَانَكَدِ ۞ لَاكِنْ أَتُوبُ إِلَى رَبِّ الْوَرَى صَمَدِ ۞ أَسْتَغْفِرُ اللَّهَ مِمَّا قَدْ جَنَتْهُ يَدِ ۞ مِنَ الْخَطَايَا وَمِمَّآ أَقْدَمَتْ قَدَمِ",
+        "translations": {
+          "it.karamati": "La mia mano commette e il mio piede cammina verso ciò che domani svergognerà l'uomo: o mia angoscia, o mia pena! Ma mi pento verso il Signore delle creature, l'Assoluto: «Chiedo perdono ad Allah per le colpe che la mia mano ha commesso e per ciò verso cui il mio piede ha osato avanzare».",
+          "en.karamati": "My hand commits and my foot walks towards what will shame a man tomorrow: O my grief, O my distress! But I repent to the Lord of creatures, the Self-Sufficient: \"I seek forgiveness from Allah for the faults my hand has committed and for what my foot has dared to step towards\".",
+          "fr.karamati": "Ma main commet et mon pied marche vers ce qui demain couvrira l'homme de honte : ô mon angoisse, ô ma peine ! Mais je me repens envers le Seigneur des créatures, l'Absolu : « Je demande pardon à Allah pour les fautes qu'a commises ma main et pour ce vers quoi mon pied s'est avancé »."
+        },
+        "appNumber": 10
+      },
+      {
+        "number": 11,
+        "verseFrom": 51,
+        "verseTo": 55,
+        "text": "قَدْ سَآئَنِى غَفْلَتِى وَغُبْحُ مَاعَمِلَتْ ۞ كَفِّى وَمَا مِنْ جَمِيعِ السَعْىِ قَدْ تَّرَكَتْ ۞ فَقُلْتُ لَمَّا الرَّدَى نَفْسِى غَدًا خَشِيَتْ ۞ أَسْتَغْفِرُ اللَّهَ مِمَّا لَمْ تَكُونْ كَسَبَتْ ۞ كَفِّى وَمَااكْتَسَبَتْ فِى مَبْلَغِ الْحُلُمِ",
+        "translations": {
+          "it.karamati": "Mi ha afflitto la mia negligenza e la bruttezza di ciò che ha fatto la mia mano, e di tutto l'impegno che ha tralasciato; e ho detto, quando la mia anima ha temuto la rovina di domani: «Chiedo perdono ad Allah per ciò che la mia mano non aveva acquisito e per ciò che ha acquisito al raggiungimento della pubertà».",
+          "en.karamati": "My heedlessness has grieved me, and the ugliness of what my hand has done, and of all the striving it has left undone; and I said, when my soul feared ruin tomorrow: \"I seek forgiveness from Allah for what my hand had not earned and what it earned on reaching puberty\".",
+          "fr.karamati": "M'ont affligé ma négligence et la laideur de ce qu'a fait ma main, et de tout l'effort qu'elle a délaissé ; et j'ai dit, quand mon âme a craint la perdition de demain : « Je demande pardon à Allah pour ce que ma main n'avait pas acquis et pour ce qu'elle a acquis à l'âge de la puberté »."
+        },
+        "appNumber": 11
+      },
+      {
+        "number": 12,
+        "verseFrom": 56,
+        "verseTo": 60,
+        "text": "نَفْسِى تَقُودُ حِجَاىَ الدَّهْرَ كَالْفَرَسِ ۞ وَلَمْ أَقُلْ فِيهِ شَيْئًا مِثْلَ ذِى الْخَرَسِ ۞ أَخْلَيْتُ أَنْفَاسَ نَفْسِى الَّيْلَ فِى الْغَلَسِ ۞ أَسْتَغْفِرُ اللَّهَ مِنْ نَّفْسِى وَمِنْ نَّفْسِى ۞ وَخَاطِرِى وَحُضُورِ الْوَهْمِ بِالتُّهَمِ",
+        "translations": {
+          "it.karamati": "La mia anima guida sempre il mio intelletto come (si guida) un cavallo, e io non ho detto nulla, come un muto; ho lasciato vuoti (di ricordo) i respiri della mia anima nella notte, nell'oscurità dell'alba: «Chiedo perdono ad Allah per la mia anima e per il mio respiro, per il mio pensiero e per la presenza dell'illusione con i sospetti».",
+          "en.karamati": "My soul ever leads my intellect as (one leads) a horse, and I said nothing about it, like a mute; I left the breaths of my soul empty (of remembrance) at night, in the dark before dawn: \"I seek forgiveness from Allah for my soul and for my breath, for my thought and for the presence of illusion with suspicions\".",
+          "fr.karamati": "Mon âme mène toujours mon intelligence comme (on mène) un cheval, et je n'ai rien dit, tel un muet ; j'ai laissé vides (de rappel) les souffles de mon âme dans la nuit, dans l'obscurité de l'aube : « Je demande pardon à Allah pour mon âme et pour mon souffle, pour ma pensée et pour la présence de l'illusion avec les soupçons »."
+        },
+        "appNumber": 12
+      },
+      {
+        "number": 13,
+        "verseFrom": 61,
+        "verseTo": 65,
+        "text": "طَبْعِى اتِّبَاعُ الْهَوَى وَقِلَّةُ الْوَرَعِ ۞ وَالْحِرْصُ وَالْبُخْلُ فِى الْأَمْوَالِ بِالشَّتَعِ ۞ لَاكِنَّنِى تُبْتُ لِلْغَفَّارِ ذَا سَرَعِ ۞ أَسْتَغْفِرُ اللَّهَ مِنْ طَبْعِى وَمِنْ طَمَعِى ۞ وَمِنْ تَحَوُّلِ حَالِى حَالَةَ السَّقَمِ",
+        "translations": {
+          "it.karamati": "La mia natura è seguire la passione, con poco scrupolo, cupidigia e avarizia nelle ricchezze, con avidità; ma mi sono pentito, prontamente, verso il Perdonatore: «Chiedo perdono ad Allah per la mia natura e per la mia avidità, e per il mutare del mio stato nello stato della malattia».",
+          "en.karamati": "My nature is to follow passion, with little scrupulousness, greed and miserliness in wealth, with avidity; but I have repented, promptly, to the Forgiver: \"I seek forgiveness from Allah for my nature and my greed, and for the turning of my state into the state of sickness\".",
+          "fr.karamati": "Ma nature est de suivre la passion, avec peu de scrupule, convoitise et avarice dans les richesses, avec avidité ; mais je me suis repenti, promptement, envers le Pardonneur : « Je demande pardon à Allah pour ma nature et pour ma convoitise, et pour le changement de mon état en état de maladie »."
+        },
+        "appNumber": 13
+      },
+      {
+        "number": 14,
+        "verseFrom": 66,
+        "verseTo": 70,
+        "text": "أَغْدُو أُحَاوِلُ جَمْعَ الْمَالِ ذَا رَثَعِ ۞ وَأُقْسِمُ الدَّهْرَ ظَنًّا أَنَّ لِى وَمَعِى ۞ كَذَا وَعِنْدِى كَذَا لِلْعُجْبِ وَالْجَشَعِ ۞ أَسْتَغْفِرُ اللَّهَ مِنْ قَوْلِى أَنَا وَمَعِى ۞ وَلِى وَعِنْدِى وَمِنْ ظَنِّى وَمِنْ قَسَمِ",
+        "translations": {
+          "it.karamati": "Esco al mattino tentando di accumulare ricchezze, avido, e giuro sempre, credendo che questo è mio e con me e quest'altro presso di me, per vanità e ingordigia: «Chiedo perdono ad Allah per il mio dire \"io\" e \"con me\", \"mio\" e \"presso di me\", per la mia supposizione e per il giuramento».",
+          "en.karamati": "I go out in the morning trying to amass wealth, greedy, and I ever swear, thinking that this is mine and with me and that is in my keeping, out of vanity and voracity: \"I seek forgiveness from Allah for my saying 'I' and 'with me', 'mine' and 'in my keeping', for my supposing and for swearing\".",
+          "fr.karamati": "Je sors au matin tentant d'amasser des richesses, avide, et je jure sans cesse, croyant que ceci est à moi et avec moi et cela chez moi, par vanité et voracité : « Je demande pardon à Allah pour mon dire \"moi\" et \"avec moi\", \"à moi\" et \"chez moi\", pour ma supposition et pour le serment »."
+        },
+        "appNumber": 14
+      },
+      {
+        "number": 15,
+        "verseFrom": 71,
+        "verseTo": 75,
+        "text": "أَصْبَحْتُ مِنْ كَثْرَةِ الْعِصْيَانِ ذَا حَسَنِ ۞ لَاكِنْ رَّجَوْتُ إِلَاهِى أَنْ يُّعَافِيَنِى ۞ غَدًا لِقَوْلِىَ لَمَّا الذَّنْبُ خَوَّفِنِى ۞ أَسْتَغْفِرُ اللَّهَ غُفْرَانًا يُؤَمِّنُنِى ۞ مِنَ الْمَخَافَاتِ يَوْمَ الذُّلِّ وَالنَّدَمِ",
+        "translations": {
+          "it.karamati": "Per l'abbondanza della disobbedienza sono divenuto afflitto, ma ho sperato che il mio Dio mi risani domani, per ciò che ho detto quando il peccato mi ha atterrito: «Chiedo perdono ad Allah, d'un perdono che mi renda sicuro dai timori nel giorno dell'umiliazione e del rimorso».",
+          "en.karamati": "From the abundance of disobedience I have become grieved, but I have hoped that my God will heal me tomorrow, for what I said when sin terrified me: \"I seek forgiveness from Allah, with a forgiveness that makes me safe from fears on the day of humiliation and remorse\".",
+          "fr.karamati": "Par l'abondance de la désobéissance je suis devenu affligé, mais j'ai espéré que mon Dieu me guérisse demain, pour ce que j'ai dit quand le péché m'a effrayé : « Je demande pardon à Allah, d'un pardon qui me mette en sûreté contre les craintes au jour de l'humiliation et du remords »."
+        },
+        "appNumber": 15
+      },
+      {
+        "number": 16,
+        "verseFrom": 76,
+        "verseTo": 80,
+        "text": "قَدْ بَانَ لِى أَنَّ مَا قَدْ كُنْتُ أَكْتُمُهُ ۞ مِنَ الْمَعَاصِ فَرَبِّى اللَّهُ يَعْلَمُهُ ۞ فَقُلْتُ ذَاتَوْبَةٍ مِمَّآ أُقَدِّمُهُ ۞ أَسْتَغْفِرُ اللَّهَ مِمَّا لَسْتُ أَعْلَمُهُ ۞ وَمَا عَلِمْتُ وَمَا حَرَّفْتُ بِالْقَلَمِ",
+        "translations": {
+          "it.karamati": "Mi è apparso chiaro che le disobbedienze che solevo nascondere, il mio Signore, Allah, le conosce; e ho detto, pentito di ciò che (ora) presento: «Chiedo perdono ad Allah per ciò che non conosco, per ciò che ho saputo e per ciò che ho alterato con il calamo».",
+          "en.karamati": "It has become clear to me that the disobediences I used to hide, my Lord, Allah, knows them; and I said, repentant of what I (now) present: \"I seek forgiveness from Allah for what I do not know, for what I have known and for what I have altered with the pen\".",
+          "fr.karamati": "Il m'est apparu clairement que les désobéissances que j'avais coutume de cacher, mon Seigneur, Allah, les connaît ; et j'ai dit, repentant de ce que je présente : « Je demande pardon à Allah pour ce que je ne connais pas, pour ce que j'ai su et pour ce que j'ai altéré avec le calame »."
+        },
+        "appNumber": 16
+      },
+      {
+        "number": 17,
+        "verseFrom": 81,
+        "verseTo": 85,
+        "text": "تَنَامُ عَيْنِى وَقَلْبِى كُلَّ أَزْمِنَةٍ ۞ وَهِمَّتِى لِلْمَعَالِى غَيْرُ مُرْكَنَةٍ ۞ حَتَّى ذُنُوبِى وَنَوْمِى خَفَّفَتْ زِنَتِى ۞ أَسْتَغْفِرُ اللَّهَ مِنْ نَّوْمِى وَمِنْ سِنَتِى ۞ وَيَقْظَتِى وَبِهِ مَاعِشْتُ مُعْتَصَمِ",
+        "translations": {
+          "it.karamati": "Il mio occhio e il mio cuore dormono in ogni tempo, e la mia aspirazione non è rivolta alle altezze, tanto che i miei peccati e il mio sonno hanno alleggerito il mio peso: «Chiedo perdono ad Allah per il mio sonno, il mio sopore e la mia veglia: in Lui, finché vivo, è il mio rifugio».",
+          "en.karamati": "My eye and my heart sleep at all times, and my aspiration is not turned to the heights, so that my sins and my sleep have lightened my weight: \"I seek forgiveness from Allah for my sleep, my drowsiness and my waking: in Him, as long as I live, is my refuge\".",
+          "fr.karamati": "Mon œil et mon cœur dorment en tout temps, et mon aspiration n'est pas tournée vers les hauteurs, si bien que mes péchés et mon sommeil ont allégé mon poids : « Je demande pardon à Allah pour mon sommeil, ma somnolence et ma veille : en Lui, tant que je vis, est mon refuge »."
+        },
+        "appNumber": 17
+      },
+      {
+        "number": 18,
+        "verseFrom": 86,
+        "verseTo": 90,
+        "text": "يَوْمِى يُخَوِّفُنِى مِنْ أَجْلِ قِلَّتِهِ ۞ وَغَفْلَةُ الْعَبْدِ مِنْ أَسْبَابِ ذِلَّتِهِ ۞ غَدًا لِّذَا قُلْتُ أَوَّابًا لِّمِلَّتِهِ ۞ أَسْتَغْفِرُ اللَّهَ مِنْ يَّوْمِى وَلَيْلَتِهِ ۞ وَمِنْ غَدِى قَبْلَ أَنْ يَّبْدُو مِنَ الْعَدَمِ",
+        "translations": {
+          "it.karamati": "Il mio giorno mi spaventa per la sua brevità, e la negligenza del servo è tra le cause della sua umiliazione domani; per questo ho detto, tornando pentito alla sua religione: «Chiedo perdono ad Allah per il mio giorno e la sua notte, e per il mio domani prima che emerga dal nulla».",
+          "en.karamati": "My day frightens me by its shortness, and the servant's heedlessness is among the causes of his humiliation tomorrow; for this I said, returning penitent to his religion: \"I seek forgiveness from Allah for my day and its night, and for my tomorrow before it emerges from nothingness\".",
+          "fr.karamati": "Mon jour m'effraie par sa brièveté, et la négligence du serviteur est parmi les causes de son humiliation demain ; c'est pourquoi j'ai dit, revenant repentant à sa religion : « Je demande pardon à Allah pour mon jour et sa nuit, et pour mon lendemain avant qu'il n'émerge du néant »."
+        },
+        "appNumber": 18
+      }
+    ]
+  }
+}

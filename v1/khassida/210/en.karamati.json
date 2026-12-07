@@ -1,0 +1,43 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 210,
+    "name": "Kufiitu",
+    "transliterationName": "Kufiitu",
+    "meter": null,
+    "edition": "en.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "I have been spared every harm, O Allah, by the secret of \"There is no god but Allah\"."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Grant me my aim as I desire it, by the secret of \"There is no god but Allah\"."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Make the difficult easy for me as I desire it, by the secret of \"There is no god but Allah\"."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Upon the Prophet, the Chosen One, O Allah, send blessing with \"There is no god but Allah\"."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "(Be) the blessing of the Enricher (Al-Mughnī), with the peace of Allah, by the secret of \"There is no god but Allah\"."
+      }
+    ]
+  }
+}

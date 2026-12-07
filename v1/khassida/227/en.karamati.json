@@ -1,0 +1,31 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 227,
+    "name": "Nafahani",
+    "transliterationName": "Nafahani",
+    "meter": null,
+    "edition": "en.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "He has benefited me Who is neither son nor father (cf. Qurʾān 112:3), and so my soul has found peace."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Upon him who was born the best of sons and the best of fathers, in the best of lands (Mecca),"
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "with his Family, his Companions and those who praise, (be) the blessing of the Lord of the mighty Throne, the Self-Sufficient (Aṣ-Ṣamad)."
+      }
+    ]
+  }
+}

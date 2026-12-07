@@ -15,7 +15,7 @@ https://cdn.jsdelivr.net/gh/DaurDiop/khassida_dataset@main/v1
 | Endpoint | Contenuto |
 |---|---|
 | `/editions.json` | Edizioni disponibili (testo arabo, trascrizione, traduzioni) |
-| `/khassidas.json` | Elenco delle 193 khassida con metadati ed edizioni disponibili |
+| `/khassidas.json` | Elenco delle 247 khassida con metadati ed edizioni disponibili |
 | `/khassida/{number}.json` | Khassida completa con tutte le edizioni |
 | `/khassida/{number}/{edition}.json` | Khassida con una sola edizione (es. `/khassida/9/it.karamati.json`) |
 
@@ -40,12 +40,12 @@ Per fissare una versione stabile sostituisci `@main` con un tag o un commit (es.
 | Identificatore | Lingua | Unità | Copertura |
 |---|---|---|---|
 | `khassida-uthmani` | ar | verso | tutte |
-| `transliteration` | — | verso | tutte |
-| `fr.translation` | fr | verso | quasi tutte |
+| `transliteration` | — | verso | 193 khassida (non le 54 aggiunte dall'app) |
+| `fr.translation` | fr | verso | quasi tutte le 193 originali |
 | `en.translation` | en | verso | parziale |
-| `it.karamati` | it | bayt | tutte (111 khassida dell'app Karamati Khatou Yadi) |
-| `en.karamati` | en | bayt | tutte (111 khassida dell'app Karamati Khatou Yadi) |
-| `fr.karamati` | fr | bayt | tutte (111 khassida dell'app Karamati Khatou Yadi) |
+| `it.karamati` | it | bayt | tutte (154 opere dell'app Karamati Khatou Yadi) |
+| `en.karamati` | en | bayt | tutte (154 opere dell'app Karamati Khatou Yadi) |
+| `fr.karamati` | fr | bayt | tutte (154 opere dell'app Karamati Khatou Yadi) |
 
 Il campo `editions` in `/khassidas.json` indica quali edizioni sono disponibili per ciascuna khassida.
 
@@ -107,7 +107,12 @@ python3 scripts/import_karamati.py ../karamati-khatou-yadi
 python3 scripts/build_api.py
 ```
 
-Il testo dell'app è curato a mano, quindi ha la precedenza: se il testo arabo di una khassida importata differisce da quello del dataset, `import_karamati.py` lo sostituisce con quello dell'app e segnala la correzione.
+Il testo dell'app (`traduzioni/ar/`) è curato a mano, quindi ha la precedenza. `import_karamati.py`:
+
+- abbina ogni parte dell'app alla khassida del dataset con lo stesso testo iniziale (non per nome) e le dà il nome dell'app;
+- sostituisce il testo arabo con quello dell'app, conservando trascrizione e traduzioni dei segmenti già presenti, e segnala correzioni e segmenti aggiunti;
+- aggiunge in fondo al dataset, come nuove khassida, le parti dell'app che non ha (senza trascrizione e con `meter: null`);
+- ignora i file ausiliari `-tarjuman`, `-khatima` e `-sections`.
 
 La CI esegue `python3 scripts/build_api.py --check` a ogni push e fallisce se il dataset non è valido o se `v1/` non è stato rigenerato.
 

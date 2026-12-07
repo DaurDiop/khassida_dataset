@@ -1,0 +1,1214 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 219,
+    "name": "Mimiya 2",
+    "transliterationName": "Mimiya 2",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى قَدْ قَادَ لِى مَلِكِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "سِرًّا جِهَاتِى كَفَى مَكْرًا قَدِ انْبَرَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى لِى قَادَ خِدْمَتَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "وَقَادَ لِى مِنْهُ سِرًّا يُفْحِمُ الْعُلَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "قَدْ قَادَ لِى اللَّهُ بِالْمَاحِى طَرَآئِقَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "صَلَّى عَلَيْهِ الَّذِى مَا صَانَ مَا عَلِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "عَلَيْهِ تَسْلِيمُ مَنْ يُّخْفِى وَيُعْلِنُ مَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "شَافِى الْوَرَى سَرْمَدًا سِرًّا قَدِ اكْتَتَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "فِى الْئَالِ وَالصَّحْبِ مَا فَازَ امْرُؤٌا أَبَدًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "بِحُسْنِ ظَنَّ بِلَا نُكْرٍ يُرِى نَدَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "وَمَا الْمُفِيدُ أَفَادَ الْمُسْتَفِيدَ بِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "وَمَا يَقُودُ لِمَنْ نَّالَ الرِّضَى نِعَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "وَهْوَ النَّصِيحُ الَّذِى الْمُغْنِى يُكَرِّمُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "بِجَاهِهِۦ وَأَرَانِى بَعْضَ مَا كُتِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "وَهْوَ الْوَصُولُ الَّذِى الْوَهَّابُ أَوْصَلَنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "لَهُ بِهِۦ زَآئِدًا بِى بَعْضَ مَنْ عَلِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "وَهْوَ الشُّجَاعُ الَّذِى الرَّحْمَانُ يَعْصِمُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "بِهِۦ مِنَ النَّاسِ طُرًا فَالْأَذَى انْصَرَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "وَهْوَ الْوَكِيلُ الَّذِى الْمَنَّانُ يُسْعِدُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "بِهِۦ وَزَحْزَحَ شَكِّى قَبْلُ وَالْغُمَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "وَهْوَ الْعَلِىُّ الَّذِى الْحَنَّانُ يُظْهِرُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "بِجَاهِهِۦ وَأَزَالَ الضَّيْقَ وَالسَّأَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "وَهْوَ الْقَوِىُّ الَّذِى الْهَادِى يُثَبِّتُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "بِهِۦ وَسَاقَ لِغَيْرِى جُمْلَةَ الْخُصَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "وَهْوَ الْمَنِيعُ الَّذِى الْكَافِى يَحُولُ بِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "بَيْنِى وَبَيْنَ الَّذِى عَنْ خَيْرِهِ انْفَصَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "وَهْوَ الْبَشِيرُ الَّذِى الْهَادِى يُبَشِّرُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "بِجَاهِهِۦ وَوَقَانِى السَّهْوَ وَالْوَهَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "وَهْوَ الَّذِى الْبَرُّ يَحْمِينِى وَيَكْلَأُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "بِجَاهِهِۦ وَانْثَنَى لِى فُرْحَةُ الْكُرَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "وَهْوَ الْعَظِيمُ الَّذِى الْبَاقِى يُعَظِّمُنِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "بِجَاهِهِۦ مُذْ كَفَانِى كُلَّ مَاارْتَكَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "وَهْوَ الَّذِى لِى أَلَانَ اللَّهُ أَهْلَ قِلًى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "بِجَاهِهِۦ مُذْ كَفَانِى كُلَّ مَنْ ظَلَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 35,
+        "text": "وَهْوَ الَّذِى قَادَ لِى الْبَاقِى بُشَارَتَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 36,
+        "text": "بِجَاهِهِۦ مُذْ جَلَا لِى خَيْرَ مَاانْبَهَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 37,
+        "text": "وَهْوَ الَّذِى قَادَ لِى الْهَادِى هِدَايَتَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 38,
+        "text": "بِجَاهِهِۦ زَآئِدًا بِى كُلَّ مَنْ عَلِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 39,
+        "text": "وَهْوَ الَّذِى قَدْ حَبَانِى بِالْمُنَى كَرَمًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 40,
+        "text": "رَبِّى بِهِۦ وَبِخَطِّى يُنْشِطُ الْعُلَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 41,
+        "text": "وَهْوَ الَّذِى جَادَ لِى بِالْكَشْفِ مُشْتَرِيًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 42,
+        "text": "مِّنِّى بِهِۦ اللَّهُ مَالَمْ يَبْدُ مُنْكَتِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 43,
+        "text": "صَلَّى عَلَيْهِ الَّذِى قَدْ قَادَهُ لِعُلًى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 44,
+        "text": "حَتَّى اعْتَلَى فَآئِقًا كُلَّ الْوَرَى عَلَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 45,
+        "text": "عَلَيْهِ سَلَّمَ مَنْ لِّى قَادَ خِدْمَتَهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 46,
+        "text": "فِى السِّرِّ وَالْجَهْرِ حَتَّى زَادَ بِى الْكُرَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 47,
+        "text": "هُوَ الْإِمَامُ إِمَامُ الْمُرْسَلِينَ مَعًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 48,
+        "text": "وَالْأَنْبِيَآءِ يَقِيهِمْ فِى الْجَوَى الْغُمَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 49,
+        "text": "يَوْمَ الْقِيَامَةِ تَاتِى الرُّسْلُ قَاطِبَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 50,
+        "text": "وَالْأنْبِيَآءُ لَهُ وَالْكُلُّ قَدْ وَكِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 51,
+        "text": "يَقُولُ كُلُّهُمُ نَفْسِى وَأَحْمَدُنَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 52,
+        "text": "يَقُولُ أُمَّتِىَ ارْحَمْ خَيْرَ مَنْ رَّحِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 53,
+        "text": "وَأُمَّهُمْ لَيْلَةَ الْإِسْرَآ وَجَاوَزَهُمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "حَتَّى دَنَا بِارْتِقَآءٍ مِنْ سَمآ لِسَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "هَلْ قَدَّمُوهُ وَصَارُواْ مُقْتَدِينَ بِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "وَكُلُّ أَمَّ خِيَارًا شَأْنُهُمْ عَظُمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "أَجَلْ إِذَ الشَّمْسُ تُخْفِى كَوْكَبًا أَبَدًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "مَّعَ السِّنِمَّا رِمَهْمَى زَحْزَحَتْ ظُلَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى لَاذَ الْكِرَامُ بِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "لَمَّا دَرَوْاْ أَنَّهُ فَاقَ الْوَرَى كَرَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "وَمَا مَضَى مِنْ رَّئِيسٍ حَازَ مَرْتَبَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "إِلَّا وَلَاذَ بِهِۦ كَىْ لَايَرَى أَلَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "أَجْدَادَهُ الْكُرَمَآ لَاذُواْ بِهِۦ وَحَوَوْاْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "بِهِۦ الْمَقَامَاتِ وَالتَّقْرِيبَ وَالنِّعَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 65,
+        "text": "لِنُورِهِۦ سَجَدَتْ أَمْلَاكُ مُرْسِلِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 66,
+        "text": "لِلْجَدِّ ءَادَامَ نُورًا فِيهِ مُنْكَتِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 67,
+        "text": "لِلْمُصْطَفَى خَيْرِ خَلْقِ اللَّهِ قَاتِبَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 68,
+        "text": "مَّالَمْ يَكُنْ لِّرَئِيسٍ شَأْنُهُ فَخُمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 69,
+        "text": "لَهُ لَدَى اللَّهِ مَالَمْ يَدْرِهِۦ بَشَرٌ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 70,
+        "text": "أَوْجِنٌّ أَوْمَلَكٌ سِرًّا قَدِ انْبَهَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 71,
+        "text": "الْأَنْبِيَآ وَجَمِيعُ الْمُرْسَلِينَ مَعًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 72,
+        "text": "حَازُواْ بِهِۦ مَاابْتَغَوْاْ مُذْ صِينَ مُكْتَتَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 73,
+        "text": "حَازُواْ جِمِيعًا بِهِۦ قَبْلَ الْوِلَادَةِ مَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 74,
+        "text": "لِغَيْرِهِمْ سَاقَ عَارًا يُخْجِلُ الْكُرَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 75,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى مَازَالَ مُنْتَخَبًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 76,
+        "text": "مِّنْ سَادَةٍ كُلُّ قَرْمٍ مِّنْهُمُ انْفَخَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 77,
+        "text": "نَدْبٌ كَرِيمٌ مِّنَ الْأَخْيَارِ وَالْكُرَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 78,
+        "text": "غُرٍّ جَحَاجِحَ غُرٍّ فَضْلُهُمْ عَظُمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 79,
+        "text": "قَدُ اصْطُفِى مِنْ خِيَارٍ مَّآ أَتَى أَحَدٌ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 80,
+        "text": "مِّنْهُمْ بِمَا يُخْجِلُ الْأَخْيَارَ وَالْعُظَمَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 81,
+        "text": "بِجَاهِهِۦ لَمْ يَمِلْ لِّلذَّنْبِ ءَادَمُ مُذْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 82,
+        "text": "لَهُ دَعَاهُ لَعِينٌ مِّنْهُ قَدْ عُصِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 83,
+        "text": "نَجَّى بِهِۦ اللَّهُ نُوحًا فِى سَفِينَتِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 84,
+        "text": "وَصِينَ يَعْقُوبُ عَمَّآ أَثْبَتُواْ كَعَمَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 85,
+        "text": "بِالْمُنْتَقَى أَخْرَجَ الْمَنَّانُ يُوسُفَ مِنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 86,
+        "text": "جُبٍّ وَمِنْ كَيْدِ مَنْ عَنْهَا اقْتَضَى وَلَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 87,
+        "text": "وَصَاحِبُ النُّونِ بِالْمَاحِى حَوَى فَرَجًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 88,
+        "text": "مِّنْ رَّبِّهِۦ بَعْدَ أَنْ قَدْ كَانَ مُلْتَقَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 89,
+        "text": "بِهِۦ غَدَتْ نَارُ إِبْرَاهِيمَ بَارِدَةً",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 90,
+        "text": "مَّعَ السَّلَامِ وَمِنْ كَيْدِ الْعِدَى سَلِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 91,
+        "text": "قَدْ فَازَ أَيُّوبُ بِالْمَاحِى بِعَافِيَةٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 92,
+        "text": "بَعْدَ ابْتِلَآءِ بِضُرٍّ مَّسَّهُ أَلَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 93,
+        "text": "بِالْمُصْطَفَى بَحْرُ مُوسَى كَانَ مُنْفَلِقًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 94,
+        "text": "كَمَا بِهِۦ الرُّوحُ عِيسَى لِلسَّمَآءِ سَمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 95,
+        "text": "بِهِۦ أُلِينَ لِدَاوُودَ الْحَدِيدُ بِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 96,
+        "text": "حَوَى سُلَيْمَانُ تَسْخِيرًا كَمَا فُهِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 97,
+        "text": "بِجَاهِهِۦ حَازَتِ الرُّسْلُ الْكِرَامُ مَعًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 98,
+        "text": "كَالَانْبِيَآءِ جَمِيعًا مَّالَهُمْ عُلِمَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 99,
+        "text": "وَهْوَ الْكَلِيمُ الَّذِى أَسْرَى الْإِلَاهُ بِهِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 100,
+        "text": "إِلَى السَّمَاوَاتِ لَيْلًا جَالِيًا ظُلَمَا",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى قَدْ قَادَ لِى مَلِكِى ۞ سِرًّا جِهَاتِى كَفَى مَكْرًا قَدِ انْبَرَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Nobile tramite il quale il mio Re (Allah) ha condotto a me un segreto che ha preservato le mie direzioni da ogni trama ormai ordita.",
+          "en.karamati": "He (Muḥammad) is the Noble one through whom my King (Allah) led to me a secret that sufficed my directions against every plot firmly woven.",
+          "fr.karamati": "Il (Muḥammad) est le Noble par lequel mon Roi (Allah) m'a conduit un secret qui a préservé mes directions de toute ruse ourdie."
+        },
+        "appNumber": 51
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى لِى قَادَ خِدْمَتَهُ ۞ وَقَادَ لِى مِنْهُ سِرًّا يُفْحِمُ الْعُلَمَآ",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Nobile che ha condotto a me il proprio servizio, e ha condotto a me da parte sua un segreto che riduce al silenzio i dotti.",
+          "en.karamati": "He (Muḥammad) is the Noble one who led his service to me, and led to me from him a secret that silences the scholars.",
+          "fr.karamati": "Il (Muḥammad) est le Noble qui a conduit vers moi son service, et m'a amené de sa part un secret qui réduit au silence les savants."
+        },
+        "appNumber": 52
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "قَدْ قَادَ لِى اللَّهُ بِالْمَاحِى طَرَآئِقَهُ ۞ صَلَّى عَلَيْهِ الَّذِى مَا صَانَ مَا عَلِمَا",
+        "translations": {
+          "it.karamati": "Allah ha condotto a me, per mezzo di Colui che cancella (Muḥammad), le Sue vie spirituali; lo benedica Colui (Allah) finché custodisce ciò che Egli conosce.",
+          "en.karamati": "Allah has led to me, through the Eraser (Muḥammad), His spiritual paths; may He (Allah) bless him as long as He preserves what He knows.",
+          "fr.karamati": "Allah a conduit vers moi, par Celui qui efface (Muḥammad), Ses voies spirituelles ; que le bénisse Celui (Allah) tant qu'Il garde ce qu'Il connaît."
+        },
+        "appNumber": 53
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "عَلَيْهِ تَسْلِيمُ مَنْ يُّخْفِى وَيُعْلِنُ مَا ۞ شَافِى الْوَرَى سَرْمَدًا سِرًّا قَدِ اكْتَتَمَا",
+        "translations": {
+          "it.karamati": "Su di lui (Muḥammad) sia il saluto di pace di Colui (Allah) che cela e manifesta eternamente fra le creature ciò che vuole, quale segreto custodito nel nascosto.",
+          "en.karamati": "Upon him (Muḥammad) be the peace of Him (Allah) Who hides and reveals eternally among creation whatever He wills, as a secret kept concealed.",
+          "fr.karamati": "Sur lui (Muḥammad) soit le salut de Celui (Allah) qui cache et révèle éternellement parmi les créatures ce qu'Il veut, tel un secret demeuré celé."
+        },
+        "appNumber": 54
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "فِى الْئَالِ وَالصَّحْبِ مَا فَازَ امْرُؤٌا أَبَدًا ۞ بِحُسْنِ ظَنَّ بِلَا نُكْرٍ يُرِى نَدَمَا",
+        "translations": {
+          "it.karamati": "Sulla Famiglia e sui Compagni, finché un uomo otterrà successo in eterno grazie alla buona fiducia (in Allah), senza diniego che faccia provare rimorso.",
+          "en.karamati": "Upon the Family and the Companions, as long as a man ever attains triumph through good expectation (of Allah), without denial that brings remorse.",
+          "fr.karamati": "Sur la Famille et les Compagnons, tant qu'un homme obtiendra le succès à jamais par la bonne opinion (d'Allah), sans dénégation qui fasse éprouver du remords."
+        },
+        "appNumber": 55
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "وَمَا الْمُفِيدُ أَفَادَ الْمُسْتَفِيدَ بِهِۦ ۞ وَمَا يَقُودُ لِمَنْ نَّالَ الرِّضَى نِعَمَا",
+        "translations": {
+          "it.karamati": "E finché Colui che giova (Al-Mufīd) gioverà a chi cerca giovamento mediante lui (Muḥammad), e finché condurrà grazie a chi ha conseguito il compiacimento.",
+          "en.karamati": "And as long as the Benefactor (Al-Mufīd) benefits the seeker of benefit through him (Muḥammad), and as long as He leads blessings to whoever attained good pleasure.",
+          "fr.karamati": "Et tant que Celui qui profite (Al-Mufīd) profitera à celui qui recherche le profit par lui (Muḥammad), et tant qu'Il conduira des bienfaits à qui a obtenu l'agrément."
+        },
+        "appNumber": 56
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "وَهْوَ النَّصِيحُ الَّذِى الْمُغْنِى يُكَرِّمُنِى ۞ بِجَاهِهِۦ وَأَرَانِى بَعْضَ مَا كُتِمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Consigliere sincero per il cui rango l'Arricchitore (Al-Mughnī) mi onora e mi ha mostrato parte di ciò che era celato.",
+          "en.karamati": "He (Muḥammad) is the Sincere Counselor by whose rank the Enricher (Al-Mughnī) honors me and has shown me part of what was hidden.",
+          "fr.karamati": "Il (Muḥammad) est le Conseiller sincère par le rang duquel Celui qui enrichit (Al-Mughnī) m'honore et m'a montré une part de ce qui était caché."
+        },
+        "appNumber": 57
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "وَهْوَ الْوَصُولُ الَّذِى الْوَهَّابُ أَوْصَلَنِى ۞ لَهُ بِهِۦ زَآئِدًا بِى بَعْضَ مَنْ عَلِمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è Colui che congiunge, per mezzo del quale il Donatore (Al-Wahhāb) mi ha fatto pervenire a Sé, accrescendo tramite me alcuni tra i sapienti.",
+          "en.karamati": "He (Muḥammad) is the Uniter through whom the Bestower (Al-Wahhāb) brought me to Himself, increasing through me some of those who know.",
+          "fr.karamati": "Il (Muḥammad) est Celui qui relie, par lequel le Donateur (Al-Wahhāb) m'a fait parvenir à Lui, accroissant par moi certains parmi les savants."
+        },
+        "appNumber": 58
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "وَهْوَ الشُّجَاعُ الَّذِى الرَّحْمَانُ يَعْصِمُنِى ۞ بِهِۦ مِنَ النَّاسِ طُرًا فَالْأَذَى انْصَرَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Prode per mezzo del quale il Compassionevole (Ar-Raḥmān) mi preserva dagli uomini tutti, sicché l'offesa si è recisa.",
+          "en.karamati": "He (Muḥammad) is the Valiant one through whom the All-Merciful (Ar-Raḥmān) protects me from all mankind, so that harm has been cut off.",
+          "fr.karamati": "Il (Muḥammad) est le Vaillant par lequel le Tout-Miséricordieux (Ar-Raḥmān) me préserve de tous les hommes, si bien que le tort a été tranché."
+        },
+        "appNumber": 59
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "وَهْوَ الْوَكِيلُ الَّذِى الْمَنَّانُ يُسْعِدُنِى ۞ بِهِۦ وَزَحْزَحَ شَكِّى قَبْلُ وَالْغُمَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Garante per mezzo del quale il Benefattore (Al-Mannān) mi rende felice, e ha allontanato il mio dubbio di prima e le afflizioni.",
+          "en.karamati": "He (Muḥammad) is the Trustee through whom the Munificent (Al-Mannān) makes me blessed, and has driven away my former doubt and sorrows.",
+          "fr.karamati": "Il (Muḥammad) est le Garant par lequel le Bienfaiteur (Al-Mannān) me rend heureux, et Il a éloigné mon doute d'autrefois et les afflictions."
+        },
+        "appNumber": 60
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "وَهْوَ الْعَلِىُّ الَّذِى الْحَنَّانُ يُظْهِرُنِى ۞ بِجَاهِهِۦ وَأَزَالَ الضَّيْقَ وَالسَّأَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è l'Eccelso per il cui rango il Tenerissimo (Al-Ḥannān) mi fa emergere, e ha dissipato l'angustia e la noia.",
+          "en.karamati": "He (Muḥammad) is the Exalted one by whose rank the Most Compassionate (Al-Ḥannān) brings me forth, and has removed straitness and weariness.",
+          "fr.karamati": "Il (Muḥammad) est l'Élevé par le rang duquel le Très-Compatissant (Al-Ḥannān) m'élève au grand jour, et Il a dissipé la gêne et la lassitude."
+        },
+        "appNumber": 61
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "وَهْوَ الْقَوِىُّ الَّذِى الْهَادِى يُثَبِّتُنِى ۞ بِهِۦ وَسَاقَ لِغَيْرِى جُمْلَةَ الْخُصَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Forte per mezzo del quale la Guida (Al-Hādī) mi rende saldo, e ha spinto verso altri che me la schiera degli avversari.",
+          "en.karamati": "He (Muḥammad) is the Strong one through whom the Guide (Al-Hādī) makes me steadfast, and has driven the whole host of adversaries toward others than me.",
+          "fr.karamati": "Il (Muḥammad) est le Fort par lequel le Guide (Al-Hādī) m'affermit, et Il a poussé vers d'autres que moi l'ensemble des adversaires."
+        },
+        "appNumber": 62
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "وَهْوَ الْمَنِيعُ الَّذِى الْكَافِى يَحُولُ بِهِۦ ۞ بَيْنِى وَبَيْنَ الَّذِى عَنْ خَيْرِهِ انْفَصَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è l'Inespugnabile per mezzo del quale il Sufficiente (Al-Kāfī) si frappone tra me e chiunque si sia staccato dal Suo bene.",
+          "en.karamati": "He (Muḥammad) is the Impregnable one through whom the Sufficer (Al-Kāfī) intervenes between me and whoever has broken away from His goodness.",
+          "fr.karamati": "Il (Muḥammad) est l'Inexpugnable par lequel le Suffisant (Al-Kāfī) s'interpose entre moi et quiconque s'est détaché de Son bien."
+        },
+        "appNumber": 63
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "وَهْوَ الْبَشِيرُ الَّذِى الْهَادِى يُبَشِّرُنِى ۞ بِجَاهِهِۦ وَوَقَانِى السَّهْوَ وَالْوَهَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Nunzio di lieta novella per il cui rango la Guida (Al-Hādī) mi reca buone notizie, e mi ha preservato dalla distrazione e dall'illusione.",
+          "en.karamati": "He (Muḥammad) is the Bringer of Glad Tidings by whose rank the Guide (Al-Hādī) gives me glad tidings, and has shielded me from heedlessness and delusion.",
+          "fr.karamati": "Il (Muḥammad) est l'Annonciateur par le rang duquel le Guide (Al-Hādī) m'annonce la bonne nouvelle, et m'a préservé de l'inadvertance et de l'illusion."
+        },
+        "appNumber": 64
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "وَهْوَ الَّذِى الْبَرُّ يَحْمِينِى وَيَكْلَأُنِى ۞ بِجَاهِهِۦ وَانْثَنَى لِى فُرْحَةُ الْكُرَمَآ",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è colui per il cui rango il Benigno (Al-Barr) mi protegge e mi custodisce, e si è rivolta a me la gioia dei generosi.",
+          "en.karamati": "He (Muḥammad) is the one by whose rank the Benign (Al-Barr) protects and watches over me, and the joy of the noble has turned toward me.",
+          "fr.karamati": "Il (Muḥammad) est celui par le rang duquel le Bon (Al-Barr) me protège et veille sur moi, et vers moi s'est tournée la joie des généreux."
+        },
+        "appNumber": 65
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "وَهْوَ الْعَظِيمُ الَّذِى الْبَاقِى يُعَظِّمُنِى ۞ بِجَاهِهِۦ مُذْ كَفَانِى كُلَّ مَاارْتَكَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è l'Immenso per il cui rango il Permanente (Al-Bāqī) mi magnificò, dacché mi ha preservato da tutto ciò che si era accumulato.",
+          "en.karamati": "He (Muḥammad) is the Great one by whose rank the Everlasting (Al-Bāqī) magnifies me, since He sufficed me against all that had piled up.",
+          "fr.karamati": "Il (Muḥammad) est le Magnifique par le rang duquel le Permanent (Al-Bāqī) m'honore grandement, depuis qu'Il m'a préservé de tout ce qui s'était accumulé."
+        },
+        "appNumber": 66
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "وَهْوَ الَّذِى لِى أَلَانَ اللَّهُ أَهْلَ قِلًى ۞ بِجَاهِهِۦ مُذْ كَفَانِى كُلَّ مَنْ ظَلَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è colui per il cui rango Allah ha intenerito verso di me le genti dell'odio, dacché mi ha preservato da chiunque commetta ingiustizia.",
+          "en.karamati": "He (Muḥammad) is the one by whose rank Allah softened the people of hatred toward me, since He sufficed me against everyone who does wrong.",
+          "fr.karamati": "Il (Muḥammad) est celui par le rang duquel Allah a adouci envers moi les gens de haine, depuis qu'Il m'a préservé de quiconque commet l'injustice."
+        },
+        "appNumber": 67
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "وَهْوَ الَّذِى قَادَ لِى الْبَاقِى بُشَارَتَهُ ۞ بِجَاهِهِۦ مُذْ جَلَا لِى خَيْرَ مَاانْبَهَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è colui per il cui rango il Permanente (Al-Bāqī) ha condotto a me la Sua lieta novella, dacché mi ha disvelato il meglio di ciò che era oscuro.",
+          "en.karamati": "He (Muḥammad) is the one by whose rank the Everlasting (Al-Bāqī) led His glad tidings to me, since He unveiled to me the best of what was obscure.",
+          "fr.karamati": "Il (Muḥammad) est celui par le rang duquel le Permanent (Al-Bāqī) m'a conduit Sa bonne nouvelle, depuis qu'Il m'a dévoilé le meilleur de ce qui était obscur."
+        },
+        "appNumber": 68
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "وَهْوَ الَّذِى قَادَ لِى الْهَادِى هِدَايَتَهُ ۞ بِجَاهِهِۦ زَآئِدًا بِى كُلَّ مَنْ عَلِمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è colui per il cui rango la Guida (Al-Hādī) ha condotto a me la Sua retta guida, accrescendo tramite me ogni sapiente.",
+          "en.karamati": "He (Muḥammad) is the one by whose rank the Guide (Al-Hādī) led His right guidance to me, increasing through me everyone who knows.",
+          "fr.karamati": "Il (Muḥammad) est celui par le rang duquel le Guide (Al-Hādī) m'a conduit Sa droite guidance, accroissant par moi tout savant."
+        },
+        "appNumber": 69
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "وَهْوَ الَّذِى قَدْ حَبَانِى بِالْمُنَى كَرَمًا ۞ رَبِّى بِهِۦ وَبِخَطِّى يُنْشِطُ الْعُلَمَآ",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è colui per mezzo del quale il mio Signore mi ha elargito generosamente i desideri, e mediante la mia scrittura Egli rianima i dotti.",
+          "en.karamati": "He (Muḥammad) is the one through whom my Lord generously favored me with my wishes, and through my writing He enlivens the scholars.",
+          "fr.karamati": "Il (Muḥammad) est celui par lequel mon Seigneur m'a gratifié généreusement des souhaits, et par mon écriture Il vivifie les savants."
+        },
+        "appNumber": 70
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "وَهْوَ الَّذِى جَادَ لِى بِالْكَشْفِ مُشْتَرِيًا ۞ مِّنِّى بِهِۦ اللَّهُ مَالَمْ يَبْدُ مُنْكَتِمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è colui per mezzo del quale Allah mi ha donato generosamente lo svelamento spirituale, acquistando da me ciò che era rimasto celato senza mai apparire.",
+          "en.karamati": "He (Muḥammad) is the one through whom Allah generously bestowed spiritual unveiling upon me, purchasing from me what had remained hidden without appearing.",
+          "fr.karamati": "Il (Muḥammad) est celui par lequel Allah m'a généreusement octroyé le dévoilement spirituel, acquérant de moi ce qui était demeuré caché sans jamais paraître."
+        },
+        "appNumber": 71
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "صَلَّى عَلَيْهِ الَّذِى قَدْ قَادَهُ لِعُلًى ۞ حَتَّى اعْتَلَى فَآئِقًا كُلَّ الْوَرَى عَلَمَا",
+        "translations": {
+          "it.karamati": "Lo benedica Colui (Allah) che lo ha condotto alle altezze, finché egli si è elevato sovrastando tutte le creature quale vessillo eminente.",
+          "en.karamati": "May He (Allah) bless him Who led him to the heights, until he rose surpassing all creation as a towering banner.",
+          "fr.karamati": "Que le bénisse Celui (Allah) qui l'a conduit vers les hauteurs, jusqu'à ce qu'il s'élève, surpassant toutes les créatures tel un étendard éminent."
+        },
+        "appNumber": 72
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "عَلَيْهِ سَلَّمَ مَنْ لِّى قَادَ خِدْمَتَهُ ۞ فِى السِّرِّ وَالْجَهْرِ حَتَّى زَادَ بِى الْكُرَمَآ",
+        "translations": {
+          "it.karamati": "Su di lui (Muḥammad) mandi pace Colui (Allah) che ha condotto a me il suo servizio, in segreto e in palese, fino ad accrescere tramite me i nobili.",
+          "en.karamati": "May He (Allah) send peace upon him Who led his service to me, in secret and openly, until He increased the noble through me.",
+          "fr.karamati": "Sur lui (Muḥammad) répande la paix Celui (Allah) qui m'a conduit son service, en secret et au grand jour, au point d'accroître par moi les nobles."
+        },
+        "appNumber": 73
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "هُوَ الْإِمَامُ إِمَامُ الْمُرْسَلِينَ مَعًا ۞ وَالْأَنْبِيَآءِ يَقِيهِمْ فِى الْجَوَى الْغُمَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è l'Imām, la guida di tutti gli Inviati e dei Profeti insieme, che li preserva nell'angoscia dalle afflizioni.",
+          "en.karamati": "He (Muḥammad) is the Imām, the leader of all the Messengers and Prophets together, who shields them in anguish from sorrows.",
+          "fr.karamati": "Il (Muḥammad) est l'Imām, le guide de tous les Messagers et des Prophètes réunis, qui les préserve dans l'angoisse des afflictions."
+        },
+        "appNumber": 74
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "يَوْمَ الْقِيَامَةِ تَاتِى الرُّسْلُ قَاطِبَةً ۞ وَالْأنْبِيَآءُ لَهُ وَالْكُلُّ قَدْ وَكِمَا",
+        "translations": {
+          "it.karamati": "Nel Giorno della Resurrezione verranno a lui (Muḥammad) gli Inviati tutti quanti e i Profeti, ognuno colmo di afflizione.",
+          "en.karamati": "On the Day of Resurrection all the Messengers without exception and the Prophets will come to him (Muḥammad), every one of them bowed in distress.",
+          "fr.karamati": "Au Jour de la Résurrection viendront à lui (Muḥammad) tous les Messagers sans exception et les Prophètes, chacun accablé d'affliction."
+        },
+        "appNumber": 75
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "يَقُولُ كُلُّهُمُ نَفْسِى وَأَحْمَدُنَا ۞ يَقُولُ أُمَّتِىَ ارْحَمْ خَيْرَ مَنْ رَّحِمَا",
+        "translations": {
+          "it.karamati": "Ognuno di loro dirà: «L'anima mia!», mentre il nostro Aḥmad (Muḥammad) dirà: «La mia comunità! Abbi misericordia, o Migliore dei misericordiosi!».",
+          "en.karamati": "Each of them will say: \"My own soul!\", while our Aḥmad (Muḥammad) will say: \"My community! Have mercy, O Best of those who show mercy!\".",
+          "fr.karamati": "Chacun d'eux dira : « Mon âme ! », tandis que notre Aḥmad (Muḥammad) dira : « Ma communauté ! Fais miséricorde, ô Meilleur des miséricordieux ! »."
+        },
+        "appNumber": 76
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "وَأُمَّهُمْ لَيْلَةَ الْإِسْرَآ وَجَاوَزَهُمْ ۞ حَتَّى دَنَا بِارْتِقَآءٍ مِنْ سَمآ لِسَمَآ",
+        "translations": {
+          "it.karamati": "Egli li guidò nella preghiera la notte del Viaggio Notturno (al-Isrāʾ) e poi li oltrepassò, finché si avvicinò ascendendo di cielo in cielo.",
+          "en.karamati": "He led them in prayer on the night of the Night Journey (al-Isrāʾ) and passed beyond them, until he drew near ascending from heaven to heaven.",
+          "fr.karamati": "Il les guida dans la prière la nuit du Voyage Nocturne (al-Isrāʾ) puis les dépassa, jusqu'à s'approcher en s'élevant de ciel en ciel."
+        },
+        "appNumber": 77
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "هَلْ قَدَّمُوهُ وَصَارُواْ مُقْتَدِينَ بِهِۦ ۞ وَكُلُّ أَمَّ خِيَارًا شَأْنُهُمْ عَظُمَا",
+        "translations": {
+          "it.karamati": "Non lo posero forse innanzi, divenendo suoi seguaci, pur avendo ciascuno di loro guidato eletti dal rango immenso?",
+          "en.karamati": "Did they not place him ahead and become his followers, even though each of them led chosen ones of immense rank?",
+          "fr.karamati": "Ne l'ont-ils pas placé devant eux, devenant ses suiveurs, alors que chacun d'eux guidait des élus au rang immense ?"
+        },
+        "appNumber": 78
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "أَجَلْ إِذَ الشَّمْسُ تُخْفِى كَوْكَبًا أَبَدًا ۞ مَّعَ السِّنِمَّا رِمَهْمَى زَحْزَحَتْ ظُلَمَا",
+        "translations": {
+          "it.karamati": "Sì, poiché il sole nasconde sempre le stelle insieme alla luna ogniqualvolta dissipa le tenebre!",
+          "en.karamati": "Indeed yes, for the sun ever hides the stars along with the moon whenever it drives away the darkness!",
+          "fr.karamati": "Certes oui, car le soleil efface toujours les étoiles ainsi que la lune chaque fois qu'il dissipe les ténèbres !"
+        },
+        "appNumber": 79
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى لَاذَ الْكِرَامُ بِهِۦ ۞ لَمَّا دَرَوْاْ أَنَّهُ فَاقَ الْوَرَى كَرَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Nobile presso cui i nobili hanno cercato rifugio, quando seppero che egli sovrastava le creature in nobiltà.",
+          "en.karamati": "He (Muḥammad) is the Noble one with whom the noble sought refuge, when they knew that he surpassed all creation in nobility.",
+          "fr.karamati": "Il (Muḥammad) est le Noble auprès duquel les nobles ont cherché refuge, lorsqu'ils surent qu'il surpassait les créatures en noblesse."
+        },
+        "appNumber": 80
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "وَمَا مَضَى مِنْ رَّئِيسٍ حَازَ مَرْتَبَةً ۞ إِلَّا وَلَاذَ بِهِۦ كَىْ لَايَرَى أَلَمَا",
+        "translations": {
+          "it.karamati": "E non vi fu capo tra i passati che conseguisse un rango senza che si rifugiasse presso di lui (Muḥammad) per non patire dolore.",
+          "en.karamati": "And no chief of old ever attained an exalted rank without taking refuge in him (Muḥammad) so as not to see pain.",
+          "fr.karamati": "Et il ne passa aucun chef ayant atteint un rang élevé sans qu'il ne se réfugiât auprès de lui (Muḥammad) pour ne pas connaître la douleur."
+        },
+        "appNumber": 81
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "أَجْدَادَهُ الْكُرَمَآ لَاذُواْ بِهِۦ وَحَوَوْاْ ۞ بِهِۦ الْمَقَامَاتِ وَالتَّقْرِيبَ وَالنِّعَمَا",
+        "translations": {
+          "it.karamati": "I suoi nobili avi si rifugiarono presso di lui (Muḥammad) e conseguirono tramite lui le stazioni spirituali, la vicinanza (ad Allah) e le grazie.",
+          "en.karamati": "His noble forefathers took refuge in him (Muḥammad) and attained through him the spiritual stations, nearness (to Allah), and blessings.",
+          "fr.karamati": "Ses nobles ancêtres se sont réfugiés auprès de lui (Muḥammad) et ont acquis par lui les stations spirituelles, la proximité (d'Allah) et les bienfaits."
+        },
+        "appNumber": 82
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "لِنُورِهِۦ سَجَدَتْ أَمْلَاكُ مُرْسِلِهِۦ ۞ لِلْجَدِّ ءَادَامَ نُورًا فِيهِ مُنْكَتِمَا",
+        "translations": {
+          "it.karamati": "Dinanzi alla sua luce si prosternarono gli angeli di Colui che lo ha inviato (Allah) verso l'avo Adamo (cf. Corano 2:34), per una luce che in lui era celata.",
+          "en.karamati": "Before his light the angels of Him Who sent him (Allah) prostrated to the forefather Adam (cf. Qurʾān 2:34), for a light concealed within him.",
+          "fr.karamati": "Devant sa lumière se sont prosternés les anges de Celui qui l'a envoyé (Allah) envers l'ancêtre Adam (cf. Coran 2:34), pour une lumière qui en lui était celée."
+        },
+        "appNumber": 83
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "لِلْمُصْطَفَى خَيْرِ خَلْقِ اللَّهِ قَاتِبَةً ۞ مَّالَمْ يَكُنْ لِّرَئِيسٍ شَأْنُهُ فَخُمَا",
+        "translations": {
+          "it.karamati": "Al Prescelto (Al-Muṣṭafā, Muḥammad), il migliore delle creature di Allah tutte quante, appartiene ciò che nessun altro capo, per quanto grandioso, ha mai posseduto.",
+          "en.karamati": "To the Chosen One (Al-Muṣṭafā, Muḥammad), the best of all Allah's creation without exception, belongs what no chief of magnificent rank ever possessed.",
+          "fr.karamati": "À l'Élu (Al-Muṣṭafā, Muḥammad), le meilleur de toutes les créatures d'Allah sans exception, appartient ce qu'aucun chef au rang grandiose n'a jamais possédé."
+        },
+        "appNumber": 84
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "لَهُ لَدَى اللَّهِ مَالَمْ يَدْرِهِۦ بَشَرٌ ۞ أَوْجِنٌّ أَوْمَلَكٌ سِرًّا قَدِ انْبَهَمَا",
+        "translations": {
+          "it.karamati": "Egli ha presso Allah ciò che nessun essere umano, né jinn né angelo conosce: un segreto rimasto imperscrutabile.",
+          "en.karamati": "He holds with Allah what neither human nor jinn nor angel knows: a secret that remained unfathomable.",
+          "fr.karamati": "Il détient auprès d'Allah ce que nul être humain, ni djinn ni ange ne connaît : un secret demeuré impénétrable."
+        },
+        "appNumber": 85
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "الْأَنْبِيَآ وَجَمِيعُ الْمُرْسَلِينَ مَعًا ۞ حَازُواْ بِهِۦ مَاابْتَغَوْاْ مُذْ صِينَ مُكْتَتَمَا",
+        "translations": {
+          "it.karamati": "I Profeti e tutti gli Inviati insieme hanno conseguito tramite lui (Muḥammad) ciò che bramavano, fin da quando egli era custodito nel nascosto.",
+          "en.karamati": "The Prophets and all the Messengers together attained through him (Muḥammad) what they sought, while he was still guarded in concealment.",
+          "fr.karamati": "Les Prophètes et tous les Messagers réunis ont acquis par lui (Muḥammad) ce qu'ils désiraient, dès lors qu'il était gardé dans le caché."
+        },
+        "appNumber": 86
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "حَازُواْ جِمِيعًا بِهِۦ قَبْلَ الْوِلَادَةِ مَا ۞ لِغَيْرِهِمْ سَاقَ عَارًا يُخْجِلُ الْكُرَمَآ",
+        "translations": {
+          "it.karamati": "Conseguirono tutti tramite lui, prima ancora della sua nascita, ciò che agli altri ha recato un'onta che fa arrossire persino i nobili.",
+          "en.karamati": "They all attained through him, even before his birth, what brought upon others than them a reproach that puts the noble to shame.",
+          "fr.karamati": "Tous acquirent par lui, avant même sa naissance, ce qui pour d'autres qu'eux a entraîné un opprobre faisant rougir les nobles."
+        },
+        "appNumber": 87
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "text": "وَهْوَ الْكَرِيمُ الَّذِى مَازَالَ مُنْتَخَبًا ۞ مِّنْ سَادَةٍ كُلُّ قَرْمٍ مِّنْهُمُ انْفَخَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è il Nobile che non ha mai cessato di essere eletto fra signori, ogni principe dei quali è stato rivestito di grandezza.",
+          "en.karamati": "He (Muḥammad) is the Noble one who never ceased being chosen from among lords, every chieftain among whom was vested with grandeur.",
+          "fr.karamati": "Il (Muḥammad) est le Noble qui n'a cessé d'être choisi parmi des seigneurs, dont chaque prince a été revêtu de grandeur."
+        },
+        "appNumber": 88
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "text": "نَدْبٌ كَرِيمٌ مِّنَ الْأَخْيَارِ وَالْكُرَمَآ ۞ غُرٍّ جَحَاجِحَ غُرٍّ فَضْلُهُمْ عَظُمَا",
+        "translations": {
+          "it.karamati": "Un magnanimo nobile, tratto dagli eletti e dai generosi, splendidi signori illustri il cui merito è immenso.",
+          "en.karamati": "A gallant noble one, sprung from the chosen and the generous, radiant illustrious chiefs whose virtue is immense.",
+          "fr.karamati": "Un magnanime noble, issu des élus et des généreux, splendides seigneurs illustres dont le mérite est immense."
+        },
+        "appNumber": 89
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "text": "قَدُ اصْطُفِى مِنْ خِيَارٍ مَّآ أَتَى أَحَدٌ ۞ مِّنْهُمْ بِمَا يُخْجِلُ الْأَخْيَارَ وَالْعُظَمَآ",
+        "translations": {
+          "it.karamati": "Egli fu prescelto fra eletti dei quali nessuno mai commise atto che facesse arrossire gli eletti e i grandi.",
+          "en.karamati": "He was chosen from among select ones, not one of whom ever committed anything that puts the chosen and the great to shame.",
+          "fr.karamati": "Il fut élu parmi des choisis dont aucun n'a jamais commis ce qui ferait rougir les élus et les grands."
+        },
+        "appNumber": 90
+      },
+      {
+        "number": 41,
+        "verseFrom": 81,
+        "verseTo": 82,
+        "text": "بِجَاهِهِۦ لَمْ يَمِلْ لِّلذَّنْبِ ءَادَمُ مُذْ ۞ لَهُ دَعَاهُ لَعِينٌ مِّنْهُ قَدْ عُصِمَا",
+        "translations": {
+          "it.karamati": "Per il suo rango Adamo non inclinò al peccato quando il Maledetto (Iblīs) lo chiamò ad esso, ma ne fu preservato.",
+          "en.karamati": "By his rank Adam did not incline to sin when the Accursed (Iblīs) summoned him to it, and was preserved from it.",
+          "fr.karamati": "Par son rang Adam n'inclina point vers le péché lorsque le Maudit (Iblīs) l'y appela, mais en fut préservé."
+        },
+        "appNumber": 91
+      },
+      {
+        "number": 42,
+        "verseFrom": 83,
+        "verseTo": 84,
+        "text": "نَجَّى بِهِۦ اللَّهُ نُوحًا فِى سَفِينَتِهِۦ ۞ وَصِينَ يَعْقُوبُ عَمَّآ أَثْبَتُواْ كَعَمَى",
+        "translations": {
+          "it.karamati": "Per mezzo suo (Muḥammad) Allah salvò Noè (Nūḥ) nella sua Arca (cf. Corano 29:15), e Giacobbe (Yaʿqūb) fu custodito da ciò che riferirono come cecità (cf. Corano 12:84, 96).",
+          "en.karamati": "Through him (Muḥammad) Allah rescued Noah (Nūḥ) in his Ark (cf. Qurʾān 29:15), and Jacob (Yaʿqūb) was guarded from what they recorded as blindness (cf. Qurʾān 12:84, 96).",
+          "fr.karamati": "Par lui (Muḥammad) Allah sauva Noé (Nūḥ) dans son Arche (cf. Coran 29:15), et Jacob (Yaʿqūb) fut préservé de ce qu'on rapporta comme cécité (cf. Coran 12:84, 96)."
+        },
+        "appNumber": 92
+      },
+      {
+        "number": 43,
+        "verseFrom": 85,
+        "verseTo": 86,
+        "text": "بِالْمُنْتَقَى أَخْرَجَ الْمَنَّانُ يُوسُفَ مِنْ ۞ جُبٍّ وَمِنْ كَيْدِ مَنْ عَنْهَا اقْتَضَى وَلَمَا",
+        "translations": {
+          "it.karamati": "Per mezzo del Selezionato (Al-Muntaqā, Muḥammad), il Benefattore (Al-Mannān) trasse Giuseppe (Yūsuf) dal pozzo (cf. Corano 12:19) e dalla trama di colei dalla quale egli temette una pastoia (cf. Corano 12:33).",
+          "en.karamati": "Through the Selected One (Al-Muntaqā, Muḥammad), the Munificent (Al-Mannān) brought Joseph (Yūsuf) forth from the well (cf. Qurʾān 12:19) and from the plot of her from whom he faced a snare (cf. Qurʾān 12:33).",
+          "fr.karamati": "Par le Sélectionné (Al-Muntaqā, Muḥammad), le Bienfaiteur (Al-Mannān) tira Joseph (Yūsuf) du puits (cf. Coran 12:19) et de la ruse de celle dont il craignit une entrave (cf. Coran 12:33)."
+        },
+        "appNumber": 93
+      },
+      {
+        "number": 44,
+        "verseFrom": 87,
+        "verseTo": 88,
+        "text": "وَصَاحِبُ النُّونِ بِالْمَاحِى حَوَى فَرَجًا ۞ مِّنْ رَّبِّهِۦ بَعْدَ أَنْ قَدْ كَانَ مُلْتَقَمَا",
+        "translations": {
+          "it.karamati": "E l'Uomo del Pesce (Giona / Yūnus), per mezzo di Colui che cancella (Muḥammad), conseguì sollievo dal suo Signore dopo essere stato inghiottito (cf. Corano 21:87, 37:142).",
+          "en.karamati": "And the Man of the Fish (Jonah / Yūnus), through the Eraser (Muḥammad), attained relief from his Lord after having been swallowed (cf. Qurʾān 21:87, 37:142).",
+          "fr.karamati": "Et l'Homme au Poisson (Jonas / Yūnus), par Celui qui efface (Muḥammad), obtint soulagement de son Seigneur après avoir été englouti (cf. Coran 21:87, 37:142)."
+        },
+        "appNumber": 94
+      },
+      {
+        "number": 45,
+        "verseFrom": 89,
+        "verseTo": 90,
+        "text": "بِهِۦ غَدَتْ نَارُ إِبْرَاهِيمَ بَارِدَةً ۞ مَّعَ السَّلَامِ وَمِنْ كَيْدِ الْعِدَى سَلِمَا",
+        "translations": {
+          "it.karamati": "Per mezzo suo (Muḥammad) il fuoco di Abramo (Ibrāhīm) divenne freschezza con salvezza (Corano 21:69), ed egli scampò alle trame dei nemici.",
+          "en.karamati": "Through him (Muḥammad) the fire of Abraham (Ibrāhīm) became coolness with peace (Qurʾān 21:69), and he was delivered from the plots of the foes.",
+          "fr.karamati": "Par lui (Muḥammad) le feu d'Abraham (Ibrāhīm) devint fraîcheur avec paix (Coran 21:69), et il échappa aux stratagèmes des ennemis."
+        },
+        "appNumber": 95
+      },
+      {
+        "number": 46,
+        "verseFrom": 91,
+        "verseTo": 92,
+        "text": "قَدْ فَازَ أَيُّوبُ بِالْمَاحِى بِعَافِيَةٍ ۞ بَعْدَ ابْتِلَآءِ بِضُرٍّ مَّسَّهُ أَلَمَا",
+        "translations": {
+          "it.karamati": "Giobbe (Ayyūb) ottenne salute per mezzo di Colui che cancella (Muḥammad), dopo la prova di un male che lo aveva toccato con dolore (cf. Corano 21:83).",
+          "en.karamati": "Job (Ayyūb) attained well-being through the Eraser (Muḥammad), after being tried with a harm that afflicted him with pain (cf. Qurʾān 21:83).",
+          "fr.karamati": "Job (Ayyūb) obtint la santé par Celui qui efface (Muḥammad), après l'épreuve d'un mal qui l'avait touché douloureusement (cf. Coran 21:83)."
+        },
+        "appNumber": 96
+      },
+      {
+        "number": 47,
+        "verseFrom": 93,
+        "verseTo": 94,
+        "text": "بِالْمُصْطَفَى بَحْرُ مُوسَى كَانَ مُنْفَلِقًا ۞ كَمَا بِهِۦ الرُّوحُ عِيسَى لِلسَّمَآءِ سَمَا",
+        "translations": {
+          "it.karamati": "Per mezzo del Prescelto (Al-Muṣṭafā, Muḥammad) il mare di Mosè (Mūsā) si fendette (cf. Corano 26:63), così come tramite lui lo Spirito Gesù (ʿĪsā) ascese al cielo (cf. Corano 4:158).",
+          "en.karamati": "Through the Chosen One (Al-Muṣṭafā, Muḥammad) the sea of Moses (Mūsā) parted (cf. Qurʾān 26:63), just as through him the Spirit Jesus (ʿĪsā) ascended to heaven (cf. Qurʾān 4:158).",
+          "fr.karamati": "Par l'Élu (Al-Muṣṭafā, Muḥammad) la mer de Moïse (Mūsā) se fendit (cf. Coran 26:63), tout comme par lui l'Esprit Jésus (ʿĪsā) s'éleva au ciel (cf. Coran 4:158)."
+        },
+        "appNumber": 97
+      },
+      {
+        "number": 48,
+        "verseFrom": 95,
+        "verseTo": 96,
+        "text": "بِهِۦ أُلِينَ لِدَاوُودَ الْحَدِيدُ بِهِۦ ۞ حَوَى سُلَيْمَانُ تَسْخِيرًا كَمَا فُهِمَا",
+        "translations": {
+          "it.karamati": "Per mezzo suo (Muḥammad) fu reso duttile il ferro per Davide (Dāwūd, Corano 34:10), e per mezzo suo Salomone (Sulaymān) ottenne l'assoggettamento (delle creature, cf. Corano 21:81-82), come è ben compreso.",
+          "en.karamati": "Through him (Muḥammad) iron was softened for David (Dāwūd, Qurʾān 34:10), and through him Solomon (Sulaymān) attained subjugation (of creation, cf. Qurʾān 21:81-82), as is well understood.",
+          "fr.karamati": "Par lui (Muḥammad) le fer fut assoupli pour David (Dāwūd, Coran 34:10), et par lui Salomon (Sulaymān) obtint l'assujettissement (des créatures, cf. Coran 21:81-82), comme il est compris."
+        },
+        "appNumber": 98
+      },
+      {
+        "number": 49,
+        "verseFrom": 97,
+        "verseTo": 98,
+        "text": "بِجَاهِهِۦ حَازَتِ الرُّسْلُ الْكِرَامُ مَعًا ۞ كَالَانْبِيَآءِ جَمِيعًا مَّالَهُمْ عُلِمَا",
+        "translations": {
+          "it.karamati": "Per il suo rango (di Muḥammad) tutti i nobili Inviati insieme, come tutti i Profeti, conseguirono ciò che di loro è noto.",
+          "en.karamati": "By his rank (of Muḥammad) all the noble Messengers together, like all the Prophets, attained what is known to belong to them.",
+          "fr.karamati": "Par son rang (de Muḥammad) tous les nobles Messagers réunis, comme tous les Prophètes, ont acquis ce qui d'eux est connu."
+        },
+        "appNumber": 99
+      },
+      {
+        "number": 50,
+        "verseFrom": 99,
+        "verseTo": 100,
+        "text": "وَهْوَ الْكَلِيمُ الَّذِى أَسْرَى الْإِلَاهُ بِهِۦ ۞ إِلَى السَّمَاوَاتِ لَيْلًا جَالِيًا ظُلَمَا",
+        "translations": {
+          "it.karamati": "Egli (Muḥammad) è l'Interlocutore che Dio (Allah) fece viaggiare di notte verso i cieli (cf. Corano 17:1), dissipando le tenebre.",
+          "en.karamati": "He (Muḥammad) is the Interlocutor whom God (Allah) caused to journey by night to the heavens (cf. Qurʾān 17:1), dispelling darkness.",
+          "fr.karamati": "Il (Muḥammad) est l'Interlocuteur que Dieu (Allah) fit voyager de nuit vers les cieux (cf. Coran 17:1), dissipant les ténèbres."
+        },
+        "appNumber": 100
+      }
+    ]
+  }
+}

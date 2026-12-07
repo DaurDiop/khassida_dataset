@@ -1,0 +1,405 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 243,
+    "name": "Widaadi Wa Shukri",
+    "transliterationName": "Widaadi Wa Shukri",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "وِدَادِى وَشُكْرِى فِى اغْتِرَابِى وَمَحْفِلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "لِمُغْنٍ قَضَالِى الْحَاجَ فِى أَرْضِ بَأْفِلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "إِلَاهٌ لَّهُ بَرٌّ وَبَحْرٌ وَمَشْرِقٌ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "كَذَا مَغْرِبٌ مَّنْ لَّمْ يُوحِّدْهُ يُعْزَلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "ذَكَرْتُ كَرِيمًا أَرْتَجِى أَنْ يَّجُودُ لِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "بِمَا فَاقَ ظَنِّى فِى مَسِيرِى وَمَنْزِلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "كَفَانِى الْأَذَى فَضْلًا وَلِى قَادَ مُنْيَتِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "وَأَرْجُو فَلَاحِى بِالْكِتَابِ الْمُنَزَّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "رَجَوْتُ فِرَاقِى سَرْمَدًا جُمْلَةَ الْعِدَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "بِتَرْتِيلِهِ عَنْ كُلِّ سُوءٍ بِمَعْزِلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 11,
+        "text": "وَقَانِى بِهِ الْمَوْلَى تَعَالَى بِحِفْظِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 12,
+        "text": "فَصِرْتُ لَهُ عَبْدًا بِهِ ذَا تَوَكُّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 13,
+        "text": "أُخَاطِبُهُ ذِكْرًا وَشُكْرًا مُّسَبِّحًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 14,
+        "text": "وَإِنِّى لَهُ عَبْدٌ وَقَدْ طَّابَ كَلْكَلِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 15,
+        "text": "إِلَاهِىَ بِالْمَاحِى امْحُ عَنِّى مَعَآئِبِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 16,
+        "text": "وَطَيِّبْ لِبَاسِى مَعْ شَرَابِى وَمَأَكَلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 17,
+        "text": "لَكَ شُكْرُ يَاوَهَّابُ قَدْ سُقْتَ لِى الْمُنَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 18,
+        "text": "فَبِى بِشِّرِ الْأَخْوَانَ وَالْعُمْرَ طَوِّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 19,
+        "text": "لَكَ شُكْرُ يَاقَهَّارُ نَصْرًا يَرُوضُ لِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 20,
+        "text": "ذَوِى الْكُفْرِ وَالْإِشْرَاكِ وَالْكُلَّ هَوِّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 21,
+        "text": "هَدَيْتَ الَّذِى قَدْ كَادَ يُرْدِيهِ غَيُّهُ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 22,
+        "text": "فَقُدْهُ سَعِيدًا بِالْهُدَى ذَا تَحَوُّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 23,
+        "text": "فُسُوقِى وَعِصْيَانِى وَكِبْرِى مَحَوْتَهَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 24,
+        "text": "فَجُدْ لِى بِكَوْنِى بِالْعُلَى ذَا تَكَمُّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 25,
+        "text": "يَقِينِى جَمِيعَ ضُرِّ كَوْنُ الْإِلَاهِ لِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 26,
+        "text": "فَكُنْ لِّى دَوَامًا وَلْتَزِدْنِى وَكَمِّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 27,
+        "text": "إِلَيْكَ اشْتِكَآءِى أَنْتَ رَبِّى وَقَآئِدِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 28,
+        "text": "فَسُقْ لِى الْمُنَى وَانْصُرْ جَنَابِى وَفَضِّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 29,
+        "text": "يَقُودُ جَنَابِى مَعْ لِسَانِى لِذِكْرِكُمْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 30,
+        "text": "دَوَامًا بِمَدْحِ الْمُصْطَفَى ذِى التَّفَضُّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 31,
+        "text": "يَدٌ جَآئَنِى مِنْكُمْ فَصَلِّ وَسَلِّمَنْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 32,
+        "text": "عَلَيْهِ مَعَ الْأَشْرَافِ وَالنَّصْرَ عَجِّلِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 33,
+        "text": "إِلَاهِى بِجَاهِ الْمُصْطَفَى وَبِئَالِهِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 34,
+        "text": "وَأَصْحَابِهِ سُقْ لِى الْمُنَى فِى تَعَجُّلِ",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "وِدَادِى وَشُكْرِى فِى اغْتِرَابِى وَمَحْفِلِ ۞ لِمُغْنٍ قَضَالِى الْحَاجَ فِى أَرْضِ بَأْفِلِ",
+        "translations": {
+          "it.karamati": "Il mio amore e la mia gratitudine, nel mio esilio e nell'assemblea, (vanno) all'Arricchente, che mi ha esaudito ogni bisogno nella terra di Bāfil (Baol).",
+          "en.karamati": "My love and my gratitude, in my exile and in the assembly, (go) to the Enricher, Who has fulfilled my needs in the land of Bāfil (Baol).",
+          "fr.karamati": "Mon amour et ma gratitude, dans mon exil et dans l'assemblée, (vont) à Celui qui enrichit, qui a exaucé mes besoins dans la terre de Bāfil (Baol)."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "إِلَاهٌ لَّهُ بَرٌّ وَبَحْرٌ وَمَشْرِقٌ ۞ كَذَا مَغْرِبٌ مَّنْ لَّمْ يُوحِّدْهُ يُعْزَلِ",
+        "translations": {
+          "it.karamati": "Dio, al Quale appartengono la terra, il mare e l'Oriente, e così l'Occidente: chi non ne proclama l'Unicità viene escluso.",
+          "en.karamati": "God, to Whom belong land, sea and the East, and likewise the West: whoever does not affirm His Oneness is cast aside.",
+          "fr.karamati": "Dieu, à qui appartiennent la terre, la mer et l'Orient, et de même l'Occident : quiconque ne proclame pas Son Unicité est rejeté."
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "ذَكَرْتُ كَرِيمًا أَرْتَجِى أَنْ يَّجُودُ لِى ۞ بِمَا فَاقَ ظَنِّى فِى مَسِيرِى وَمَنْزِلِ",
+        "translations": {
+          "it.karamati": "Ho ricordato un Generoso dal quale spero che mi elargisca ciò che supera quanto suppongo, nel mio cammino e nella mia dimora.",
+          "en.karamati": "I have remembered a Generous One from Whom I hope that He will bestow on me what surpasses my expectation, in my journey and my dwelling.",
+          "fr.karamati": "Je me suis souvenu d'un Généreux dont j'espère qu'Il me prodigue ce qui dépasse ma supposition, dans mon cheminement et ma demeure."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "كَفَانِى الْأَذَى فَضْلًا وَلِى قَادَ مُنْيَتِى ۞ وَأَرْجُو فَلَاحِى بِالْكِتَابِ الْمُنَزَّلِ",
+        "translations": {
+          "it.karamati": "Mi ha preservato dal nocumento per (pura) grazia e mi ha condotto il mio desiderio; e spero il mio successo per mezzo del Libro rivelato.",
+          "en.karamati": "He has spared me harm out of (pure) grace and brought me my desire; and I hope for my success through the revealed Book.",
+          "fr.karamati": "Il m'a préservé du mal par (pure) grâce et m'a conduit mon désir ; et j'espère mon succès par le Livre révélé."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "رَجَوْتُ فِرَاقِى سَرْمَدًا جُمْلَةَ الْعِدَى ۞ بِتَرْتِيلِهِ عَنْ كُلِّ سُوءٍ بِمَعْزِلِ",
+        "translations": {
+          "it.karamati": "Ho sperato di separarmi per sempre da tutti i nemici, per mezzo della sua recitazione, (restando) al riparo da ogni male.",
+          "en.karamati": "I have hoped to part forever from all the enemies, through its recitation, (remaining) sheltered from every evil.",
+          "fr.karamati": "J'ai espéré me séparer à jamais de tous les ennemis, par sa récitation, (demeurant) à l'abri de tout mal."
+        }
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "وَقَانِى بِهِ الْمَوْلَى تَعَالَى بِحِفْظِهِ ۞ فَصِرْتُ لَهُ عَبْدًا بِهِ ذَا تَوَكُّلِ",
+        "translations": {
+          "it.karamati": "Per mezzo di esso il Signore — Egli è l'Altissimo — mi ha preservato con la Sua custodia, e così sono divenuto Suo servo, fiducioso in Lui.",
+          "en.karamati": "Through it the Master — He is the Most High — has guarded me with His protection, and so I have become His servant, trusting in Him.",
+          "fr.karamati": "Par lui le Maître — Il est le Très-Haut — m'a préservé par Sa garde, et ainsi je suis devenu Son serviteur, confiant en Lui."
+        }
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "أُخَاطِبُهُ ذِكْرًا وَشُكْرًا مُّسَبِّحًا ۞ وَإِنِّى لَهُ عَبْدٌ وَقَدْ طَّابَ كَلْكَلِى",
+        "translations": {
+          "it.karamati": "Mi rivolgo a Lui con il ricordo e la gratitudine, glorificandoLo; in verità io sono Suo servo, e il mio petto si è rasserenato.",
+          "en.karamati": "I address Him with remembrance and gratitude, glorifying Him; truly I am His servant, and my breast has found ease.",
+          "fr.karamati": "Je m'adresse à Lui par le rappel et la gratitude, Le glorifiant ; en vérité je suis Son serviteur, et ma poitrine s'est apaisée."
+        }
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "إِلَاهِىَ بِالْمَاحِى امْحُ عَنِّى مَعَآئِبِى ۞ وَطَيِّبْ لِبَاسِى مَعْ شَرَابِى وَمَأَكَلِ",
+        "translations": {
+          "it.karamati": "Mio Dio, per il Cancellatore, cancella da me i miei difetti, e rendi buoni il mio vestito, la mia bevanda e il mio cibo.",
+          "en.karamati": "My God, by the Effacer, efface from me my faults, and make good my clothing, my drink and my food.",
+          "fr.karamati": "Mon Dieu, par l'Effaceur, efface de moi mes défauts, et rends bons mon vêtement, ma boisson et ma nourriture."
+        }
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "لَكَ شُكْرُ يَاوَهَّابُ قَدْ سُقْتَ لِى الْمُنَى ۞ فَبِى بِشِّرِ الْأَخْوَانَ وَالْعُمْرَ طَوِّلِ",
+        "translations": {
+          "it.karamati": "A Te la gratitudine, o Donatore (Al-Wahhāb): mi hai condotto i desideri; per mezzo di me reca buone novelle ai fratelli, e prolunga la (mia) vita.",
+          "en.karamati": "To You be gratitude, O Bestower (Al-Wahhāb): You have brought me my wishes; through me give glad tidings to the brethren, and lengthen (my) life.",
+          "fr.karamati": "À Toi la gratitude, ô Donateur (Al-Wahhāb) : Tu m'as conduit les désirs ; par moi annonce de bonnes nouvelles aux frères, et prolonge (ma) vie."
+        }
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "لَكَ شُكْرُ يَاقَهَّارُ نَصْرًا يَرُوضُ لِى ۞ ذَوِى الْكُفْرِ وَالْإِشْرَاكِ وَالْكُلَّ هَوِّلِ",
+        "translations": {
+          "it.karamati": "A Te la gratitudine, o Dominatore (Al-Qahhār), per un soccorso che piega per me i miscredenti e gli associatori; e atterriscili tutti.",
+          "en.karamati": "To You be gratitude, O Subduer (Al-Qahhār), for a help that tames for me the people of unbelief and of associating; and strike them all with dread.",
+          "fr.karamati": "À Toi la gratitude, ô Dominateur (Al-Qahhār), pour un secours qui soumet pour moi les mécréants et les associateurs ; et terrifie-les tous."
+        }
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "هَدَيْتَ الَّذِى قَدْ كَادَ يُرْدِيهِ غَيُّهُ ۞ فَقُدْهُ سَعِيدًا بِالْهُدَى ذَا تَحَوُّلِ",
+        "translations": {
+          "it.karamati": "Hai guidato colui che il suo traviamento stava per mandare in rovina: conducilo dunque felice nella retta guida, (uomo) trasformato.",
+          "en.karamati": "You have guided the one whom his error was about to ruin: so lead him, happy, in right guidance, (a man) transformed.",
+          "fr.karamati": "Tu as guidé celui que son égarement allait faire périr : conduis-le donc heureux dans la droite guidance, (homme) transformé."
+        }
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "فُسُوقِى وَعِصْيَانِى وَكِبْرِى مَحَوْتَهَا ۞ فَجُدْ لِى بِكَوْنِى بِالْعُلَى ذَا تَكَمُّلِ",
+        "translations": {
+          "it.karamati": "La mia empietà, la mia disobbedienza e il mio orgoglio, Tu li hai cancellati: elargiscimi dunque di essere, con le altezze, perfetto.",
+          "en.karamati": "My depravity, my disobedience and my pride You have effaced: so grant me to be, with the heights, perfected.",
+          "fr.karamati": "Mon impiété, ma désobéissance et mon orgueil, Tu les as effacés : accorde-moi donc d'être, par les hauteurs, parfait."
+        }
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "يَقِينِى جَمِيعَ ضُرِّ كَوْنُ الْإِلَاهِ لِى ۞ فَكُنْ لِّى دَوَامًا وَلْتَزِدْنِى وَكَمِّلِ",
+        "translations": {
+          "it.karamati": "Mi preserva da ogni danno l'essere Dio per me: sii dunque per me per sempre, accrescimi e rendimi perfetto.",
+          "en.karamati": "God's being for me guards me from every harm: so be for me forever, increase me and perfect me.",
+          "fr.karamati": "Me préserve de tout mal le fait que Dieu soit pour moi : sois donc pour moi à jamais, accrois-moi et parfais-moi."
+        }
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "إِلَيْكَ اشْتِكَآءِى أَنْتَ رَبِّى وَقَآئِدِى ۞ فَسُقْ لِى الْمُنَى وَانْصُرْ جَنَابِى وَفَضِّلِ",
+        "translations": {
+          "it.karamati": "A Te (rivolgo) il mio lamento: Tu sei il mio Signore e la mia guida; conducimi dunque i desideri, soccorri la mia persona e favoriscila.",
+          "en.karamati": "To You (I bring) my complaint: You are my Lord and my guide; so bring me my wishes, help my person and favour it.",
+          "fr.karamati": "À Toi (j'adresse) ma plainte : Tu es mon Seigneur et mon guide ; conduis-moi donc les désirs, secours ma personne et favorise-la."
+        }
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "يَقُودُ جَنَابِى مَعْ لِسَانِى لِذِكْرِكُمْ ۞ دَوَامًا بِمَدْحِ الْمُصْطَفَى ذِى التَّفَضُّلِ",
+        "translations": {
+          "it.karamati": "La mia persona, con la mia lingua, conduce al Vostro ricordo per sempre, con la lode dell'Eletto, dotato di eccellenza.",
+          "en.karamati": "My person, with my tongue, leads to Your remembrance forever, through the praise of the Chosen One, endowed with excellence.",
+          "fr.karamati": "Ma personne, avec ma langue, conduit à Votre rappel à jamais, par la louange de l'Élu, doué d'excellence."
+        }
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "يَدٌ جَآئَنِى مِنْكُمْ فَصَلِّ وَسَلِّمَنْ ۞ عَلَيْهِ مَعَ الْأَشْرَافِ وَالنَّصْرَ عَجِّلِ",
+        "translations": {
+          "it.karamati": "Un favore mi è giunto da Voi: benedici dunque e saluta con pace lui e i nobili (della sua Famiglia), e affretta il soccorso.",
+          "en.karamati": "A favour has come to me from You: so bless and greet with peace him and the nobles (of his Family), and hasten the help.",
+          "fr.karamati": "Une faveur m'est venue de Vous : bénis donc et salue de paix lui et les nobles (de sa Famille), et hâte le secours."
+        }
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "إِلَاهِى بِجَاهِ الْمُصْطَفَى وَبِئَالِهِ ۞ وَأَصْحَابِهِ سُقْ لِى الْمُنَى فِى تَعَجُّلِ",
+        "translations": {
+          "it.karamati": "Mio Dio, per il prestigio dell'Eletto, della sua Famiglia e dei suoi Compagni, conducimi i desideri con sollecitudine.",
+          "en.karamati": "My God, by the rank of the Chosen One, of his Family and of his Companions, bring me my wishes with speed.",
+          "fr.karamati": "Mon Dieu, par le prestige de l'Élu, de sa Famille et de ses Compagnons, conduis-moi les désirs avec promptitude."
+        }
+      }
+    ]
+  }
+}

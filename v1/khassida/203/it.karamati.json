@@ -1,0 +1,55 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 203,
+    "name": "Bihaqqi",
+    "transliterationName": "Bihaqqi",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Per il diritto del Tuo nobile Volto, o Custode (Al-Ḥafīẓ), volgi verso altri che la mia famiglia ciò che è aspro."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Verso altri che la mia schiera volgi l'epidemia, o Tu che mi hai donato una purezza perenne."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Per il Tuo nobile Volto, non volgere verso di me alcun danno, e verso di me volgi i miei desideri."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Hai deposto da me i miei difetti, tutti insieme, o Tu che hai riunito per me i miei desideri nella sicurezza."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "Allah preserva la mia famiglia dall'epidemia, certamente: non vi è dio se non Allah."
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "L'oppressione (che subivo) è stata cancellata: mai più sarò oppresso, e per sempre mi temeranno coloro che hanno oppresso."
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "Il Permanente (Al-Bāqī) mi ha sorpreso con la più giovevole delle gioie; il migliore dei Suoi due saluti (sia) sulla Guida, il Nunzio di buone novelle (Muḥammad)."
+      }
+    ]
+  }
+}

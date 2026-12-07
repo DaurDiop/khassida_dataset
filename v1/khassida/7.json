@@ -422,6 +422,78 @@
         "translations": {
           "fr": ""
         }
+      },
+      {
+        "number": 53,
+        "text": "عَلَيْهِ مِنَ الْمَوْلَى صَلَاةٌ بَلَا انْتِهَآ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 54,
+        "text": "بِئَالٍ وَأَصْحَابٍ لَّهُ حَيْثُ يَنْتَمِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 55,
+        "text": "عَلَيْهِ صَلَاةٌ مِّنْهُ مَا قَالَ شَاكِرٌ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 56,
+        "text": "أَلَا إِنَّنِى أُثْنِى عَلَى خَيْرِ مُنْعِمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 57,
+        "text": "عَلَيْهِ سَلَامٌ مِّنْ كَرِيمٍ يَكُونُ لِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 58,
+        "text": "وَلَآ أَشْتَكِى لِلْخَلْقِ مِنْ فَقْدِ أَنْعُمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 59,
+        "text": "عَلَيْهِ صَلَاةٌ مِّنْهُ تَكْفِينِىَ الْأَذَى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 60,
+        "text": "وَتَحْمِى جَنَابِى عَنْ لَّعِينٍ وَمَنْ عَمِۦ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 61,
+        "text": "عَلَيْهِ سَلَامٌ مِّنْهُ مَا فَازَ مُشْتَكٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 62,
+        "text": "إِلَيْهِ بِمَا يَحْظَى بِهِۦ خَيْرَ مُنْعَمِ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 63,
+        "text": "بِئَالٍ وَأَصْحَابٍ رَّجَوْتُ مِنَ الْعَلِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 64,
+        "text": "دَخُولِى غَدًا فِى سِلْكِهِمْ ذَا تَنَعُّمِ",
+        "transcription": "",
+        "translations": {}
       }
     ],
     "bayts": [
@@ -709,6 +781,72 @@
           "it.karamati": "Libro nobile, da un Generoso (Al-Karīm) che onora, per un servo nobile, salvatore, pieno di misericordia (Muḥammad).",
           "en.karamati": "A noble Book, from a Generous One (Al-Karīm) Who honours, for a noble servant, a rescuer, full of mercy (Muḥammad).",
           "fr.karamati": "Livre noble, d'un Généreux (Al-Karīm) qui honore, pour un serviteur noble, sauveur, plein de miséricorde (Muḥammad)."
+        }
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "عَلَيْهِ مِنَ الْمَوْلَى صَلَاةٌ بَلَا انْتِهَآ ۞ بِئَالٍ وَأَصْحَابٍ لَّهُ حَيْثُ يَنْتَمِۦ",
+        "translations": {
+          "it.karamati": "Su di lui sia, da parte del Signore (Allah), una benedizione senza fine, con la Famiglia e i Compagni che gli appartengono, ovunque egli si riconduca.",
+          "en.karamati": "Upon him be, from the Master (Allah), a blessing without end, with the Family and the Companions who are his, wherever he traces his belonging.",
+          "fr.karamati": "Sur lui soit, de la part du Maître (Allah), une bénédiction sans fin, avec la Famille et les Compagnons qui sont siens, partout où il se rattache."
+        }
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "عَلَيْهِ صَلَاةٌ مِّنْهُ مَا قَالَ شَاكِرٌ ۞ أَلَا إِنَّنِى أُثْنِى عَلَى خَيْرِ مُنْعِمِ",
+        "translations": {
+          "it.karamati": "Su di lui una benedizione da parte Sua, finché un riconoscente dirà: «Ebbene sì, io lodo il Migliore dei Benefattori (Allah)».",
+          "en.karamati": "Upon him a blessing from Him, as long as a grateful one says: \"Indeed, truly: I praise the Best of Benefactors (Allah).\"",
+          "fr.karamati": "Sur lui une bénédiction de Sa part, tant qu'un reconnaissant dira : « Oui, certes : je loue le Meilleur des Bienfaiteurs (Allah) »."
+        }
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "عَلَيْهِ سَلَامٌ مِّنْ كَرِيمٍ يَكُونُ لِى ۞ وَلَآ أَشْتَكِى لِلْخَلْقِ مِنْ فَقْدِ أَنْعُمِ",
+        "translations": {
+          "it.karamati": "Su di lui un saluto di pace da parte di un Generoso (Al-Karīm) che è per me (sostegno), e non mi lamento presso le creature della perdita di grazie.",
+          "en.karamati": "Upon him a greeting of peace from a Generous One (Al-Karīm) Who is for me (a support), and I do not complain to creatures of the loss of graces.",
+          "fr.karamati": "Sur lui un salut de paix de la part d'un Généreux (Al-Karīm) qui est pour moi (un soutien), et je ne me plains pas auprès des créatures de la perte de grâces."
+        }
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "عَلَيْهِ صَلَاةٌ مِّنْهُ تَكْفِينِىَ الْأَذَى ۞ وَتَحْمِى جَنَابِى عَنْ لَّعِينٍ وَمَنْ عَمِۦ",
+        "translations": {
+          "it.karamati": "Su di lui una benedizione da parte Sua, che mi basti contro il nocumento e protegga il mio fianco dal maledetto (Satana) e da chi è divenuto cieco.",
+          "en.karamati": "Upon him a blessing from Him, which suffices me against harm and guards my side from the accursed one (Satan) and from whoever has become blind.",
+          "fr.karamati": "Sur lui une bénédiction de Sa part, qui me suffise contre le mal et protège mon flanc du maudit (Satan) et de celui qui est devenu aveugle."
+        }
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "عَلَيْهِ سَلَامٌ مِّنْهُ مَا فَازَ مُشْتَكٍ ۞ إِلَيْهِ بِمَا يَحْظَى بِهِۦ خَيْرَ مُنْعَمِ",
+        "translations": {
+          "it.karamati": "Su di lui un saluto di pace da parte Sua, finché trionferà chi si rivolge a lui lamentandosi, ottenendo per mezzo suo il migliore dei favori.",
+          "en.karamati": "Upon him a greeting of peace from Him, as long as the one who complains to him triumphs, obtaining through him the best of favours.",
+          "fr.karamati": "Sur lui un salut de paix de Sa part, tant que triomphera celui qui se plaint à lui, obtenant par lui la meilleure des faveurs."
+        }
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "بِئَالٍ وَأَصْحَابٍ رَّجَوْتُ مِنَ الْعَلِى ۞ دَخُولِى غَدًا فِى سِلْكِهِمْ ذَا تَنَعُّمِ",
+        "translations": {
+          "it.karamati": "Per la Famiglia e i Compagni ho sperato dall'Altissimo (Al-ʿAlī) il mio ingresso, domani, nella loro schiera, colmo di delizie.",
+          "en.karamati": "Through the Family and the Companions I have hoped from the Most High (Al-ʿAlī) for my entry, tomorrow, into their ranks, full of bliss.",
+          "fr.karamati": "Par la Famille et les Compagnons, j'ai espéré du Très-Haut (Al-ʿAlī) mon entrée, demain, dans leur rang, comblé de délices."
         }
       }
     ]

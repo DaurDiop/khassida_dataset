@@ -1,0 +1,31 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 227,
+    "name": "Nafahani",
+    "transliterationName": "Nafahani",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Mi ha giovato Colui che non è figlio né padre (cf. Corano 112:3), e così il mio animo si è rasserenato."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Su colui che è nato come il migliore dei figli e il migliore dei padri, nel migliore dei paesi (Mecca),"
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "con la sua Famiglia, i suoi Compagni e coloro che lodano, (sia) la benedizione del Signore del Trono immenso, l'Assoluto (Aṣ-Ṣamad)."
+      }
+    ]
+  }
+}

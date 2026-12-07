@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 199,
+    "name": "Allaahu Hayyun Samadun",
+    "transliterationName": "Allaahu Hayyun Samadun",
+    "meter": null,
+    "edition": "en.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Allah is the Ever-Living (Al-Ḥayy), the Self-Sufficient (Aṣ-Ṣamad) and the Everlasting (Al-Bāqī); glory be to Him, Lord of protection and Preserver."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "And we are within His impregnable protection, (sheltered) from every evil and every hideous harm,"
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "holding fast to the Succour, Aḥmad, the best of mankind, at the end and at the beginning."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Whoever recites them in time of epidemic, Allah makes him safe from calamity."
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 225,
+    "name": "Muhammad",
+    "transliterationName": "Muhammad",
+    "meter": null,
+    "verses": [
+      {
+        "number": 1,
+        "text": "مَدَحْتُ الْكَرِيمَ الْمُصْطَفَى الْبَحْرِ أَعْوَامَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 2,
+        "text": "وَفِى مَدْحِهِ قَدْ فُقْتُ فِى الْبَحْرِ أَقْوَامَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 3,
+        "text": "حَبَانِى إِلَاهِى بِالَّذِى كُنْتُ رَاجِيًا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 4,
+        "text": "بِمَدْحِى الَّذِى قَدْ كَبَّ مَنْ رَّدَّ إِسْلَامَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 5,
+        "text": "مَرَامِى دَوَامُ الشُّكْرِ لِلَّهِ بِالنَّبِى",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 6,
+        "text": "عَلَيْهِ سَلَامَا مَنْ لَّهُ سُقْتُ أَقْلَامَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 7,
+        "text": "مِدَادِى وَأَقْلَامِى لِرَبِّى تَوَجَّهَتْ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 8,
+        "text": "خَدِيمًا لِّمَنْ فِى مَدْحِهِ فُقْتُ أَعْلَامَا",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 9,
+        "text": "دَعَانِى إِلَى مَدْحِ النَّبِىِّ مُحَمَّدٍ",
+        "transcription": "",
+        "translations": {}
+      },
+      {
+        "number": 10,
+        "text": "خُرُوجِىَ مِمَّنْ كَابَدُونِىَ أَعْوَامَا",
+        "transcription": "",
+        "translations": {}
+      }
+    ],
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "مَدَحْتُ الْكَرِيمَ الْمُصْطَفَى الْبَحْرِ أَعْوَامَا ۞ وَفِى مَدْحِهِ قَدْ فُقْتُ فِى الْبَحْرِ أَقْوَامَا",
+        "translations": {
+          "it.karamati": "Ho lodato per anni il Generoso, l'Eletto, il Mare (di munificenza), e nella sua lode ho superato, nel metro (poetico), intere genti.",
+          "en.karamati": "I have praised for years the Generous, the Chosen One, the Ocean (of bounty), and in praising him I have surpassed, in the (poetic) metre, whole peoples.",
+          "fr.karamati": "J'ai loué pendant des années le Généreux, l'Élu, l'Océan (de munificence), et dans sa louange j'ai surpassé, dans le mètre (poétique), des peuples entiers."
+        }
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "حَبَانِى إِلَاهِى بِالَّذِى كُنْتُ رَاجِيًا ۞ بِمَدْحِى الَّذِى قَدْ كَبَّ مَنْ رَّدَّ إِسْلَامَا",
+        "translations": {
+          "it.karamati": "Il mio Dio mi ha gratificato di ciò che speravo, per la mia lode di colui che ha rovesciato chi respingeva l'Islam.",
+          "en.karamati": "My God has favoured me with what I hoped for, for my praise of him who overthrew whoever rejected Islam.",
+          "fr.karamati": "Mon Dieu m'a gratifié de ce que j'espérais, pour ma louange de celui qui a renversé quiconque rejetait l'Islam."
+        }
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "مَرَامِى دَوَامُ الشُّكْرِ لِلَّهِ بِالنَّبِى ۞ عَلَيْهِ سَلَامَا مَنْ لَّهُ سُقْتُ أَقْلَامَا",
+        "translations": {
+          "it.karamati": "Il mio intento è la gratitudine perenne ad Allah per mezzo del Profeta: su di lui i due saluti di pace di Colui per il Quale ho sospinto i calami.",
+          "en.karamati": "My aim is everlasting gratitude to Allah through the Prophet: upon him the two greetings of peace of the One for Whom I have driven the pens.",
+          "fr.karamati": "Mon but est la gratitude perpétuelle envers Allah par le Prophète : sur lui les deux saluts de paix de Celui pour qui j'ai mené les calames."
+        }
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "مِدَادِى وَأَقْلَامِى لِرَبِّى تَوَجَّهَتْ ۞ خَدِيمًا لِّمَنْ فِى مَدْحِهِ فُقْتُ أَعْلَامَا",
+        "translations": {
+          "it.karamati": "Il mio inchiostro e i miei calami si sono volti al mio Signore, (essendo io) servitore di colui nella cui lode ho superato gli uomini illustri.",
+          "en.karamati": "My ink and my pens have turned to my Lord, (I being) servant of him in whose praise I have surpassed the illustrious.",
+          "fr.karamati": "Mon encre et mes calames se sont tournés vers mon Seigneur, (moi étant) serviteur de celui dans la louange de qui j'ai surpassé les hommes illustres."
+        }
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "دَعَانِى إِلَى مَدْحِ النَّبِىِّ مُحَمَّدٍ ۞ خُرُوجِىَ مِمَّنْ كَابَدُونِىَ أَعْوَامَا",
+        "translations": {
+          "it.karamati": "Mi ha chiamato alla lode del Profeta Muḥammad il mio uscire (dal paese) di coloro che per anni mi hanno fatto soffrire.",
+          "en.karamati": "What called me to the praise of the Prophet Muḥammad was my departure from (the land of) those who made me suffer for years.",
+          "fr.karamati": "Ce qui m'a appelé à la louange du Prophète Muḥammad, c'est ma sortie (du pays) de ceux qui m'ont fait souffrir pendant des années."
+        }
+      }
+    ]
+  }
+}

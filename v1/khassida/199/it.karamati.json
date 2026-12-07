@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 199,
+    "name": "Allaahu Hayyun Samadun",
+    "transliterationName": "Allaahu Hayyun Samadun",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Allah è il Vivente (Al-Ḥayy), l'Assoluto (Aṣ-Ṣamad) e il Permanente (Al-Bāqī); gloria a Lui, Signore della protezione e Preservatore."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "E noi siamo sotto la Sua protezione inespugnabile, (al riparo) da ogni male e da ogni nocumento orrendo,"
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "aggrappati al Soccorso, Aḥmad, il migliore degli uomini, alla fine e al principio."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Chi li recita in tempo di epidemia, Allah lo rende sicuro dalla calamità."
+      }
+    ]
+  }
+}

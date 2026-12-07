@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 209,
+    "name": "Jamsashin",
+    "transliterationName": "Jamsashin",
+    "meter": null,
+    "edition": "fr.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Tu as réuni pour moi ce qui n'a été ni ne sera pour aucun (être) contingent, ô Toi à qui appartient le « Sois, et c'est »."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Tu m'as donné en possession — Toi, le Souverain et le Roi — ce qui n'a été (donné) ni à un ange ni à un roi."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Tu m'as abreuvé jusqu'au cœur des eaux de Ton Invisible, ô Toi qui m'as conduit la meilleure des vies."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Tu m'as rendu grâce auprès de toutes Tes armées, ô le meilleur des voisins, auprès de qui j'ai demeuré."
+      }
+    ]
+  }
+}

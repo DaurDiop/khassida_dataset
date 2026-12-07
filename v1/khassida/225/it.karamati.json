@@ -1,0 +1,43 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 225,
+    "name": "Muhammad",
+    "transliterationName": "Muhammad",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Ho lodato per anni il Generoso, l'Eletto, il Mare (di munificenza), e nella sua lode ho superato, nel metro (poetico), intere genti."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Il mio Dio mi ha gratificato di ciò che speravo, per la mia lode di colui che ha rovesciato chi respingeva l'Islam."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Il mio intento è la gratitudine perenne ad Allah per mezzo del Profeta: su di lui i due saluti di pace di Colui per il Quale ho sospinto i calami."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Il mio inchiostro e i miei calami si sono volti al mio Signore, (essendo io) servitore di colui nella cui lode ho superato gli uomini illustri."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "Mi ha chiamato alla lode del Profeta Muḥammad il mio uscire (dal paese) di coloro che per anni mi hanno fatto soffrire."
+      }
+    ]
+  }
+}

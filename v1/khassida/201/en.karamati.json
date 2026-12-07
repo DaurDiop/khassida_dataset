@@ -1,0 +1,31 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 201,
+    "name": "Allaahu Min Kulli Kariimin",
+    "transliterationName": "Allaahu Min Kulli Kariimin",
+    "meter": null,
+    "edition": "en.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "Allah is more generous than every generous one: whoever turns towards Him, generosity submits to him."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Submit yourself wholly to Him, out of faith, and hold fast to excellence (iḥsān) towards the All-Merciful (Ar-Raḥmān)."
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Face Him with gratitude, without ingratitude: you will be spared His reckoning and the fires (of Hell)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 201,
+    "name": "Allaahu Min Kulli Kariimin",
+    "transliterationName": "Allaahu Min Kulli Kariimin",
+    "meter": null,
+    "edition": "khassida-uthmani",
+    "verses": [
+      {
+        "number": 1,
+        "text": "اللَّهُ مِنْ كُلِّ كَرِيمٍ أَكْرَمُ"
+      },
+      {
+        "number": 2,
+        "text": "مَنْ أَمَهُ انْقَادَ لَهُ التَّكَرُّمُ"
+      },
+      {
+        "number": 3,
+        "text": "أَسْلِمْ لَهُ كُلَّكَ عَنْ إِيمَانِ"
+      },
+      {
+        "number": 4,
+        "text": "وَلَا زِمِ الْإِحْسَانَ لِلرَّحْمَانِ"
+      },
+      {
+        "number": 5,
+        "text": "وَاجِهْهُّ بِالشُّكْرِ بِلَا كُفْرَانِ"
+      },
+      {
+        "number": 6,
+        "text": "تُكْفَ حِسَابَهُ مَعَ النِّرَانِ"
+      }
+    ]
+  }
+}

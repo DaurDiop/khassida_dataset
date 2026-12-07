@@ -1,0 +1,253 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "number": 216,
+    "name": "Mashrabu Saafi",
+    "transliterationName": "Mashrabu Saafi",
+    "meter": null,
+    "edition": "it.karamati",
+    "bayts": [
+      {
+        "number": 1,
+        "verseFrom": 1,
+        "verseTo": 2,
+        "text": "La lode appartiene ad Allah, che concede la custodia e la vittoria a chi è nella dimora stabile o in viaggio."
+      },
+      {
+        "number": 2,
+        "verseFrom": 3,
+        "verseTo": 4,
+        "text": "Poi la benedizione, accompagnata da un saluto di pace, su colui la cui lode ha sfinito i dotati di pensiero:"
+      },
+      {
+        "number": 3,
+        "verseFrom": 5,
+        "verseTo": 6,
+        "text": "Muḥammad, signore dei seguaci e dei capi, l'Eletto, il Prediletto, puro da ogni torbido."
+      },
+      {
+        "number": 4,
+        "verseFrom": 7,
+        "verseTo": 8,
+        "text": "Egli è il nobile che non ha mai cessato di essere scelto fra i migliori degli uomini, da quando lo ha creato il Signore del Decreto."
+      },
+      {
+        "number": 5,
+        "verseFrom": 9,
+        "verseTo": 10,
+        "text": "Generoso e solerte, nobile, discendente di un nobile, discendente di nobili eletti, signori delle epoche."
+      },
+      {
+        "number": 6,
+        "verseFrom": 11,
+        "verseTo": 12,
+        "text": "È stato scelto fra nobili, nessuno dei quali ha commesso un'infamia che sia tramandata dalla tradizione."
+      },
+      {
+        "number": 7,
+        "verseFrom": 13,
+        "verseTo": 14,
+        "text": "Anzi, tutti loro (sono nati) da matrimonio, non da unione illecita, come hanno narrato i dotti e i conoscitori nelle biografie (del Profeta)."
+      },
+      {
+        "number": 8,
+        "verseFrom": 15,
+        "verseTo": 16,
+        "text": "Muḥammad, figlio di ʿAbd Allāh, che hanno ricondotto a Shaybat al-Ḥamd (ʿAbd al-Muṭṭalib), figlio di Hāshim, il rifugio,"
+      },
+      {
+        "number": 9,
+        "verseFrom": 17,
+        "verseTo": 18,
+        "text": "ed egli (Hāshim) è figlio di ʿAbd Manāf, figlio di Quṣayy; e questi (era) figlio di Kilāb, figlio di Murra, dotato di pudore,"
+      },
+      {
+        "number": 10,
+        "verseFrom": 19,
+        "verseTo": 20,
+        "text": "ed egli è figlio di Kaʿb, discendente del loro Luʾayy; questi è figlio di Ghālib, figlio di Fihr, il valoroso,"
+      },
+      {
+        "number": 11,
+        "verseFrom": 21,
+        "verseTo": 22,
+        "text": "ed egli è figlio di Mālik, noto per discendere da an-Naḍr, figlio di Kināna, dotato di generosità,"
+      },
+      {
+        "number": 12,
+        "verseFrom": 23,
+        "verseTo": 24,
+        "text": "e questi è figlio di Khuzayma, figlio di Mudrika, discendente di Ilyās, che si riconduce a Muḍar,"
+      },
+      {
+        "number": 13,
+        "verseFrom": 25,
+        "verseTo": 26,
+        "text": "e questi è figlio di Nizār, figlio del loro Maʿadd, discendente di ʿAdnān: questo è ciò che è conservato nella tradizione."
+      },
+      {
+        "number": 14,
+        "verseFrom": 27,
+        "verseTo": 28,
+        "text": "Egli è l'Amato per il quale sono state create le creature di Allah, come gli angeli e gli uomini,"
+      },
+      {
+        "number": 15,
+        "verseFrom": 29,
+        "verseTo": 30,
+        "text": "e come i cieli e le terre tutti quanti, la terraferma e il mare, come il vento e gli alberi,"
+      },
+      {
+        "number": 16,
+        "verseFrom": 31,
+        "verseTo": 32,
+        "text": "e così pure i jinn con i loro animali, e come le cose inanimate, quali le piante e la pietra."
+      },
+      {
+        "number": 17,
+        "verseFrom": 33,
+        "verseTo": 34,
+        "text": "Dalla sua luce (proviene) ogni luce che risplende di fulgore: la luce delle stelle, la luce del sole e della luna."
+      },
+      {
+        "number": 18,
+        "verseFrom": 35,
+        "verseTo": 36,
+        "text": "Egli è il Soccorso per il quale le creature di Allah hanno ricevuto misericordia con la discesa della pioggia."
+      },
+      {
+        "number": 19,
+        "verseFrom": 37,
+        "verseTo": 38,
+        "text": "Egli è il Generoso senza la cui protezione il Fuoco sarebbe venuto con le sue scintille sulla gente della miscredenza."
+      },
+      {
+        "number": 20,
+        "verseFrom": 39,
+        "verseTo": 40,
+        "text": "Egli è il Clemente senza la cui pazienza sarebbe perito, senza guerra, ogni arrogante."
+      },
+      {
+        "number": 21,
+        "verseFrom": 41,
+        "verseTo": 42,
+        "text": "Egli è il Coraggioso senza il cui coraggio la gente del bene non sarebbe oggi nella vittoria."
+      },
+      {
+        "number": 22,
+        "verseFrom": 43,
+        "verseTo": 44,
+        "text": "Egli è il Soccorritore senza il cui aiuto la gente della retta guida sarebbe caduta nella perdita e nella debolezza."
+      },
+      {
+        "number": 23,
+        "verseFrom": 45,
+        "verseTo": 46,
+        "text": "Egli è colui davanti al quale si sono prosternati gli alberi, e al quale un cammello si è lamentato del danno (subito), come si lamenta un essere dotato di ragione."
+      },
+      {
+        "number": 24,
+        "verseFrom": 47,
+        "verseTo": 48,
+        "text": "Egli è colui al quale venne una gazzella a parlargli, e la lucertola (ḍabb) gli parlò come parla chi trae insegnamento."
+      },
+      {
+        "number": 25,
+        "verseFrom": 49,
+        "verseTo": 50,
+        "text": "Egli è colui per il quale la luna si è spaccata, a conferma (della sua missione) (cf. Corano 54:1), e il tronco di palma gemette per lui con la voce di chi è afflitto."
+      },
+      {
+        "number": 26,
+        "verseFrom": 51,
+        "verseTo": 52,
+        "text": "Egli è colui che sputò sopra il pozzo, e le sue acque si sollevarono come si sollevano le onde, secondo la tradizione."
+      },
+      {
+        "number": 27,
+        "verseFrom": 53,
+        "verseTo": 54,
+        "text": "Egli è colui che non cesserò mai di lodare, desideroso di ricordare ciò che ha conseguito, (narrato) nelle biografie,"
+      },
+      {
+        "number": 28,
+        "verseFrom": 55,
+        "verseTo": 56,
+        "text": "non con l'intento di enumerare la nobiltà che ha conseguito, poiché ciò ha sfinito ogni pensatore."
+      },
+      {
+        "number": 29,
+        "verseFrom": 57,
+        "verseTo": 58,
+        "text": "Come potrebbe dunque lodarlo una creatura, quando il suo Creatore ha fatto scorrere la sua lode nelle sure ben salde (del Corano)?"
+      },
+      {
+        "number": 30,
+        "verseFrom": 59,
+        "verseTo": 60,
+        "text": "Egli è l'intercessore di cui desidero l'intercessione al momento della morte e nel Giorno della purezza e del torbido,"
+      },
+      {
+        "number": 31,
+        "verseFrom": 61,
+        "verseTo": 62,
+        "text": "un giorno in cui il padre fugge dal figlio, e (ogni) occhio dei seguaci è nel timore,"
+      },
+      {
+        "number": 32,
+        "verseFrom": 63,
+        "verseTo": 64,
+        "text": "un giorno in cui l'amico fugge dal suo amico intimo, un giorno in cui i fuochi scagliano scintille,"
+      },
+      {
+        "number": 33,
+        "verseFrom": 65,
+        "verseTo": 66,
+        "text": "e in quel giorno non giovano figli né ricchezze (cf. Corano 26:88), se non a chi è sincero verso Allah e si astiene (dal male)."
+      },
+      {
+        "number": 34,
+        "verseFrom": 67,
+        "verseTo": 68,
+        "text": "e in quel giorno non si salva se non il timorato, che era pentito verso Allah e (dal male) si tratteneva,"
+      },
+      {
+        "number": 35,
+        "verseFrom": 69,
+        "verseTo": 70,
+        "text": "un giorno in cui le cose nascoste saranno manifeste a ogni stolto come a ogni avveduto,"
+      },
+      {
+        "number": 36,
+        "verseFrom": 71,
+        "verseTo": 72,
+        "text": "un giorno in cui il Compassionevole (Ar-Raḥmān) scopre le vergogne dell'associatore, le vergogne dell'empio e del traditore,"
+      },
+      {
+        "number": 37,
+        "verseFrom": 73,
+        "verseTo": 74,
+        "text": "un giorno in cui il Compassionevole copre le vergogne del penitente, le vergogne del sincero e di chi veglia (in preghiera),"
+      },
+      {
+        "number": 38,
+        "verseFrom": 75,
+        "verseTo": 76,
+        "text": "un giorno in cui tutte le creature, senza eccezione, procedono verso il Signore della Maestà, ed Egli ricompensa tutti alla (Sua) presenza,"
+      },
+      {
+        "number": 39,
+        "verseFrom": 77,
+        "verseTo": 78,
+        "text": "un giorno in cui tutti gli Inviati e i nobili diranno: «Me stesso!», tranne lo Scelto, il Prescelto (della tribù) di Muḍar."
+      },
+      {
+        "number": 40,
+        "verseFrom": 79,
+        "verseTo": 80,
+        "text": "Su di lui la più eccellente delle benedizioni di Allah, e sulla Famiglia e i Compagni, finché i viaggiatori percorreranno (le vie)."
+      }
+    ]
+  }
+}
