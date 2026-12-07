@@ -73,17 +73,32 @@ def read_translation(path):
     return rows
 
 
+def clean(s):
+    return " ".join(s.split())
+
+
 def app_parts(app_dir, app_id, tr_it):
-    """[(nome parte, [segmenti arabi])] nell'ordine dell'app."""
+    """[(nome parte, [segmenti arabi])] nell'ordine dell'app.
+
+    I file `traduzioni/ar/` danno la divisione in parti e segmenti; il testo
+    viene dall'arabo dei file di traduzione, dove l'app tiene le correzioni
+    certificate che il file `ar/` non ha (es. Astaghfirulaha Bihi v11
+    `اطْشِفِ` -> `اكْشِفِ`). Se le due segmentazioni non coincidono (Jazbu,
+    Mawahibu) resta il testo di `ar/`.
+    """
+    tr_segs = [clean(s) for n in sorted(tr_it) for s in re.split(r"[۞•]", tr_it[n][0]) if norm(s)]
     files = [f for f in (app_dir / "traduzioni/ar").glob(f"{app_id}*-ar.txt")
              if re.fullmatch(re.escape(app_id) + r"(_\d+)?-ar\.txt", f.name)]
     files.sort(key=lambda f: int(m.group(1)) if (m := re.search(r"_(\d+)-ar\.txt$", f.name)) else 0)
     if not files:  # nessun file arabo: i segmenti si ricavano dalla traduzione
-        segs = [s.strip() for n in sorted(tr_it) for s in re.split(r"[۞•]", tr_it[n][0]) if norm(s)]
-        return [(title(app_id), segs)]
-    return [(title(f.name[: -len("-ar.txt")]),
-             [l.strip() for l in f.read_text(encoding="utf-8-sig").splitlines() if norm(l)])
-            for f in files]
+        return [(title(app_id), tr_segs)]
+    parts = [(title(f.name[: -len("-ar.txt")]),
+              [clean(l) for l in f.read_text(encoding="utf-8-sig").splitlines() if norm(l)])
+             for f in files]
+    if sum(len(segs) for _, segs in parts) == len(tr_segs):
+        it = iter(tr_segs)
+        parts = [(name, [next(it) for _ in segs]) for name, segs in parts]
+    return parts
 
 
 def split_like_dataset(khassidas, app_id, parts):
