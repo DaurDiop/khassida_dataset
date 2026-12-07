@@ -97,7 +97,17 @@ v1/                    generato: endpoint dell'API statica
 scripts/
   import_karamati.py   importa le traduzioni dall'app Karamati Khatou Yadi
   build_api.py         valida il dataset e rigenera khassidas_meta.json e v1/
+AGENTS.md, CLAUDE.md   regole per gli agenti AI (Claude Code, Codex, Antigravity…)
+docs/                  documentazione di lavoro
+graphify-out/          grafo del codice (graphify), rigenerato dopo ogni modifica
 ```
+
+In `docs/`, organizzata secondo [`docs/agent-collab-standards.md`](docs/agent-collab-standards.md):
+- `MANUALE.md`: come funzionano import, build e release, nel dettaglio;
+- `decisions.md`: decisioni di formato e di prodotto da non invertire;
+- `philology-log.md`: registro delle correzioni al testo arabo fatte dagli import;
+- `journal/AAAA-MM.md`: diario delle sessioni di lavoro, un file al mese;
+- `plans/` e `postmortems/`: piani dei lavori in corso e analisi degli incidenti.
 
 ## Aggiornare il dataset
 
@@ -109,10 +119,10 @@ python3 scripts/import_karamati.py ../karamati-khatou-yadi
 python3 scripts/build_api.py
 ```
 
-Il testo dell'app (`traduzioni/ar/`) è curato a mano, quindi ha la precedenza. `import_karamati.py`:
+Il testo arabo dell'app è curato a mano, quindi ha la precedenza (le correzioni applicate sono registrate in `docs/philology-log.md`). `import_karamati.py`:
 
 - abbina ogni parte dell'app alla khassida del dataset con lo stesso testo iniziale (non per nome) e le dà il nome dell'app;
-- sostituisce il testo arabo con quello dell'app, conservando trascrizione e traduzioni dei segmenti già presenti, e segnala correzioni e segmenti aggiunti;
+- sostituisce il testo arabo con quello dei file di traduzione dell'app (la divisione in segmenti viene da `traduzioni/ar/`), conservando trascrizione e traduzioni dei segmenti già presenti, e segnala correzioni e segmenti aggiunti;
 - aggiunge in fondo al dataset, come nuove khassida, le parti dell'app che non ha (senza trascrizione e con `meter: null`);
 - ignora i file ausiliari `-tarjuman`, `-khatima` e `-sections`.
 
