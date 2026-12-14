@@ -54,6 +54,14 @@ Dopo l'import: leggi tutto il log, registra le correzioni in `docs/philology-log
 
 Endpoint: `v1/editions.json`, `v1/khassidas.json`, `v1/khassida/{n}.json`, `v1/khassida/{n}/{edizione}.json`.
 
+## 4-bis. Tabella degli ID (`build_id_map.py`)
+Collega l'ID canonico di un'opera (base del nome file di Karamati) alla chiave, al `no` e ai `number` del dataset. Legge soltanto; il risultato sta in `touba-cloud/contracts/khassida-id-map.json`.
+```bash
+python3 scripts/build_id_map.py ../karamati-khatou-yadi ../touba-cloud/contracts/khassida-id-map.json           # rigenera
+python3 scripts/build_id_map.py ../karamati-khatou-yadi ../touba-cloud/contracts/khassida-id-map.json --check   # verifica
+```
+Da rilanciare quando si aggiungono khassida o cambiano `SPECS` e `catalog-numbers.json` dell'app.
+
 ## 5. Release
 
 1. PR verso `main` con CI verde, squash merge (solo su richiesta dell'utente).
